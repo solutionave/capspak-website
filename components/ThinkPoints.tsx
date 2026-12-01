@@ -11,6 +11,27 @@ export type ThinkPoint = {
 };
 
 export const DEFAULT_ITEMS: ThinkPoint[] = [
+   {
+    title: "Welcome to club economics",
+    blurb:
+     "  Rida Anwar. | September 30, 2026",
+    href: "https://stratheia.com/beyond-the-beautification-is-islamabad-actually-summit-ready/",
+    image: "/Assets/capsthinkpoint/o.png",
+  },
+   {
+    title: "Welcome to club economics",
+    blurb:
+     "  Rida Anwar. | November 04, 2026",
+    href: "https://strafasia.com/title-from-badr-to-bilateral-can-the-badr-mou-transform-pakistanindonesia-defens-1793599484059 ",
+    image: "/Assets/capsthinkpoint/m.png",
+  },
+   {
+    title: "Welcome to club economics",
+    blurb:
+     " Dr. Faisal Javaid. | November 29, 2026 ",
+    href: "https://pakobserver.net/shehbaz-moscow-mission-beyond-goodwill/ ",
+    image: "/Assets/capsthinkpoint/n.png",
+  },
   {
     title: "Welcome to club economics",
     blurb:
