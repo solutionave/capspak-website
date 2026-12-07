@@ -299,7 +299,7 @@ const publications: Publication[] = [
   },
    {
     id: 40,
-    title: "Welcome to club economics",
+    title: "Beyond the Beautification: Is Islamabad Actually Summit-Ready?",
     authors: "Rida Anwar",
     date: "  September 30, 2026",
     href: "https://stratheia.com/beyond-the-beautification-is-islamabad-actually-summit-ready/",
@@ -307,7 +307,7 @@ const publications: Publication[] = [
   }, 
    {
     id: 39,
-    title: "Welcome to club economics",
+    title: "From Badr to Bilateral: Can the Badr MoU Transform Pakistan–Indonesia Defence Ties?",
     authors: "Rida Anwar",
     date: " November 04, 2026",
     href: "https://strafasia.com/title-from-badr-to-bilateral-can-the-badr-mou-transform-pakistanindonesia-defens-1793599484059",
@@ -315,7 +315,7 @@ const publications: Publication[] = [
   }, 
     {
     id: 38,
-    title: "Welcome to club economics",
+    title: "Shehbaz Moscow mission: Beyond goodwill",
     authors: " Dr. Faisal Javaid.",
     date: " November 29, 2026",
     href: "https://pakobserver.net/shehbaz-moscow-mission-beyond-goodwill/",
@@ -323,7 +323,7 @@ const publications: Publication[] = [
   },
   {
     id: 37,
-    title: "Welcome to club economics",
+    title: "A road is not a corridor",
     authors: " Dr. Gul-i-Ayesha Bhatti.  ",
     date: " October 17, 2026",
     href: "https://pakobserver.net/a-road-is-not-a-corridor/ ",
@@ -331,7 +331,7 @@ const publications: Publication[] = [
   },
    {
     id: 36,
-    title: "Welcome to club economics",
+    title: "The Moscow Test",
     authors: "Dr. Gul-i-Ayesha Bhatti ",
     date: "October 16, 2026",
     href: "https://www.nation.com.pk/16-Oct-2026/moscow-test",
@@ -339,7 +339,7 @@ const publications: Publication[] = [
   },
   {
     id: 35,
-    title: "Welcome to club economics",
+    title: "Hindutva through memory: Erasing India's mosques",
     authors: "Dr. Umair Pervez Khan. ",
     date: "October 08, 2026",
     href: "https://www.dailysabah.com/opinion/op-ed/hindutva-through-memory-erasing-indias-mosques",
@@ -347,7 +347,7 @@ const publications: Publication[] = [
   },
   {
     id: 34,
-    title: "Welcome to club economics",
+    title: "Pakistan Is Now Eurasia's Southern Gateway. Can It Use the Key?",
     authors: "Dr. Gul-i-Ayesha Bhatti. ",
     date: "October 20, 2026",
     href: "https://www.geopolitika.ru/en/article/pakistan-now-eurasias-southern-gateway-can-it-use-key",
@@ -355,7 +355,7 @@ const publications: Publication[] = [
   },
    {
     id: 33,
-    title: "Welcome to club economics",
+    title: "Hindutva through memory: Erasing India's mosques",
     authors: "Dr. Umair Pervez Khan.",
     date: "October 08, 2026",
     href: "https://www.dailysabah.com/opinion/op-ed/hindutva-through-memory-erasing-indias-mosques",
