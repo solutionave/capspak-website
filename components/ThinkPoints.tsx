@@ -12,56 +12,56 @@ export type ThinkPoint = {
 
 export const DEFAULT_ITEMS: ThinkPoint[] = [
    {
-    title: "Welcome to club economics",
+    title: "Beyond the Beautification: Is Islamabad Actually Summit-Ready?",
     blurb:
      "  Rida Anwar. | September 30, 2026",
     href: "https://stratheia.com/beyond-the-beautification-is-islamabad-actually-summit-ready/",
     image: "/Assets/capsthinkpoint/o.png",
   },
    {
-    title: "Welcome to club economics",
+    title: "From Badr to Bilateral: Can the Badr MoU Transform Pakistan–Indonesia Defence Ties?",
     blurb:
      "  Rida Anwar. | November 04, 2026",
     href: "https://strafasia.com/title-from-badr-to-bilateral-can-the-badr-mou-transform-pakistanindonesia-defens-1793599484059 ",
     image: "/Assets/capsthinkpoint/m.png",
   },
    {
-    title: "Welcome to club economics",
+    title: "Shehbaz Moscow mission: Beyond goodwill",
     blurb:
      " Dr. Faisal Javaid. | November 29, 2026 ",
     href: "https://pakobserver.net/shehbaz-moscow-mission-beyond-goodwill/ ",
     image: "/Assets/capsthinkpoint/n.png",
   },
   {
-    title: "Welcome to club economics",
+    title: "A road is not a corridor",
     blurb:
      " Dr. Gul-i-Ayesha Bhatti.  |  October 17, 2026",
     href: "https://pakobserver.net/a-road-is-not-a-corridor/ ",
     image: "/Assets/capsthinkpoint/gul.png",
   },
   {
-    title: "Welcome to club economics",
+    title: "The Moscow Test",
     blurb:
      " By Dr. Gul-i-Ayesha Bhatti. |  published October 16, 2026",
     href: "https://www.nation.com.pk/16-Oct-2026/moscow-test",
     image: "/Assets/capsthinkpoint/nation.png",
   },
   {
-    title: "Welcome to club economics",
+    title: "Hindutva through memory: Erasing India's mosques",
     blurb: 
     "By Dr. Umair Pervez Khan. |  published October 08, 2026",
     href: "https://www.dailysabah.com/opinion/op-ed/hindutva-through-memory-erasing-indias-mosques",
     image: "/Assets/capsthinkpoint/club.png",
   },
    {
-    title: "Welcome to club economics",
+    title: "Pakistan Is Now Eurasia's Southern Gateway. Can It Use the Key?",
     blurb:
       "By Dr. Gul-i-Ayesha Bhatti.   | published October 20, 2026",
     href: "https://www.geopolitika.ru/en/article/pakistan-now-eurasias-southern-gateway-can-it-use-key",
     image: "/Assets/capsthinkpoint/point.png",
   },
   {
-    title: "Welcome to club economics",
+    title: "Hindutva through memory: Erasing India's mosques",
     blurb: " By Dr. Umair Pervez Khan. | published October 08, 2026",
     href: "https://www.dailysabah.com/opinion/op-ed/hindutva-through-memory-erasing-indias-mosques",
     image: "/Assets/capsthinkpoint/think.png",
