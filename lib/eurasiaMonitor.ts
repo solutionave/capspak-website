@@ -19,6 +19,97 @@ export type EurasiaMonitorIssue = {
 // Newest issue first. Add new issues at the top of the array.
 export const eurasiaMonitorIssues: EurasiaMonitorIssue[] = [
   {
+    id: "2026-12-13",
+    title: "CAPES-Eurasia News Monitor",
+    date: "2026-12-13",
+    sections: [
+      {
+        category: "Political",
+        items: [
+          {
+            text: "President Kassym-Jomart Tokayev has published an article in the US newspaper The Hill, marking 35 years of diplomatic relations between Kazakhstan and the United States and outlining opportunities for deeper cooperation in energy, critical minerals, technology, education and transport.",
+            href: "https://astanatimes.com/2026/12/tokayev-outlines-new-opportunities-in-kazakhstan-u-s-relations-ahead-of-g20-summit/"
+          }
+        ]
+      },
+      {
+        category: "Diplomatic",
+        items: [
+          {
+            text: "Russian Foreign Minister Sergey Lavrov will travel to Miami for the G20 Summit on December 14-15, where, on President Vladimir Putin's instructions, he will lead Russia's delegation.",
+            href: "https://tass.com/politics/2234157"
+          },
+          {
+            text: "US President Donald Trump said on Saturday that President Putin would join next week's G20 Summit via video conference, while Ukraine has not been invited.",
+            href: "https://www.theguardian.com/world/2026/dec/13/ukraine-war-briefing-putin-to-join-g20-via-video-call-trump-says-as-zelenskyy-slams-kyivs-absence"
+          },
+          {
+            text: "A recent call between President Trump and Ukrainian President Volodymyr Zelensky was contentious. Trump accused Zelensky of obstructing peace efforts, questioned Kyiv's commitment to peace, and urged him to travel to Moscow for direct talks and a quick agreement with Putin.",
+            href: "https://www.24newshd.tv/13-Dec-2026/trump-tells-zelensky-go-russia-get-deal-done-putin"
+          },
+          {
+            text: "Kazakhstan's President Tokayev will attend the G20 Leaders' Summit in Miami, Florida, on December 14-15 at President Trump's invitation.",
+            href: "https://www.gov.kz/org/mfa-ottawa/press/news/details/1348295?lang=en"
+          },
+          {
+            text: "President Trump will meet the leaders of Azerbaijan, Armenia, Uzbekistan and Kazakhstan on the sidelines of the G20 Summit in Miami.",
+            href: "https://1news.az/en/news/20261212215505785-Trump-to-hold-meeting-with-leaders-of-Azerbaijan-Uzbekistan-Kazakhstan-and-Armenia"
+          },
+          {
+            text: "First Deputy Foreign Minister of Kazakhstan Yerzhan Ashikbayev met a delegation from the UK House of Commons Foreign Affairs Committee to discuss the strategic partnership, trade, investment and parliamentary cooperation.",
+            href: "https://qazinform.com/news/kazakhstan-and-uk-explore-ways-to-deepen-ties-under-strategic-partnership-and-cooperation-agreement-0f8012"
+          }
+        ]
+      },
+      {
+        category: "Economic / Commerce",
+        items: [
+          {
+            text: "Russia said on Saturday it hopes the G20 Summit in the US will help restore the integrity of the global economic system and encourage a return to equal and mutually beneficial cooperation.",
+            href: "https://www.aa.com.tr/en/world/russia-hopes-g20-summit-will-help-restore-global-economic-cooperation/4156752"
+          },
+          {
+            text: "Ukraine is planning a plant to produce fuel for its nuclear power plants, according to Energy Minister Denys Shmyhal. He has previously backed developing the full cycle of nuclear fuel production within Ukraine.",
+            href: "https://kyivindependent.com/ukraine-begins-designing-its-own-nuclear-fuel-production-plant/"
+          },
+          {
+            text: "Uzbekistan and Belarus discussed expanding transport and logistics cooperation, as bilateral rail freight rose 130% in January-November 2026, according to Uzbekistan's Ministry of Transport. Total freight between the two reached 850,000 tons in 2025.",
+            href: "https://www.trend.az/casia/uzbekistan/4256738.html"
+          },
+          {
+            text: "The Kazakhstan-Hungary Business Forum in Debrecen brought together more than 20 Kazakh companies and 60 representatives of Hungarian businesses. Bilateral trade reached $177.1 million in the first nine months of 2026.",
+            href: "https://qazinform.com/news/kazakhstan-hungary-seek-to-expand-trade-and-investment-ties-at-economic-forum-in-debrecen-759822"
+          },
+          {
+            text: "The EU's 22nd sanctions package against Russia provides for a transaction ban on a Kyrgyz financial institution and activates a separate mechanism targeting Kyrgyzstan's cryptocurrency sector, according to RFE/RL's Ukrainian service.",
+            href: "https://economist.kg/en/eu-envoys-agree-22nd-sanctions-package-kyrgyz-entity/"
+          }
+        ]
+      },
+      {
+        category: "Defence / Military",
+        items: [
+          {
+            text: "Russia and Iran have held high-level talks in Moscow on sharing expertise to protect critical infrastructure and coordinate emergency response against modern threats.",
+            href: "https://en.mehrnews.com/news/250032/Russia-Iran-discuss-protecting-critical-infrastructure"
+          },
+          {
+            text: "Ukraine's military said on Saturday it had struck an electronics plant in Russia's Novgorod region overnight.",
+            href: "https://www.arabnews.pk/world/ukraines-military-says-it-struck-an-electronics-plant-in-russias-novgorod-region-3009815"
+          },
+          {
+            text: "Finland has drawn up plans to fortify sections of its approximately 1,340 kilometers border with Russia using multilayered barriers and unmanned weapons systems.",
+            href: "https://united24media.com/world/finland-plans-drone-powered-kill-zone-on-its-border-with-russia-drawing-on-lessons-from-ukraine-25175"
+          },
+          {
+            text: "Iraq dismissed reports that it intends to buy Russia's S-400 air defence system, saying military upgrades follow established programmes and allocated budgets. President Trump had recently said Iraq is looking at acquiring Turkey's Russian-made S-400 systems.",
+            href: "https://middle-east-online.com/en/iraq-denies-reports-plans-purchase-russian-s-400-air-defence-system"
+          }
+        ]
+      }
+    ],
+  },
+  {
     id: "2026-12-11",
     title: "CAPES-Eurasia News Monitor",
     date: "2026-12-11",
