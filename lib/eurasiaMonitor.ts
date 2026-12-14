@@ -24,6 +24,7 @@ export const eurasiaMonitorIssues: EurasiaMonitorIssue[] = [
     id: "2026-12-13",
     title: "CAPES-Eurasia News Monitor",
     date: "2026-12-13",
+    docUrl: "/Assets/EurasiaMonitor/CAPES-Eurasia-Monitor-2026-12-13.docx",
     sections: [
       {
         category: "Political",
@@ -256,6 +257,7 @@ export const eurasiaMonitorIssues: EurasiaMonitorIssue[] = [
     id: "2026-12-11",
     title: "CAPES-Eurasia News Monitor",
     date: "2026-12-11",
+    docUrl: "/Assets/EurasiaMonitor/CAPES-Eurasia-Monitor-2026-12-11.docx",
     sections: [
       {
         category: "Political",
