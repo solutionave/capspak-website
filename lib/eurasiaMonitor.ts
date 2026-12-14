@@ -1576,6 +1576,158 @@ export const eurasiaMonitorIssues: EurasiaMonitorIssue[] = [
     ],
   },
   {
+    id: "2026-12-02",
+    title: "CAPES-Eurasia News Monitor",
+    date: "2026-12-02",
+    docUrl: "/Assets/EurasiaMonitor/CAPES-Eurasia-Monitor-2026-12-02.docx",
+    sections: [
+      {
+        category: "Political",
+        items: [
+          {
+            text: "Pakistan and Russia have agreed to strengthen counterterrorism cooperation. A joint statement issued after talks between Prime Minister Shehbaz Sharif and President Vladimir Putin in Moscow called for immediate measures to stop militant groups from using Afghan territory to threaten regional security.",
+            href: "https://www.arabnews.pk/pakistan/pakistan-russia-pledge-counterterrorism-cooperation-oppose-militant-use-of-afghan-soil-3008712"
+          },
+          {
+            text: "Russia has expelled Denmark's military attaché, the Russian Foreign Ministry said on Tuesday. Moscow described the move as a retaliatory measure.",
+            href: "https://www.reuters.com/world/russia-expels-denmarks-military-attache-retaliatory-move-2026-12-01/"
+          },
+          {
+            text: "The UN Human Rights Monitoring Mission in Ukraine (HRMMU) warned that Russia is confiscating homes belonging to displaced Ukrainians in occupied parts of Donetsk, Luhansk, Kherson and Zaporizhzhia. It described the practice as a \"mass confiscation\" policy that is prohibited by international humanitarian law.",
+            href: "https://www.jurist.org/news/2026/12/un-monitors-warn-russia-is-carrying-out-mass-confiscation-of-displaced-ukrainians-homes/"
+          }
+        ]
+      },
+      {
+        category: "Diplomatic",
+        items: [
+          {
+            text: "Prime Minister Shehbaz Sharif's official visit to Russia has yielded 17 bilateral documents. They include the leaders' joint statement and cooperation agreements on research and development, higher education and space exploration.",
+            href: "https://tass.com/politics/2227855"
+          },
+          {
+            text: "Russian Foreign Minister Sergey Lavrov held talks with Pakistani Deputy Prime Minister and Foreign Minister Mohammad Ishaq Dar in Moscow on Tuesday. The meeting took place ahead of the Putin–Sharif talks.",
+            href: "https://aa.com.tr/en/eurasia/russian-pakistani-foreign-ministers-meet-ahead-of-putin-sharif-talks/4143955"
+          },
+          {
+            text: "President Putin promised to help Pakistan, which currently holds the chairmanship of the Shanghai Cooperation Organization (SCO).",
+            href: "https://tass.com/politics/2227773"
+          },
+          {
+            text: "US envoy Jared Kushner, President Donald Trump's son-in-law, said negotiators had made \"a lot of progress\" after briefing US senators on efforts to end the war in Ukraine. Democrats who attended said they still lacked faith that the administration's approach would yield results, and new Ukraine talks are expected soon.",
+            href: "https://www.reuters.com/world/us/trump-envoys-give-classified-us-senate-briefing-new-ukraine-talks-loom-2026-12-01/"
+          },
+          {
+            text: "President Putin will hold talks with Armenian Prime Minister Nikol Pashinyan, who is visiting Moscow. The Kremlin had earlier announced the visit for December 2.",
+            href: "https://tass.com/politics/2227929"
+          },
+          {
+            text: "Russia expects Uzbek President Shavkat Mirziyoyev to make a state visit in May 2027, President Putin announced.",
+            href: "https://tass.com/politics/2227913"
+          },
+          {
+            text: "Foreign Minister Lavrov and his Turkmen counterpart Rashid Meredov discussed bilateral relations by telephone. They also discussed preparations for the 35th anniversary of diplomatic ties between the two countries.",
+            href: "https://www.trend.az/casia/turkmenistan/4252558.html"
+          },
+          {
+            text: "The UK government summoned Russia's top diplomat in London on Tuesday after a British diplomatic residence in Kyiv was damaged by drone fragments.",
+            href: "https://www.scmp.com/news/world/russia-central-asia/article/3376439/russia-launches-drones-ukraine-zelensky-warns-ballistic-missile-threat"
+          },
+          {
+            text: "Ukraine and Canada have launched a strategic \"2+2\" dialogue between their foreign and defence ministers. The aim is to coordinate foreign and defence policies and turn agreements into concrete action. The launch took place at NATO headquarters.",
+            href: "https://www.ukrinform.net/rubric-polytics/4190621-ukraine-and-canada-launch-22-strategic-dialogue-at-nato-headquarters.html"
+          },
+          {
+            text: "Belarusian President Alexander Lukashenko arrived in Vietnam for a three-day official visit, according to the Belarusian presidency.",
+            href: "https://aa.com.tr/en/eurasia/belarusian-president-arrives-in-vietnam-for-3-day-official-visit/4144351"
+          },
+          {
+            text: "Senior Lithuanian and Belarusian officials met for the first time in over six years. Lithuanian Prime Minister Mindaugas Sinkevicius said Belarus's Deputy Foreign Minister Igor Sekreta met Lithuanian foreign ministry official Darius Skusevicius.",
+            href: "https://www.kyivpost.com/post/91760"
+          },
+          {
+            text: "Kyrgyz Foreign Minister Jeenbek Kulubaev met Austrian Federal Council President Christine Schwarz-Fuchs in Bishkek on November 30, 2026. They reviewed the current state and prospects of Kyrgyz-Austrian relations.",
+            href: "https://www.trend.az/casia/kyrgyzstan/4252510.html"
+          }
+        ]
+      },
+      {
+        category: "Economic / Commerce",
+        items: [
+          {
+            text: "Kazakhstan's Ambassador to Pakistan, Dr. Yerkin Tukumov, said on Tuesday that the two countries want to turn their newly established strategic partnership into tangible gains in trade, transit and education. He set a target of raising bilateral trade from the current US$252 million to around US$1 billion annually within the next couple of years.",
+            href: "https://www.app.com.pk/national/kazakhstan-eyes-around-us-1-billion-trade-with-pakistan-as-ties-enter-new-chapter-says-envoy/"
+          },
+          {
+            text: "Russia will cut this year's domestic borrowing programme by 200-300 billion roubles, to 6.2-6.3 trillion roubles. It also expects to borrow less than budgeted in 2027, Finance Minister Anton Siluanov said.",
+            href: "https://www.reuters.com/world/russia-borrow-200-billion-300-billion-roubles-less-than-planned-2026-siluanov-2026-12-01/"
+          },
+          {
+            text: "Germany's Foreign Ministry confirmed that parliamentary amendments to the 2027 federal budget have not reduced the €11.612 billion earmarked for Ukraine. The entire allocation is dedicated to supporting the country.",
+            href: "https://www.ukrinform.net/rubric-ato/4190580-german-foreign-ministry-confirms-116b-in-aid-for-ukraine-in-2027.html"
+          },
+          {
+            text: "Fitch Ratings has upgraded its outlook for Kazakhstan's banking sector from neutral to improving for 2027. It cited stronger lending opportunities and a gradual recovery in profitability.",
+            href: "https://astanatimes.com/2026/12/fitch-upgrades-kazakhstans-banking-sector-outlook-to-improving-for-2027/"
+          },
+          {
+            text: "Kazakhstan's sovereign wealth fund Samruk-Kazyna repurchased its stake in the company running the Bogatyr coal mine. The buyback came two days before the fund's head was detained on corruption charges.",
+            href: "https://www.bloomberg.com/news/articles/2026-12-01/kazakh-wealth-fund-buys-back-coal-mine-stake-as-ceo-detained"
+          }
+        ]
+      },
+      {
+        category: "Defence / Military",
+        items: [
+          {
+            text: "Pakistan's Chief of Defence Forces (CDF) and Chief of Army Staff (COAS), Field Marshal Syed Asim Munir, met Russia's top military leadership in Moscow on Tuesday. They discussed bilateral defence cooperation, regional security challenges and the evolving international situation.",
+            href: "https://minutemirror.com.pk/cdf-asim-meets-russias-top-military-commander-in-moscow-667927/"
+          },
+          {
+            text: "NATO allies do not currently support shooting down Russian missiles over Ukraine, Secretary-General Mark Rutte said. He was pushing back on a contested Polish proposal meant to stop Russian projectiles from threatening the alliance.",
+            href: "https://www.bloomberg.com/news/articles/2026-12-01/nato-opposes-shooting-down-russian-missiles-over-ukraine"
+          },
+          {
+            text: "Kyrgyzstan's border guards will conduct combat readiness exercises on December 1-4.",
+            href: "https://akipress.com/news:934000:Kyrgyzstan_s_border_guards_to_conduct_combat_readiness_exercises_on_December_1-4/"
+          },
+          {
+            text: "Belarusian and Chinese military representatives met at the Minsk Military Commandant's Office. They exchanged experience on the functions and responsibilities of their respective areas of activity and discussed further cooperation.",
+            href: "https://reform.news/en/chinese-military-delegation-arrives-in-belarus/"
+          },
+          {
+            text: "The EU naval operation EUNAVFOR ATALANTA carried out its \"first-ever\" boarding of a suspected Russian shadow fleet tanker in the Arabian Sea, EU foreign policy chief Kaja Kallas said.",
+            href: "https://aa.com.tr/en/europe/eu-naval-mission-boards-suspected-russian-shadow-fleet-tanker-in-arabian-sea/4144601"
+          },
+          {
+            text: "Western allies will consider stepping up boarding operations and inspections at sea to disrupt Russia's \"shadow fleet\" of oil tankers, according to a note prepared for a ministerial meeting on Friday. The move could increase tensions with Moscow.",
+            href: "https://www.reuters.com/world/europe/western-allies-weigh-more-ship-boardings-disrupt-russias-shadow-fleet-2026-12-01/"
+          },
+          {
+            text: "The Belarusian Ministry of Defence has decided to reorganise the Special Operations Forces (SOF) into airborne assault troops.",
+            href: "https://militarnyi.com/en/news/belarus-reorganized-sof-airborne-assault-troops/"
+          },
+          {
+            text: "US President Donald Trump said on Tuesday that Turkey has agreed to \"get rid of\" its Russian defence systems. This would let Washington legally sell Ankara the F-35 fighter jets it has long wanted to buy.",
+            href: "https://www.reuters.com/world/middle-east/trump-says-turkey-has-agreed-get-rid-russian-missile-defense-systems-2026-12-01/"
+          },
+          {
+            text: "Russian state-owned defence group Rostec plans to display its 305E guided missile in China for the first time at Airshow China, which opens on 7 December. Its High-Precision Weapons subsidiary will exhibit the missile, which was designed for attack helicopters.",
+            href: "https://defence-industry.eu/russias-rostec-to-give-305e-helicopter-launched-missile-its-china-debut-at-december-airshow/"
+          },
+          {
+            text: "Germany and Ukraine signed a letter of intent that would allow the Bundeswehr to use Delta, the system Ukraine's armed forces use to coordinate combat operations.",
+            href: "https://www.escudodigital.com/en/defense/europe/germany-signs-agreement-ukraine-use-delta-combat-management-system-rivals-palantirs-maven.html"
+          },
+          {
+            text: "Lithuania will deploy additional military units to its border with Russia's Kaliningrad Oblast and strengthen border security. President Gitanas Nauseda said this responds to potential Russian provocations.",
+            href: "https://kyivindependent.com/lithuania-to-reinforce-troops-along-russias-kaliningrad-border-amid-threat-of-provocations/"
+          }
+        ]
+      }
+    ],
+  },
+  {
     id: "2026-12-01",
     title: "CAPES-Eurasia News Monitor",
     date: "2026-12-01",
