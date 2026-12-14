@@ -557,4 +557,185 @@ export const eurasiaMonitorIssues: EurasiaMonitorIssue[] = [
       }
     ],
   },
+  {
+    id: "2026-12-08",
+    title: "CAPES-Eurasia News Monitor",
+    date: "2026-12-08",
+    docUrl: "/Assets/EurasiaMonitor/CAPES-Eurasia-Monitor-2026-12-08.docx",
+    sections: [
+      {
+        category: "Political",
+        items: [
+          {
+            text: "US Defense Secretary Pete Hegseth is preparing to halt all support to Ukraine and withdraw thousands of troops from Europe if Congress cannot reach a government spending deal, according to a draft memo obtained by The Wall Street Journal.",
+            href: "https://www.wsj.com/politics/policy/trump-government-shutdown-military-foreign-aid-35ef9d70"
+          },
+          {
+            text: "NATO chief Mark Rutte said on Monday that the presence of NATO forces in eastern member states will not be part of any Ukraine peace talks, after Russia signalled that a post-war security framework for Europe should be up for discussion.",
+            href: "https://www.reuters.com/business/aerospace-defense/natos-eastern-positions-not-up-discussion-any-peace-talks-rutte-says-2026-12-07/"
+          },
+          {
+            text: "The first round of negotiations on the \"Eurasian Charter for Diversity and Multipolarity in the 21st Century\" will commence in Minsk on December 9.",
+            href: "https://news.by/eng/news/politika/negotiations-on-eurasian-charter-for-multipolarity-to-begin-on-december-9"
+          },
+          {
+            text: "Russia's State Duma Speaker Vyacheslav Volodin has been re-elected as Chairman of the Parliamentary Assembly of the Belarus-Russia Union State.",
+            href: "https://www.sb.by/en/volodin-re-elected-as-chair-of-union-state-parliamentary-assembly.html"
+          },
+          {
+            text: "Kazakhstan's President Kassym-Jomart Tokayev has signed a law ratifying the UN Convention against Cybercrime.",
+            href: "https://www.trend.az/casia/kazakhstan/4255031.html"
+          },
+          {
+            text: "Azamat Kadyraliev has been dismissed as Deputy Head of the Presidential Administration of Kyrgyzstan.",
+            href: "https://www.trend.az/casia/kyrgyzstan/4254862.html"
+          },
+          {
+            text: "The head of Russia's biggest business lobby said changing the law to allow Central Bank Governor Elvira Nabiullina to remain in office is an option, as more officials voice support for giving her another term.",
+            href: "https://www.bloomberg.com/news/articles/2026-12-07/russia-business-lobby-head-open-to-lifting-nabiullina-term-limit"
+          }
+        ]
+      },
+      {
+        category: "Diplomatic",
+        items: [
+          {
+            text: "Russian Foreign Minister Sergey Lavrov discussed the crisis involving Iran in a phone call with his Iranian counterpart Abbas Araghchi, the Russian Foreign Ministry said.",
+            href: "https://aa.com.tr/en/world/russian-iranian-foreign-ministers-discuss-iran-crisis-in-phone-call/4151008"
+          },
+          {
+            text: "Ukrainian President Volodymyr Zelenskyy will visit Finland on Tuesday for an international summit aimed at securing more funding to build and renovate civilian shelters in Ukraine, the Finnish government said.",
+            href: "https://www.reuters.com/world/europe/zelenskiy-visit-finland-summit-ukraines-civilian-defence-2026-12-08/"
+          },
+          {
+            text: "Belarusian Foreign Minister Maxim Ryzhenkov met UN Under-Secretary-General Li Junhua and discussed progress in implementing the 2030 Agenda for Sustainable Development.",
+            href: "https://news.by/eng/news/v_mire/belarus-foreign-minister-meets-with-un-deputy-secretary-general"
+          },
+          {
+            text: "HH Sayyid Theyazin bin Haitham Al Said, Deputy Prime Minister for Economic Affairs, met Belarusian President Alexander Lukashenko in Muscat on Monday to discuss strengthening bilateral economic and investment cooperation.",
+            href: "https://www.muscatdaily.com/2026/12/07/oman-belarus-seek-to-accelerate-joint-investment-projects/"
+          },
+          {
+            text: "Kremlin spokesman Dmitry Peskov said there are currently no plans to hold a new round of Russia-US-Ukraine trilateral talks before the end of this year.",
+            href: "https://www.chinadailyasia.com/hk/article/643886"
+          },
+          {
+            text: "President Zelenskyy urged the United States on Monday to stop balancing its approach between Kyiv and Russian President Vladimir Putin, saying it was time for Washington to be decisive in supporting Ukraine.",
+            href: "https://www.reuters.com/business/media-telecom/london-zelenskiy-says-russia-wants-destroy-uks-financial-centre-2026-12-07/"
+          },
+          {
+            text: "President Lukashenko has arrived in the UAE on a working visit. He will attend the UN Water Conference in Abu Dhabi and hold talks with foreign counterparts to intensify interaction in areas of mutual interest.",
+            href: "https://news.by/eng/news/prezident/lukashenko-arrives-in-uae-for-un-water-conference-and-bilateral-talks"
+          },
+          {
+            text: "Hong Kong Acting Secretary for Security Michael Cheuk and Belarusian Deputy Minister of Justice Irina Stepuro signed a bilateral agreement on mutual legal assistance in criminal matters.",
+            href: "https://www.news.gov.hk/eng/2026/12/20261207/20261207_203939_565.html?type=ticker"
+          },
+          {
+            text: "President Tokayev met King Philippe of the Belgians on December 7 on the sidelines of the Conference on Humanity in War in Jordan, discussing bilateral cooperation, investment and new joint projects.",
+            href: "https://astanatimes.com/2026/12/tokayev-invites-belgian-companies-to-join-kazakhstans-infrastructure-projects/"
+          },
+          {
+            text: "Kyrgyz Deputy Minister of Economy and Commerce Mederbek Tumanov met Nicolas de Bouillane de Lacoste, Special Representative for Central Asia and Connectivity. They discussed Kyrgyz-French trade and economic relations, the bilateral legal framework and mechanisms for economic cooperation.",
+            href: "https://egov.kg/en/ministry/economy/news/53375"
+          }
+        ]
+      },
+      {
+        category: "Economic / Commerce",
+        items: [
+          {
+            text: "A delegation of the Quetta Chamber of Commerce and Industry held a meeting in St. Petersburg with Pakistan's Honorary Consul General Dr Abdul Rauf Rind and Deputy Honorary Consul General Saifullah.",
+            href: "https://www.dawn.com/news/2049769/quetta-traders-discuss-business-scope-in-russia"
+          },
+          {
+            text: "The IMF expects Ukraine's GDP to decline by 0.8% in 2026 and 1% in 2027, citing Russian attacks on infrastructure.",
+            href: "https://unn.ua/en/news/the-imf-has-downgraded-its-forecast-again-ukraines-economy-will-contract-in-2026"
+          },
+          {
+            text: "Russian importers have purchased Nvidia semiconductors and equipment worth more than €100 million, according to an investigation by Finnish public broadcaster Yle.",
+            href: "https://odessa-journal.com/over-300-intermediary-companies-helped-channel-nvidia-technology-into-russia"
+          },
+          {
+            text: "The 71st session of the Belarus-Russia Union State Parliamentary Assembly, held in Moscow on December 7, approved the Union State's 2027 budget in two readings.",
+            href: "https://www.sb.by/en/belarus-russia-union-state-s-2027-budget-adopted-at-parliamentary-assembly-session.html"
+          },
+          {
+            text: "Trade officials from Iran and Belarus signed five MoUs in industry and mines, transfer of technical know-how and manufacturing machinery.",
+            href: "https://en.mehrnews.com/news/249970/Tehran-Mink-ink-5-coop-MoUs-in-industrial-mining-sectors"
+          },
+          {
+            text: "Kazakhstan will procure a communications satellite from a Chinese manufacturer for the first time. Its Republican Center of Space Communications has signed an agreement with China Great Wall Industry Corporation to supply the KazSat-3R satellite communications system.",
+            href: "https://kz.kursiv.media/en/2026-12-08/engk-nknk-kazakhstan-to-procure-a-communications-satellite-from-china-for-the-first-time/"
+          },
+          {
+            text: "The National Bank of Kazakhstan plans to build its own data center in Almaty with an approved budget of up to USD 37.6 million.",
+            href: "https://timesca.com/kazakhstans-central-bank-plans-29-2-million-almaty-data-center/"
+          },
+          {
+            text: "Kyrgyzstan's unemployment rate is projected at 4% in 2026 and 2027, according to the IMF's World Economic Outlook.",
+            href: "https://akipress.com/news:935025:Unemployment_in_Kyrgyzstan_to_remain_at_4__until_2027_-_IMF/"
+          },
+          {
+            text: "Russia will stop publishing electricity consumption figures under a government decree restricting access to a wide range of power sector data, removing a closely watched indicator of economic activity.",
+            href: "https://www.themoscowtimes.com/2026/12/07/russia-hides-power-sector-data-amid-security-concerns-a812466"
+          },
+          {
+            text: "UniCredit's Russian subsidiary has filed a claim of around 47.1 billion roubles ($566.82 million) in a Moscow court against the Italian bank's German subsidiary HVB, legal filings showed.",
+            href: "https://www.reuters.com/legal/transactional/unicredit-russia-suing-banks-german-unit-over-500-million-legal-filings-show-2026-12-07/"
+          }
+        ]
+      },
+      {
+        category: "Defence / Military",
+        items: [
+          {
+            text: "Russia is reportedly offering India access to its advanced S-500 air defence system, contingent upon India purchasing five more S-400 regiments.",
+            href: "https://timesofislamabad.com/07-12-2026/russia-offers-india-s-500-access-for-more-s-400-buys/"
+          },
+          {
+            text: "Wang Yi, Member of the CPC Central Committee Political Bureau and Director of the Office of the Central Commission for Foreign Affairs, will hold a trilateral security meeting in Beijing with Russian Security Council Secretary Sergei Shoigu and Mongolian National Security Council Secretary Byambajargal Altangerel.",
+            href: "https://news.cgtn.com/news/2026-12-07/China-Russia-and-Mongolia-to-hold-meeting-of-High-Representatives-for-Security-Issues-1SGKmpE7bd6/p.html"
+          },
+          {
+            text: "Germany's foreign intelligence service (BND) is preparing to expand support for Ukraine by supplying targeting data and sending personnel there following a law reform, public broadcaster ARD reported.",
+            href: "https://kyivindependent.com/german-intelligence-to-help-ukraine-target-sites-in-russia-public-broadcaster-says/"
+          },
+          {
+            text: "NATO Secretary General Mark Rutte said roughly 700,000 Russians have died during the full-scale invasion of Ukraine, the highest death toll yet from a public official.",
+            href: "https://www.bloomberg.com/news/articles/2026-12-07/russian-death-toll-in-ukraine-reaches-700-000-nato-s-rutte-says"
+          },
+          {
+            text: "President Zelenskyy said on Monday that British Prime Minister Andy Burnham informed him in London that the UK had decided to supply Ukraine with additional Storm Shadow missiles.",
+            href: "https://aa.com.tr/en/russia-ukraine-war/zelenskyy-says-uk-to-provide-ukraine-with-additional-storm-shadow-missiles/4151127"
+          },
+          {
+            text: "Dutch Defence Minister Dilan Yeşilgöz-Zegerius announced an additional €350 million to buy US weapons for Ukraine under the PURL initiative.",
+            href: "https://united24media.com/war-in-ukraine/netherlands-pledges-additional-eur350-million-for-us-weapons-as-winter-strikes-hit-ukraine-25024"
+          },
+          {
+            text: "Russia has put numbers on its S-71 family of jet-powered strike weapons for the first time, showing two versions each of the S-71K and S-71M at Airshow China 2026 in Zhuhai.",
+            href: "https://defence-blog.com/russia-shows-s-71-drone-missiles-at-chinas-biggest-airshow/"
+          },
+          {
+            text: "Ukrainian forces are using Britain's Skynet satellite system to help coordinate attacks on disputed territories, notably the Crimean Peninsula, according to Russian analyst Andrey Marochko.",
+            href: "https://militarywatchmagazine.com/article/british-skynet-satellites-supporting-ukrainian-strikes"
+          },
+          {
+            text: "Ukraine is setting up a permanent Long-Range (Global) Effects Command to coordinate strikes deep inside Russia, replacing a temporary joint center. Additional units are also being considered.",
+            href: "https://thedefensepost.com/2026/12/07/ukraine-command-deep-strikes-russia/"
+          }
+        ]
+      },
+      {
+        category: "Miscellaneous",
+        items: [
+          {
+            text: "Kazakhstan plans to launch three new KazEOSat-MR Earth observation satellites in 2027, expanding its ability to monitor national territory and obtain up-to-date information on changes across the country.",
+            href: "https://qazinform.com/news/kazakhstan-to-launch-three-homegrown-satellites-b9ab04"
+          }
+        ]
+      }
+    ],
+  },
 ];
