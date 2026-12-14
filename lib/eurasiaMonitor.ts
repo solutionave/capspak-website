@@ -1246,6 +1246,175 @@ export const eurasiaMonitorIssues: EurasiaMonitorIssue[] = [
     ],
   },
   {
+    id: "2026-12-04",
+    title: "CAPES-Eurasia News Monitor",
+    date: "2026-12-04",
+    docUrl: "/Assets/EurasiaMonitor/CAPES-Eurasia-Monitor-2026-12-04.docx",
+    sections: [
+      {
+        category: "Political",
+        items: [
+          {
+            text: "Afghanistan's Taliban administration is seeking observer status in the Eurasian Economic Union (EAEU). Russia's Special Envoy for Afghanistan, Zamir Kabulov, said it must meet certain conditions and secure the approval of all member states.",
+            href: "https://thekabultribune.com/en/0012128"
+          },
+          {
+            text: "Kyrgyzstan outlined its priorities for its 2027–2028 membership of the UN Security Council on December 3. They were presented at the 33rd Ministerial Council of the Organization for Security and Co-operation in Europe (OSCE) in Lugano, Switzerland.",
+            href: "https://www.trend.az/casia/kyrgyzstan/4253650.html"
+          }
+        ]
+      },
+      {
+        category: "Diplomatic",
+        items: [
+          {
+            text: "Kazakhstan's Ambassador to Pakistan, H.E. Dr. Yerkin Tukumov, met Mr. Tazeen Akhtar, Editor-in-Chief of Pakistan in the World, and Mr. Muzaffar Bashir, Chief Reporter of Daily The Spokesman. They discussed stronger media cooperation and joint media projects between Kazakhstan and Pakistan.",
+            href: "https://www.gov.kz/org/mfa-islamabad/press/news/details/1342323?lang=en"
+          },
+          {
+            text: "US Secretary of State Marco Rubio told top NATO diplomats that Russia is not serious about negotiating a Ukraine peace deal, according to officials briefed on the discussion. This contradicts a more optimistic outlook the Trump administration presented to Congress earlier in the week.",
+            href: "https://www.wsj.com/world/rubio-told-nato-officials-russia-isnt-serious-about-peace-in-ukraine-8d4afd14"
+          },
+          {
+            text: "Russia summoned the French and British ambassadors on Thursday over an alleged transcript of a conversation between French President Emmanuel Macron and British Prime Minister Andy Burnham. It purportedly shows Macron calling for the war to be extended \"until at least 2029\" and Burnham hoping Russia would lose Crimea and Kaliningrad. France and Britain say it is forged.",
+            href: "https://english.alarabiya.net/News/world/2026/12/04/russia-summons-envoys-over-macronburnham-transcript-ridiculed-as-fake"
+          },
+          {
+            text: "Russia threatened retaliatory measures against the US unless Washington immediately releases Mikhail Akinchenko, a correspondent for Russian state broadcaster Channel One. He was detained by the Department of Homeland Security.",
+            href: "https://www.bloomberg.com/news/articles/2026-12-03/russia-threatens-retaliation-over-journalist-s-detention-in-us"
+          },
+          {
+            text: "EU countries and Norway agreed on Thursday to tighten visa restrictions for Russian nationals, including curbs on tourist visas. The move aims to address security concerns and maintain pressure on Russia over its invasion of Ukraine.",
+            href: "https://www.themoscowtimes.com/2026/12/03/eu-ministers-agree-to-further-tighten-visa-restrictions-for-russians-a812445"
+          },
+          {
+            text: "Mexican President Claudia Sheinbaum said on Thursday that Mexican citizens are being recruited to fight in the Russia-Ukraine war. Mexican authorities are in contact with the Russian embassy to address the issue.",
+            href: "https://www.reuters.com/world/americas/mexico-talks-with-russia-over-citizens-recruited-ukraine-war-president-says-2026-12-03/"
+          },
+          {
+            text: "Armenian Prime Minister Nikol Pashinyan and Russian President Vladimir Putin met in Moscow on Wednesday to discuss Armenia's foreign policy. Putin told Pashinyan that Armenia cannot be a member of both the EU and the EAEU at the same time.",
+            href: "https://www.euronews.com/2026/12/03/pashinyan-and-putin-acknowledge-differences-but-vow-to-overcome-them-in-moscow-meeting"
+          },
+          {
+            text: "Russian Foreign Ministry Spokesperson Maria Zakharova reiterated a call for foreign governments to evacuate their diplomatic missions from Kyiv. This followed a deadly bombardment that damaged the German Embassy building and the city's historic National Opera House.",
+            href: "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html"
+          },
+          {
+            text: "Ukraine's Minister of Agrarian Policy and Food, Taras Vysotskyi, said Kyiv is not currently negotiating with Belarus on the possible rail transit of Ukrainian grain to Baltic Sea ports.",
+            href: "https://ukragroconsult.com/en/news/ukraine-is-not-negotiating-with-belarus-on-grain-transit-to-baltic-ports/"
+          },
+          {
+            text: "Kazakhstan's Foreign Minister Mukhtar Tleuberdi attended the 33rd OSCE Ministerial Council on December 3. Participants discussed pressing security challenges across the OSCE area and the organization's adaptation to contemporary realities.",
+            href: "https://qazinform.com/news/kazakhstan-reaffirms-commitment-to-dialogue-and-security-in-osce-area-ec1f51"
+          },
+          {
+            text: "Kyrgyzstan and the OSCE signed a new agreement to strengthen their partnership and expand cooperation through the OSCE Programme Office in Bishkek.",
+            href: "https://caspianpost.com/kyrgyzstan/kyrgyzstan-osce-sign-agreement-to-strengthen-cooperation"
+          }
+        ]
+      },
+      {
+        category: "Economic / Commerce",
+        items: [
+          {
+            text: "Prime Minister Shehbaz Sharif was scheduled to meet Russian officials in St. Petersburg on Thursday, according to his office. Talks were to focus on expanding trade, investment and economic cooperation between Pakistan and Russia.",
+            href: "https://www.arabnews.pk/pakistan/pakistan-pm-to-meet-russian-officials-in-st-petersburg-to-discuss-trade-and-investment-3008846"
+          },
+          {
+            text: "The US Department of Commerce extended for one year an order temporarily revoking the export privileges of Russia's S7 Airlines.",
+            href: "https://tass.com/economy/2229209"
+          },
+          {
+            text: "Ukrainian attacks on Russian oil refining are taking a growing toll on state finances, with fuel supply subsidies on track for a record this year. Finance Ministry data show subsidies of 405.9 billion rubles ($4.9 billion) in November, taking the year's total to 2.04 trillion rubles.",
+            href: "https://www.bloomberg.com/news/articles/2026-12-03/ukraine-s-refinery-strikes-leave-russia-facing-record-fuel-bill"
+          },
+          {
+            text: "Armenian Prime Minister Nikol Pashinyan said he believes the political issue behind Russia's restrictions on Armenian goods has been resolved. He said the remaining issues should be settled at the working level.",
+            href: "https://armenpress.am/en/article/1267322"
+          },
+          {
+            text: "Serbia's Russian-owned oil company NIS has requested another waiver from US sanctions. It is seeking a special licence from the US Treasury Department to keep operating after its current waiver expires on December 11.",
+            href: "https://www.reuters.com/business/energy/serbias-russian-owned-nis-oil-firm-seeks-us-sanctions-waiver-extension-2026-12-03/"
+          },
+          {
+            text: "Ukraine has begun implementing a plan to replace the dollar with the euro as the reference currency for the hryvnia's official exchange rate. The central bank said the shift is part of efforts to strengthen economic ties with the EU.",
+            href: "https://www.reuters.com/business/finance/ukraine-switch-reference-currency-euro-central-bank-says-2026-12-03/"
+          },
+          {
+            text: "Belarus's gold and foreign exchange reserves fell by $567.8 million in November to $13.692 billion as of December 1, 2026, marking a third consecutive month of decline.",
+            href: "https://en.belsat.eu/96850456/belaruss-gold-and-forex-reserves-drop-by-5678-million-in-november"
+          },
+          {
+            text: "Uzbekistan's Tashkent Special Economic Zone and the Minsk Free Economic Zone of Belarus signed a memorandum of cooperation to strengthen business ties and promote joint investment projects.",
+            href: "https://www.trend.az/casia/uzbekistan/4253547.html"
+          },
+          {
+            text: "Kazakhstan and China are seeking to expand industrial cooperation, investment and transport connectivity. At the fourth Kazakhstan-China Forum on Interregional Cooperation in Nanjing, Deputy Prime Minister and Minister of National Economy Serik Zhumangarin cited 318 projects involving Chinese companies, worth $124.6 billion.",
+            href: "https://astanatimes.com/2026/12/kazakhstan-and-china-advance-124-6-billion-investment-portfolio/"
+          },
+          {
+            text: "Kazakhstan and Turkmenistan are moving to simplify cross-border cargo transport by introducing a permit-free system and removing entry fees for carriers from both countries.",
+            href: "https://caspianpost.com/kazakhstan/kazakhstan-turkmenistan-move-toward-permit-free-cargo-transportation"
+          },
+          {
+            text: "Kyrgyz Energy Minister Altynbek Rysbekov met Meerim Kozhokmatova, Director of the Regional Project Support Center for SCO Countries. They discussed potential cooperation in preparing and supporting energy investment projects.",
+            href: "https://www.trend.az/casia/kyrgyzstan/4253811.html"
+          }
+        ]
+      },
+      {
+        category: "Defence / Military",
+        items: [
+          {
+            text: "Russia and Vietnam want to expand dialogue and coordination on arms control, disarmament and nonproliferation. This followed a working meeting between Russian Deputy Foreign Minister Sergey Ryabkov and Hoang Thi Thanh Nga, Director of the Multilateral Diplomacy and International Relations Department at Vietnam's Foreign Ministry.",
+            href: "https://tass.com/politics/2229225"
+          },
+          {
+            text: "Iran and Russia agreed during talks in Moscow to finalize a civil defence cooperation document within two months, according to Iran's civil defence chief, Brigadier General Gholamreza Jalali.",
+            href: "https://caspianpost.com/iran/iran-russia-move-forward-with-civil-defense-cooperation-pact"
+          },
+          {
+            text: "Russia vowed \"symmetrical actions\" on Thursday if Poland follows through on a proposal to shoot down drones and missiles over Ukraine that are heading towards NATO territory.",
+            href: "https://www.politico.eu/article/russia-threatens-poland-over-proposal-to-shoot-down-missiles-over-ukraine/"
+          },
+          {
+            text: "Representatives of 16 countries signed a joint declaration at the close of the South-Eastern Europe Defence Ministerial (SEDM). It includes Moldova's demand for the unconditional withdrawal of Russian troops and military equipment from Transnistria.",
+            href: "https://kyivindependent.com/moldovas-call-for-russian-troop-withdrawal-from-transnistria-included-in-regional-defense-declaration/"
+          },
+          {
+            text: "Russia's Defence Ministry, citing foreign media reports, said European leaders are discussing plans to destabilize Kaliningrad, a key Russian naval and missile outpost on the Baltic. It said the plans include a blockade and possible annexation.",
+            href: "https://aa.com.tr/en/eurasia/russia-says-european-leaders-discussing-plans-to-destabilize-kaliningrad/4146886"
+          },
+          {
+            text: "Armenian Prime Minister Nikol Pashinyan said Armenia and Russia have agreed to transfer full responsibility for security on Armenia's borders with Türkiye and Iran to Armenian border guards by January 1, 2029.",
+            href: "https://aa.com.tr/en/turkiye/armenia-to-take-over-security-on-borders-with-turkiye-iran-from-russian-guards/4146521"
+          },
+          {
+            text: "Ukraine's military plans to create a unified command for long-range strikes against Russia, bringing together a mission currently dispersed across the armed forces.",
+            href: "https://www.longwarjournal.org/archives/2026/12/ukraine-moves-to-create-unified-command-for-long-range-strikes.php"
+          },
+          {
+            text: "Germany will supply Ukraine with guided missiles for IRIS-T SLM air defence systems from Bundeswehr stocks.",
+            href: "https://www.ukrinform.net/rubric-ato/4191565-germany-to-supply-ukraine-with-batch-of-irist-missiles.html"
+          },
+          {
+            text: "Military healthcare cooperation was discussed in Minsk with representatives of Azerbaijan's military medical service. Talks covered medical support for military personnel and cooperation between the two countries' military and civilian healthcare systems.",
+            href: "https://report.az/en/military/azerbaijan-belarus-discuss-cooperation-in-military-healthcare"
+          }
+        ]
+      },
+      {
+        category: "Miscellaneous",
+        items: [
+          {
+            text: "Russia expanded its home-grown alternative to Elon Musk's Starlink on Thursday with a new group of satellites. According to the Defence Ministry, they were launched on a Soyuz rocket from the Plesetsk Cosmodrome in the Arkhangelsk region, about 800 km north of Moscow.",
+            href: "https://www.reuters.com/business/media-telecom/russia-expands-its-answer-elon-musks-starlink-with-new-satellite-launch-2026-12-03/"
+          }
+        ]
+      }
+    ],
+  },
+  {
     id: "2026-12-03",
     title: "CAPES-Eurasia News Monitor",
     date: "2026-12-03",
