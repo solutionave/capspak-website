@@ -893,4 +893,124 @@ export const eurasiaMonitorIssues: EurasiaMonitorIssue[] = [
       }
     ],
   },
+  {
+    id: "2026-12-07",
+    title: "CAPES-Eurasia News Monitor",
+    date: "2026-12-07",
+    docUrl: "/Assets/EurasiaMonitor/CAPES-Eurasia-Monitor-2026-12-07.docx",
+    sections: [
+      {
+        category: "Political",
+        items: [
+          {
+            text: "Russia has said it is prepared to wait for Armenia to decide whether to pursue European Union membership or remain in the Eurasian Economic Union (EAEU). Kremlin spokesperson Dmitry Peskov made the remarks.",
+            href: "https://www.trtworld.com/article/483e016b8f80"
+          },
+          {
+            text: "President Volodymyr Zelenskyy arrived in Britain on Sunday for talks with Prime Minister Andy Burnham. He also visited Ukrainian pilots who are undergoing training there.",
+            href: "https://www.theguardian.com/world/2026/dec/07/ukraine-war-briefing-kyiv-and-moscow-in-strategic-stalemate-but-putin-poised-to-fight-through-winter-says-cia-chief"
+          }
+        ]
+      },
+      {
+        category: "Diplomatic",
+        items: [
+          {
+            text: "Ukraine's European allies have agreed on a framework for peace negotiations with Russia. It includes provisions to lift sanctions on Moscow gradually, in exchange for compliance with a peace agreement.",
+            href: "https://kyivindependent.com/europe-outlines-framework-for-russia-peace-talks-develops-sanctions-snapback-mechanism-politico-reports/"
+          },
+          {
+            text: "EU foreign policy chief Kaja Kallas said Jared Kushner, US President Donald Trump's son-in-law and Ukraine envoy, has \"taken in\" all of Russia's narratives.",
+            href: "https://www.reuters.com/world/eu-foreign-policy-chief-says-trumps-envoy-kushner-takes-in-russias-narratives-2026-12-06/"
+          },
+          {
+            text: "Russian President Vladimir Putin and Kyrgyz President Sadyr Japarov reaffirmed their commitment to the continued active development of bilateral relations. They spoke by telephone.",
+            href: "https://wisevoter.com/world/2026/12/06/putin-japarov-reaffirm-russia-kyrgyzstan-ties"
+          },
+          {
+            text: "Foreign Minister Andrii Sybiha said on Dec. 6 that Ukraine's foreign diplomatic missions have given no indication they intend to relocate from Kyiv. He described their continued presence as a sign of solidarity with Ukraine.",
+            href: "https://kyivindependent.com/no-foreign-embassies-plan-to-leave-kyiv-despite-renewed-russian-threats-sybiha-says/"
+          },
+          {
+            text: "Germany, France, the UK and Ukraine issued a joint statement calling on Russia to agree to a winter \"energy ceasefire\". They framed it as a first step towards a stop in hostilities.",
+            href: "https://www.trtworld.com/article/f540a04ea97c"
+          },
+          {
+            text: "President Zelenskyy said on Sunday that he discussed air defence, a planned drone agreement and security guarantees with British Defence Secretary Wes Streeting during his UK visit.",
+            href: "https://www.aa.com.tr/en/europe/ukrainian-president-discusses-air-defense-drone-deal-with-uk-defense-chief/4149853"
+          },
+          {
+            text: "Ukrainian Armed Forces Commander-in-Chief Mykhailo Drapatyi said on Sunday that freezing the war with Russia under current conditions would leave Ukraine in a \"weak position.\"",
+            href: "https://www.aa.com.tr/en/eurasia/ukraine-s-army-chief-says-ceasefire-with-russia-on-current-terms-would-leave-kyiv-in-a-weak-position-/4149972"
+          },
+          {
+            text: "Iranian President Masoud Pezeshkian called for a comprehensive strategic roadmap to expand cooperation with Belarus. He said the two countries' considerable potential should be turned into practical joint initiatives. He spoke in Tehran during a meeting with Belarusian Minister of Industry Andrei Kuznetsov.",
+            href: "https://www.tasnimnews.ir/en/news/2026/12/07/3767100/pezeshkian-urges-strategic-roadmap-to-boost-iran-belarus-ties"
+          },
+          {
+            text: "President Kassym-Jomart Tokayev of Kazakhstan met UN Secretary-General António Guterres and King Abdullah II of Jordan on Dec. 6 during a working visit to Jordan. They discussed international humanitarian law, regional security and bilateral cooperation ahead of the Humanity in War High-Level Conference.",
+            href: "https://astanatimes.com/2026/12/tokayev-meets-un-secretary-general-king-of-jordan-ahead-of-humanity-in-war-conference/"
+          },
+          {
+            text: "Qatar's Minister of State for Energy Affairs, Saad Sherida Al Kaabi, met Mongolian Deputy Prime Minister Dorjkhand Togmid. They discussed energy relations and cooperation between Qatar and Mongolia.",
+            href: "https://www.qatar-tribune.com/article/268373/business/minister-al-kaabi-meets-mongolian-deputy-prime-minister"
+          }
+        ]
+      },
+      {
+        category: "Economic / Commerce",
+        items: [
+          {
+            text: "Russian Deputy Prime Minister Alexander Novak acknowledged on Sunday that conditions in Russia's domestic fuel market remain difficult, following Ukrainian attacks.",
+            href: "https://www.aa.com.tr/en/eurasia/russian-deputy-prime-minister-says-domestic-fuel-market-conditions-remain-difficult-following-ukrainian-attacks/4149974"
+          },
+          {
+            text: "India and Russia are in talks to develop fourth-generation nuclear reactors. The talks follow a proposal from India's Atomic Energy Commission to expand bilateral civil nuclear cooperation. Rosatom CEO Aleksey Likhachev confirmed the discussions as New Delhi works to scale up its atomic power capacity sharply.",
+            href: "https://economictimes.indiatimes.com/news/defence/india-russia-in-talks-for-developing-fourth-generation-nuclear-reactors/articleshow/136511974.cms?from=mdr"
+          },
+          {
+            text: "The International Monetary Fund said on Sunday that it reached a staff-level agreement on the second and third reviews of Ukraine's $8.1 billion, four-year Extended Fund Facility arrangement.",
+            href: "https://www.globalbankingandfinance.com/imf-reaches-staff-level-agreement-ukraine/"
+          },
+          {
+            text: "Kyrgyzstan's Chairman of the Cabinet of Ministers, Adylbek Kasymaliev, outlined four priority areas for cooperation at the 18th Economic Cooperation Organization (ECO) summit in Tehran. They are trade and transport logistics, industrial cooperation, energy and tourism.",
+            href: "https://economist.kg/en/kyrgyzstan-presents-four-priority-areas-for-eco-cooperation/"
+          }
+        ]
+      },
+      {
+        category: "Defence / Military",
+        items: [
+          {
+            text: "Russia has withdrawn the launchers for its Iskander-M ballistic missile systems from occupied Crimea. Ukrainian Armed Forces Commander-in-Chief Lt. Gen. Mykhailo Drapatyi said this at a briefing.",
+            href: "https://militarnyi.com/en/news/russia-removes-iskander-missile-launchers-from-crimea/"
+          },
+          {
+            text: "Commander-in-Chief Drapatyi said Ukraine has cut its troop losses by 25% since the summer, comparing the figure with four months ago. Reinforcing key areas of the front line in the eastern Donbas has held back Russian advances and stabilised key sections of the front.",
+            href: "https://www.reuters.com/business/aerospace-defense/ukraine-cut-troop-losses-by-quarter-while-holding-back-russia-commander-says-2026-12-06/"
+          },
+          {
+            text: "Polish fighter jets intercepted a Russian Il-20 reconnaissance aircraft over the Baltic Sea.",
+            href: "https://www.trtworld.com/article/d29624b0080c"
+          },
+          {
+            text: "Private companies will be able to hunt Russian submarines and carry out strikes on vessels under plans by the UK's ruling Labour Party. The plans would outsource part of the British fleet.",
+            href: "https://www.pravda.com.ua/eng/news/2026/12/06/8066297/"
+          },
+          {
+            text: "An upgraded version of the European-made Ruta cruise missile is expected to enter Ukrainian service by the end of 2026. Destinus founder Mikhail Kokorich told the Guardian this in an interview published on Dec. 6.",
+            href: "https://kyivindependent.com/ukraine-expected-to-receive-upgraded-ruta-cruise-missiles-by-years-end-manufacturer-says/"
+          },
+          {
+            text: "Ukraine is expected to receive its first Swedish Gripen fighter jets in early 2027. The aircraft will join efforts to protect the country's airspace.",
+            href: "https://united24media.com/war-in-ukraine/ukraine-to-start-2027-with-a-major-air-force-upgrade-as-first-swedish-gripens-are-set-to-arrive-24987"
+          },
+          {
+            text: "Military units from France, Germany and Lithuania will hold exercises near the Lithuanian-Belarusian border in the coming weeks. French Foreign Minister Jean-Noël Barrot said this.",
+            href: "https://www.azernews.az/region/268771.html"
+          }
+        ]
+      }
+    ],
+  },
 ];
