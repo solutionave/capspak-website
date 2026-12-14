@@ -46,6 +46,15 @@ export default function EurasiaMonitorPage() {
               <p className="text-sm text-neutral-500">
                 Dated: {formatDate(issue.date)}
               </p>
+              {issue.docUrl && (
+                <a
+                  href={issue.docUrl}
+                  download
+                  className="mt-2 inline-block text-sm font-medium text-[#4d7a9e] hover:underline"
+                >
+                  Download Word document ↓
+                </a>
+              )}
             </header>
 
             {issue.sections.map((section) => (

@@ -13,6 +13,8 @@ export type EurasiaMonitorIssue = {
   title: string;
   /** ISO date (YYYY-MM-DD) */
   date: string;
+  /** Optional Word document for the issue, served from /public */
+  docUrl?: string;
   sections: EurasiaMonitorSection[];
 };
 
@@ -104,6 +106,147 @@ export const eurasiaMonitorIssues: EurasiaMonitorIssue[] = [
           {
             text: "Iraq dismissed reports that it intends to buy Russia's S-400 air defence system, saying military upgrades follow established programmes and allocated budgets. President Trump had recently said Iraq is looking at acquiring Turkey's Russian-made S-400 systems.",
             href: "https://middle-east-online.com/en/iraq-denies-reports-plans-purchase-russian-s-400-air-defence-system"
+          }
+        ]
+      }
+    ],
+  },
+  {
+    id: "2026-12-12",
+    title: "CAPES-Eurasia News Monitor",
+    date: "2026-12-12",
+    docUrl: "/Assets/EurasiaMonitor/CAPES-Eurasia-Monitor-2026-12-12.docx",
+    sections: [
+      {
+        category: "Political",
+        items: [
+          {
+            text: "Plans to significantly advance the EU membership bids of Ukraine, Moldova and Montenegro in December have been blocked at a key meeting of the EU Enlargement Working Party, with concerns raised over Ukrainian competition in farming and trucking.",
+            href: "https://kyivindependent.com/eu-membership-path-for-ukraine-moldova-montenegro-delayed-by-flurry-of-bilateral-complaints/"
+          },
+          {
+            text: "Kazakhstan will chair the Commonwealth of Independent States (CIS) Interstate Council on Space in 2027, following a council meeting in Astana.",
+            href: "https://astanatimes.com/2026/12/kazakhstan-to-chair-cis-interstate-council-on-space-in-2027/"
+          }
+        ]
+      },
+      {
+        category: "Diplomatic",
+        items: [
+          {
+            text: "A delegation of Russian company CRPT, led by Chairman of the Board Mikhail Dubin, called on Prime Minister Muhammad Shehbaz Sharif in Islamabad as Pakistan seeks Russian technological expertise for digitalisation and economic transformation.",
+            href: "https://www.pakistantoday.com.pk/2026/12/12/pakistan-seeks-russian-tech-expertise-to-accelerate-digitalisation-economic-transformation"
+          },
+          {
+            text: "Ukraine and Russia have signalled support for proposed ceasefires over Christmas and New Year, after their leaders held separate phone calls with US President Donald Trump.",
+            href: "https://www.bbc.com/news/articles/c6y80m73jd1go"
+          },
+          {
+            text: "Russian Foreign Minister Sergey Lavrov and Norwegian Foreign Minister Espen Barth Eide discussed bilateral relations and the state of affairs within the OSCE by telephone.",
+            href: "https://tass.com/politics/2233811"
+          },
+          {
+            text: "EU member states agreed on Friday to impose new sanctions on Russia over the war in Ukraine, including a visa ban on current and former Russian soldiers, while also seeking to limit Russian participation in sporting and cultural events.",
+            href: "https://www.belganewsagency.eu/press-releases/39673/eu-member-states-agree-on-new-sanctions-against-russia/"
+          },
+          {
+            text: "The US criticised Russia for obstructing efforts to strengthen UN sanctions on Sudan, even as both appeared to back a UN leadership candidate from the UAE, which is accused of arming one of Sudan's warring parties.",
+            href: "https://www.al-monitor.com/originals/2026/12/us-lashes-out-russia-sudan-despite-apparent-alignment-uae-un-bid"
+          },
+          {
+            text: "US President Donald Trump and Ukrainian President Volodymyr Zelensky separately announced a finalised Ukraine-Russia prisoner of war exchange, with Trump stating that 3,404 prisoners, 1,702 from each side, will return home.",
+            href: "https://kyivindependent.com/trump-zelensky-announce-largest-prisoner-exchange-of-russias-war/"
+          },
+          {
+            text: "Vietnam's National Assembly President Tran Thanh Man met Russian President Vladimir Putin at the Kremlin and called for Russia's continued support for stronger cooperation between the two legislatures.",
+            href: "https://vovworld.vn/news/vietnam-russia-make-their-partnership-more-substantive-sustainable-2487341.vov5"
+          },
+          {
+            text: "The fifth session of the Inter-Parliamentary Cooperation Committee between Vietnam's National Assembly and Russia's State Duma was held in Moscow, setting directions for future parliamentary cooperation.",
+            href: "https://en.vietnamplus.vn/vietnam-russia-inter-parliamentary-cooperation-committee-convenes-fifth-session-post357072.vnp"
+          },
+          {
+            text: "Russian President Vladimir Putin said US President Donald Trump has decided to free a Russian television correspondent detained in the US earlier this month.",
+            href: "https://aa.com.tr/en/eurasia/putin-says-trump-has-agreed-to-release-detained-russian-journalist-in-us/4156424"
+          }
+        ]
+      },
+      {
+        category: "Economic / Commerce",
+        items: [
+          {
+            text: "Pakistan Railways says it is fully prepared to launch the first freight train service to Russia in January 2027, as disclosed at a meeting on the project.",
+            href: "https://www.app.com.pk/national/pakistan-railways-ready-to-launch-first-ever-freight-train-to-russia-in-january-2027-abbasi/"
+          },
+          {
+            text: "Brazilian and Russian companies have signed a ten-year technological cooperation agreement to develop mineral processing and refining capabilities in Brazil.",
+            href: "https://russiaspivottoasia.com/brazil-and-russia-agree-on-mineral-processing-technology-transfer-in-new-industrial-partnership/"
+          },
+          {
+            text: "Russia's oil output fell almost 9% from October to November as Ukrainian attacks pushed refining activity to post-Soviet lows, according to International Energy Agency (IEA) data.",
+            href: "https://www.reuters.com/business/energy/russias-oil-output-plunges-almost-9-november-ukrainian-strikes-iea-says-2026-12-11/"
+          },
+          {
+            text: "The Eurasian Economic Union's common electricity market will begin operating in a limited format on 1 January 2027, according to Adylbek Kasymaliev, Chairman of the Cabinet of Ministers of Kyrgyzstan.",
+            href: "https://akipress.com/news:935955:EAEU_common_electricity_market_to_launch_in_limited_format_in_2027__Cabinet_Chairman_Kasymaliev/"
+          },
+          {
+            text: "The European Council approved the 10th payment under the Ukraine Facility, paving the way for Kyiv to receive nearly €3 billion ($3.2 billion) for recovery and modernisation.",
+            href: "https://aa.com.tr/en/russia-ukraine-war/eu-council-approves-nearly-32b-in-fresh-aid-for-ukraine/4155804"
+          },
+          {
+            text: "Belarusian President Alexander Lukashenko said Belarus may allow the transit of grain, including Ukrainian grain, through its territory if it does not harm Russia, state news agency BelTA reported.",
+            href: "https://www.reuters.com/markets/commodities/belarus-may-allow-transit-ukrainian-grain-if-that-doesnt-harm-russia-lukashenko-2026-12-11/"
+          },
+          {
+            text: "The US International Development Finance Corporation will provide $500 million in political risk insurance to Energy Resources of Ukraine, a US-Ukrainian firm, to expand its natural gas trading as early as this winter.",
+            href: "https://www.reuters.com/business/energy/us-dfc-approves-500-million-risk-insurance-help-ukraines-eru-buy-more-lng-2026-12-11/"
+          },
+          {
+            text: "An IMF official told investors that Ukraine cannot issue new international debt without breaching the Fund's sustainability rules, sources said, highlighting Kyiv's reliance on allied grants and cheap loans.",
+            href: "https://www.reuters.com/world/ukraine-cannot-issue-new-debt-without-risking-imf-sustainability-rules-sources-2026-12-11/"
+          },
+          {
+            text: "The Caspian Pipeline Consortium (CPC) plans to raise oil transportation from 69 million metric tons in 2026 to 71.5 million in 2027, General Director Nikolai Gorban said.",
+            href: "https://www.reuters.com/business/energy/kazakhstans-cpc-pipeline-boost-oil-shipments-715-million-tons-2027-director-says-2026-12-11/"
+          },
+          {
+            text: "Kazakh Prime Minister Olzhas Bektenov urged CIS member states to jointly draft the organisation's 2035 Development Strategy at the CIS Council of Heads of Government meeting in Moscow.",
+            href: "https://qazinform.com/news/kazakh-pm-urges-cis-countries-to-jointly-map-out-2035-development-strategy-9a95fb"
+          },
+          {
+            text: "Kyrgyzstan will assume the chairmanship of the Eurasian Economic Union (EAEU) on 1 January 2027, with Bishkek set to host the Eurasian Economic Forum.",
+            href: "https://www.trend.az/casia/kyrgyzstan/4256394.html"
+          }
+        ]
+      },
+      {
+        category: "Defence / Military",
+        items: [
+          {
+            text: "Japan has deployed long-range missiles on its northern island of Hokkaido, near Russia, as part of building its \"counterstrike\" capabilities against potential enemy attacks.",
+            href: "https://www.euronews.com/2026/12/11/japan-deploys-long-range-missiles-near-russia-amid-souring-relations-with-moscow"
+          },
+          {
+            text: "A car bomb in central Kyiv on Friday killed a general and three others in a rare attack on top security personnel, which Ukraine called a Russian terrorist act aimed at destabilising the country.",
+            href: "https://www.reuters.com/world/europe/russian-strikes-kill-six-ukraine-hit-kyiv-bridge-2026-12-11/"
+          },
+          {
+            text: "The Russian Aerospace Forces (VKS) conducted the eighth launch of the Angara-1.2 rocket, which lifted off from the Plesetsk Cosmodrome carrying military satellites.",
+            href: "https://militarnyi.com/en/news/russia-angara-1-2-rocket-military-satellite/"
+          },
+          {
+            text: "Russia's navy chief accused the US of securing \"full military control\" over Greenland, claiming Washington could use the island to block strategic Russian shipping routes and contain Moscow economically.",
+            href: "https://www.newsweek.com/russia-accuses-us-seizing-control-greenland-crunch-talks-12815642"
+          }
+        ]
+      },
+      {
+        category: "Miscellaneous",
+        items: [
+          {
+            text: "The Belarusian city of Lida has been designated the Commonwealth of Independent States (CIS) Tourism Capital for 2027.",
+            href: "https://www.azernews.az/region/269063.html"
           }
         ]
       }
