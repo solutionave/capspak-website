@@ -1575,4 +1575,128 @@ export const eurasiaMonitorIssues: EurasiaMonitorIssue[] = [
       }
     ],
   },
+  {
+    id: "2026-12-01",
+    title: "CAPES-Eurasia News Monitor",
+    date: "2026-12-01",
+    docUrl: "/Assets/EurasiaMonitor/CAPES-Eurasia-Monitor-2026-12-01.docx",
+    sections: [
+      {
+        category: "Political",
+        items: [
+          {
+            text: "Estonia shuts border with Russia. Estonia sealed its border with Russia on Monday amid rising tensions over the Ukraine war, cutting one of the EU's few remaining land links with Moscow. Foreign Minister Margus Tsahkna had earlier announced the closure, citing evidence that Russia's GRU military intelligence ordered a sabotage attack on an Estonian defence company.",
+            href: "https://www.dawn.com/news/2048251/estonia-shuts-russia-border-amid-ukraine-tensions"
+          }
+        ]
+      },
+      {
+        category: "Diplomatic",
+        items: [
+          {
+            text: "Pakistan and Russia sign education and science accords. The two intergovernmental agreements cover higher education, and scientific, technical and innovation cooperation. Russian Minister of Science and Higher Education Valery Falkov and Pakistan's Minister of State for Federal Education and Professional Training, Wajiha Qamar, signed them ahead of the Putin-Shehbaz talks.",
+            href: "https://www.investify.pk/news/100000163390/pakistan-russia-take-education-cooperation-up-a-grade"
+          },
+          {
+            text: "Russia approves draft space agreement with Pakistan. The Russian government has approved a draft agreement with Pakistan on the exploration and peaceful use of outer space.",
+            href: "https://caspianpost.com/economics/russia-approves-draft-space-cooperation-agreement-with-pakistan"
+          },
+          {
+            text: "Rosatom chief proposes local ceasefire at Zaporizhzhia. The head of Russia's state nuclear corporation has proposed a local ceasefire from Saturday to begin repairing an external power line to the Russian-held Zaporizhzhia nuclear power plant.",
+            href: "https://www.reuters.com/markets/commodities/russia-proposes-local-ceasefire-december-5-repair-power-line-zaporizhzhia-2026-11-30/"
+          },
+          {
+            text: "Kyiv hopes for new Abu Dhabi talks before year-end. Ukrainian officials hope a new round of talks on ending the war will take place before the end of 2026, following an online call between European and Russian representatives.",
+            href: "https://united24media.com/world/europe-russia-call-expected-ahead-of-next-round-of-abu-dhabi-peace-talks-24840"
+          },
+          {
+            text: "Putin and el-Sisi discuss bilateral ties. Russian President Vladimir Putin and Egyptian President Abdel Fattah el-Sisi discussed cooperation and joint strategic projects in a phone call on Monday.",
+            href: "https://www.aa.com.tr/en/eurasia/russian-egyptian-presidents-discuss-bilateral-ties-in-phone-call/4143104"
+          },
+          {
+            text: "Italy and Germany reaffirm support for Ukraine. Italian Prime Minister Giorgia Meloni and German Chancellor Friedrich Merz also voiced concern over the risk of the conflict spreading to the Mediterranean.",
+            href: "https://english.news.cn/europe/20261201/6744fa8efb5445fb8c17349948d8070d/c.html"
+          },
+          {
+            text: "Belarus and Oman seek deeper economic ties. Belarusian President Aleksandr Lukashenko and Omani Sultan Haitham bin Tariq Al Said held talks at Bait Al Barakah Palace in Seeb on trade, joint investment projects and humanitarian cooperation.",
+            href: "https://www.aa.com.tr/en/eurasia/belarusian-president-omani-sultan-seek-to-deepen-trade-economic-ties/4143005"
+          },
+          {
+            text: "Ulaanbaatar and Bishkek discuss sister-city cooperation. Munkhbat Baljinnyam, First Deputy Governor of Ulaanbaatar, and Muratbek Atay, Deputy Mayor of Bishkek, discussed strengthening ties and identifying new areas of collaboration.",
+            href: "https://akipress.com/news:933808:Representatives_of_Ulaanbaatar_and_Bishkek_discuss_areas_for_cooperation/"
+          }
+        ]
+      },
+      {
+        category: "Economic / Commerce",
+        items: [
+          {
+            text: "Putin signs 2027 federal budget. The law allocates 17.15 trillion rubles (about $208 billion) to national defence, or 35.2% of planned federal spending.",
+            href: "https://www.aa.com.tr/en/eurasia/russia-allocates-more-than-a-third-of-2027-federal-spending-to-defense/4143331"
+          },
+          {
+            text: "Russia restricts crypto access for \"unfriendly\" countries. The Bank of Russia will bar investors from these countries from buying bitcoin and other cryptocurrencies through Russian intermediaries for six months, ahead of the launch of the country's first exchange-traded crypto market.",
+            href: "https://bitcoinmagazine.com/news/russia-bars-unfriendly-foreigners-bitcoin"
+          },
+          {
+            text: "Russia and Türkiye extend gas supply deal. Gazprom and BOTAŞ have extended their agreement by three years, Moscow said. Novatek is also set to begin LNG deliveries to Türkiye in January as Russia seeks alternative markets ahead of the EU import ban.",
+            href: "https://www.euronews.com/2026/11/30/russia-extends-gas-supply-deal-with-turkiye-as-eu-phases-out-russian-imports"
+          },
+          {
+            text: "Russia to import more fuel as shortages deepen. Moscow has pledged to boost fuel imports and delay refinery maintenance following Ukrainian drone attacks on fuel-producing plants.",
+            href: "https://www.reuters.com/business/energy/russia-pledges-import-more-fuel-shortages-worsen-2026-11-30/"
+          },
+          {
+            text: "Ukraine cuts 2027 growth forecast. The government has lowered its forecast from 1.3% to 0.4% in the budget scenario, as Russian strikes push the economy into contraction.",
+            href: "https://www.intellinews.com/ukraine-cuts-2027-growth-forecast-to-0-4-as-russian-strikes-stall-the-economy-489412/"
+          },
+          {
+            text: "Ukraine weighs grain transit through Belarus. Facing a severe shortage of export capacity due to Russia's Black Sea blockade, Ukraine is considering moving grain by rail through Belarus to Baltic ports.",
+            href: "https://www.reuters.com/markets/commodities/ukraine-considers-grain-transit-by-rail-through-belarus-baltic-sources-say-2026-11-30/"
+          },
+          {
+            text: "Uzbekistan and Russia discuss trade expansion. Bilateral trade has grown by 10.5% since the start of 2026. The sixth meeting of the Working Group on Increasing Trade Turnover was held on 30 November.",
+            href: "https://www.uzdaily.uz/en/uzbekistan-and-russia-discuss-removing-barriers-to-trade/"
+          },
+          {
+            text: "Kazakhstan raises €700 million through Eurobonds. The Finance Ministry placed five-year euro-denominated sovereign bonds on 30 November at a final annual yield of 4.293%.",
+            href: "https://dknews.kz/en/articles-in-english/412109-kazakhstan-raises-700-million-in-first-eurobond-sale"
+          },
+          {
+            text: "Kazakhstan uncovers suspected defence embezzlement. President Kassym-Jomart Tokayev said more than 60 criminal cases have been opened after a Defence Ministry review, with preliminary losses estimated at 46 billion tenge.",
+            href: "https://www.kt.kz/eng/government/kazakhstan_uncovers_suspected_military_embezzlement_worth_1378004973.html"
+          }
+        ]
+      },
+      {
+        category: "Defence / Military",
+        items: [
+          {
+            text: "Russia to factor Estonia's actions into military planning. Deputy Foreign Minister Alexander Grushko said Russia will take Estonia's \"hostile actions\" into account.",
+            href: "https://www.chinadailyasia.com/hk/article/643508"
+          },
+          {
+            text: "Russia's active Tu-95MS fleet reportedly down to 24. Open-source analysts' satellite count suggests only 24 of 55 pre-invasion bombers remain in active use, with 22 parked at a single Far East base.",
+            href: "https://defence-blog.com/russias-tu-95-fleet-down-to-24-active-bombers-analysts-say/"
+          },
+          {
+            text: "Armenia says it does not need Russian base. Prime Minister Nikol Pashinyan asked Moscow to say whether it plans to keep its base, days before his talks with President Vladimir Putin in Moscow.",
+            href: "https://defence-blog.com/armenia-tells-russia-it-doesnt-need-its-base-in-gyumri/"
+          },
+          {
+            text: "Zelenskyy discusses security guarantees. President Volodymyr Zelenskyy held discussions with EU representatives and Gen. Alexus Grynkewich, head of US European Command and NATO's Supreme Allied Commander Europe, ahead of a high-level meeting with Washington.",
+            href: "https://www.aa.com.tr/en/world/zelenskyy-us-eu-officials-discuss-security-guarantees-for-ukraine/4143376"
+          },
+          {
+            text: "Tokayev orders military reform plan. Kazakhstan's President has directed the government to approve a detailed plan by year-end, after an inspection found corruption across the Defence Ministry.",
+            href: "https://thedefensepost.com/2026/11/30/kazakhstan-military-reform-plan/"
+          },
+          {
+            text: "Kyrgyzstan proposes deportations without court rulings. The State Committee for National Security has proposed allowing the deportation of foreigners and stateless persons deemed a national security threat without a court decision.",
+            href: "https://caspianpost.com/kyrgyzstan/kyrgyzstan-proposes-deporting-foreigners-without-court-rulings-on-security-grounds"
+          }
+        ]
+      }
+    ],
+  },
 ];
