@@ -1129,4 +1129,281 @@ export const eurasiaMonitorIssues: EurasiaMonitorIssue[] = [
       }
     ],
   },
+  {
+    id: "2026-12-05",
+    title: "CAPES-Eurasia News Monitor",
+    date: "2026-12-05",
+    docUrl: "/Assets/EurasiaMonitor/CAPES-Eurasia-Monitor-2026-12-05.docx",
+    sections: [
+      {
+        category: "Political",
+        items: [
+          {
+            text: "Ukrainian representatives have not been invited to the G20 summit, scheduled to take place in the United States on December 14–15.",
+            href: "https://www.azernews.az/region/268709.html"
+          },
+          {
+            text: "Thirty-eight countries have urged the Belarusian authorities to end repression and to immediately and unconditionally release and rehabilitate all political prisoners. The joint statement was delivered on December 4 at the OSCE Ministerial Council meeting.",
+            href: "https://reform.news/en/38-countries-call-on-belarus-to-end-repression-and-release-all-political-prisoners/"
+          }
+        ]
+      },
+      {
+        category: "Diplomatic",
+        items: [
+          {
+            text: "Deputy Prime Minister and Foreign Minister Senator Mohammad Ishaq Dar received a late-night telephone call from Belarusian Foreign Minister Maxim Ryzhenkov. They discussed strengthening bilateral cooperation and promoting high-level exchanges to advance Pakistan–Belarus relations.",
+            href: "https://www.app.com.pk/national/dpm-fm-fm-belarus-discuss-bilateral-cooperation/"
+          },
+          {
+            text: "US President Donald Trump said he does not expect Russian President Vladimir Putin to attend the upcoming G20 summit in Florida, adding that Moscow would likely be represented by a senior official.",
+            href: "https://www.aa.com.tr/en/americas/trump-says-putin-unlikely-to-attend-g20-summit-expects-russia-to-send-top-official/4148071"
+          },
+          {
+            text: "The European Union, the United Kingdom and NATO have called on Russia to agree on a date for peace negotiations and engage seriously, without further delay, in efforts to end the war in Ukraine. They also reaffirmed their readiness to participate in the talks.",
+            href: "https://sana.sy/en/politics/2364657/"
+          },
+          {
+            text: "France summoned Russia's chargé d'affaires on December 4 over a \"fake\" account of an alleged conversation about Ukraine between French President Emmanuel Macron and British Prime Minister Andy Burnham.",
+            href: "https://aa.com.tr/en/europe/france-summons-russian-charge-daffaires-for-fake-macron-burnham-exchange-on-ukraine/4148511"
+          },
+          {
+            text: "European and Ukrainian representatives held a virtual strategy and coordination meeting with US envoys Jared Kushner and Steve Witkoff on December 4 to prepare for future multilateral peace talks with Russia.",
+            href: "https://kyivindependent.com/officials-from-europe-ukraine-us-meet-to-align-positions-ahead-of-peace-talks-with-russia/"
+          },
+          {
+            text: "Kazakhstan and Türkiye are seeking to expand investment and industrial cooperation in mining, metallurgy, manufacturing, construction and pharmaceuticals. The opportunities were discussed by Kazakh Deputy Foreign Minister Ardak Zebeshev and Turkish Ambassador Mustafa Kapucu.",
+            href: "https://caspianpost.com/kazakhstan/kazakhstan-and-turkiye-seek-to-expand-investment-cooperation"
+          },
+          {
+            text: "Kazakh Foreign Minister Mukhtar Tileuberdi held bilateral meetings on the sidelines of the 33rd OSCE Ministerial Council, discussing political ties, trade, investment, energy and regional cooperation.",
+            href: "https://astanatimes.com/2026/12/kazakh-fm-holds-talks-with-foreign-ministers-on-osce-meeting-margins/"
+          },
+          {
+            text: "The 5th meeting of the Azerbaijan-Kazakhstan Expert Council was held on December 4 in Astana at the Kazakhstan Institute for Strategic Studies (KazISS) under the President of Kazakhstan, with a focus on bilateral cooperation.",
+            href: "https://azertag.az/en/xeber/azerbaijan_kazakhstan_expert_council_discusses_prospects_for_bilateral_cooperation-4538703"
+          },
+          {
+            text: "Kyrgyz Foreign Minister Jeenbek Kulubaev will participate in the 24th Doha Forum in Qatar on December 5–6.",
+            href: "https://www.trend.az/casia/kyrgyzstan/4254358.html"
+          }
+        ]
+      },
+      {
+        category: "Economic / Commerce",
+        items: [
+          {
+            text: "The European Commission has disbursed €1.79 billion to Ukraine under the €90 billion Ukraine Support Loan to address urgent military needs, including drones, ammunition and air and missile defence.",
+            href: "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur18-billion-ukraine-drones-ammunition-and-air-and-anti-missile-defence-2026-12-04_en"
+          },
+          {
+            text: "Ukrainian Agriculture Minister Taras Vysotskyi warned that a 15 percent reduction in exports could cut the country's GDP by 5 percent, saying Ukraine is living through \"the most pessimistic scenario\".",
+            href: "https://www.france24.com/en/live-news/20261204-ukraine-battling-catastrophic-farm-export-losses-minister-says"
+          },
+          {
+            text: "Ukraine's Western allies were set to advance plans on December 4 for sanctions on those providing flags, insurance or port services to ships supplying petroleum products to Russia, according to France's foreign minister.",
+            href: "https://www.arabnews.com/world/allies-to-discuss-targeting-fuel-supplies-to-russia-france-says-3015244"
+          },
+          {
+            text: "US President Donald Trump said Washington is securing billions of dollars' worth of rare earth minerals from Ukraine as compensation for military and financial assistance to Kyiv.",
+            href: "https://www.azernews.az/region/268705.html"
+          },
+          {
+            text: "The European Union announced on December 4 that it is adopting new sanctions to increase pressure on Russia over its continued attacks on Ukrainian civilians and civilian infrastructure.",
+            href: "https://aa.com.tr/en/russia-ukraine-war/eu-announces-new-sanctions-against-russia-for-continued-attacks-on-ukraine/4148512"
+          },
+          {
+            text: "Kazakh President Kassym-Jomart Tokayev said more than 6 trillion tenge (US$13.1 billion) in illegally acquired assets has been returned to the state. He warned that corruption, negligence and oversight failures can threaten national security.",
+            href: "https://astanatimes.com/2026/12/kazakhstan-recovers-13-1-billion-in-illicit-assets-tokayev-calls-for-stronger-oversight/"
+          }
+        ]
+      },
+      {
+        category: "Defence / Military",
+        items: [
+          {
+            text: "Estonia's prime minister warned that Russia risks having the Gulf of Finland cut off in the event of war, which could strand its oil tanker fleet in a manner reminiscent of the closure of the Strait of Hormuz.",
+            href: "https://www.bloomberg.com/news/articles/2026-12-04/estonia-warns-russia-risks-losing-baltic-sea-access-in-war-time"
+          },
+          {
+            text: "Five staff members of the Russian Federal Nuclear Centre in Sarov, a key nuclear weapons research hub, were killed when a powder charge at a conventional ammunition manufacturing facility spontaneously detonated and caused a fire. International organisations reported no signs of a radiation leak.",
+            href: "https://www.dawn.com/news/2049134/five-killed-in-russia-after-explosion-at-nuclear-arms-research-facility"
+          },
+          {
+            text: "Commercial satellite imagery shows that Russia has rapidly expanded several military sites along NATO's northeastern flank since Finland and Sweden joined the alliance, as spillover from the Ukraine war fuels friction with Europe.",
+            href: "https://www.japantimes.co.jp/news/2026/12/05/world/russia-military-finland-analysis/"
+          },
+          {
+            text: "Rustam Ibrayev has been appointed Deputy Chairman of Kazakhstan's National Security Committee, where he will also head its Counterterrorism Service.",
+            href: "https://qazinform.com/news/kazakhstan-names-new-deputy-chairman-of-national-security-committee-cead21"
+          },
+          {
+            text: "Russia and Belarus, in a joint statement on December 4 following the OSCE Ministerial Council meeting, called on Western countries to begin work on eliminating the \"root causes\" of the security crisis in the OSCE region.",
+            href: "https://aa.com.tr/en/russia-ukraine-war/russia-belarus-call-on-west-to-address-root-causes-of-osce-region-s-security-crisis/4148182"
+          }
+        ]
+      }
+    ],
+  },
+  {
+    id: "2026-12-03",
+    title: "CAPES-Eurasia News Monitor",
+    date: "2026-12-03",
+    docUrl: "/Assets/EurasiaMonitor/CAPES-Eurasia-Monitor-2026-12-03.docx",
+    sections: [
+      {
+        category: "Political",
+        items: [
+          {
+            text: "Russian President Vladimir Putin received the parliamentary heads of Collective Security Treaty Organization (CSTO) states and members of the CSTO Parliamentary Assembly in the Kremlin, highlighting the parliamentary dimension of cooperation within the security bloc.",
+            href: "https://tass.com/politics/2228415"
+          },
+          {
+            text: "Kazakh President Kassym-Jomart Tokayev appointed Yermaganbet Bulekpayev as Deputy Prime Minister and Minister of Industry and Construction, relieving him of his duties as Governor of the Karaganda Region.",
+            href: "https://caspianpost.com/kazakhstan/kazakhstan-appoints-new-deputy-prime-minister"
+          },
+          {
+            text: "Mongolia's extraordinary presidential election will be officially called starting December 7, 2026, with voting scheduled for February 25, 2027.",
+            href: "https://montsame.mn/en/article/ESWlbzg_KGS70s3nbTHr4"
+          }
+        ]
+      },
+      {
+        category: "Diplomatic",
+        items: [
+          {
+            text: "Russia's Foreign Ministry summoned the ambassadors of Albania and Libya, accusing their countries of facilitating a November 22 Ukrainian naval drone strike on Russian vessels at the port of Benghazi. Moscow demanded explanations and guarantees against future attacks.",
+            href: "https://www.reuters.com/world/europe/russia-says-ukraine-used-albanian-coast-attacks-russian-vessels-off-libya-2026-12-02/"
+          },
+          {
+            text: "A North Korean government delegation led by First Vice Premier Kim Tok Hun left for Russia while leader Kim Jong Un was still on his state visit to China, according to state media.",
+            href: "https://www.nknews.org/2026/12/top-north-korean-official-heads-to-russia-as-kim-jong-un-visits-china/"
+          },
+          {
+            text: "US Secretary of State Marco Rubio warned that Russia's war against Ukraine increasingly risks spreading to other countries, following recent Russian missile and drone strikes on NATO territory.",
+            href: "https://www.theguardian.com/world/2026/dec/02/russia-ukraine-war-nato-marco-rubio-europe"
+          },
+          {
+            text: "Russian Foreign Ministry Spokeswoman Maria Zakharova said damage to the British ambassador's residence in Kyiv may have been caused by Ukrainian air defence systems rather than deliberate Russian targeting.",
+            href: "https://www.reuters.com/world/russia-suggests-damage-uk-envoys-kyiv-residence-may-be-result-ukrainian-air-2026-12-02/"
+          },
+          {
+            text: "Russia rejected Western media reports of alleged problems in its relations with North Korea, calling them a \"provocation\" by the Kyiv government.",
+            href: "https://www.aa.com.tr/en/world/russia-rejects-reports-of-tension-with-north-korea-british-account-of-embassy-damage-in-kyiv/4145649"
+          },
+          {
+            text: "Russian Foreign Minister Sergey Lavrov and Swiss Foreign Minister Ignazio Cassis discussed by phone preparations for this week's ministerial meeting of the Organization for Security and Co-operation in Europe (OSCE).",
+            href: "https://aa.com.tr/en/europe/russian-swiss-foreign-ministers-discuss-osce-meeting-in-lugano/4145542"
+          },
+          {
+            text: "Russia said any plan to transport Ukrainian grain by rail through Belarus to Baltic ports would require consultations between Moscow and Minsk. Belarusian Foreign Ministry Spokesman Ruslan Varankou said Minsk had received no official transit request from Kyiv.",
+            href: "https://minutemirror.com.pk/russia-says-ukraine-grain-transit-via-belarus-would-require-talks-with-minsk-668497/"
+          },
+          {
+            text: "Vietnam and Belarus agreed to deepen cooperation in defence, security and trade, signing a series of agreements during Belarusian President Alexander Lukashenko's visit to Hanoi.",
+            href: "https://www.reuters.com/world/asia-pacific/vietnam-belarus-agree-deepen-defence-trade-ties-during-lukashenko-visit-2026-12-02/"
+          },
+          {
+            text: "Kazakhstan's Deputy Prime Minister and Minister of National Economy Serik Zhumangarin called for a joint Central Asia-China transit corridor strategy at the 13th China-Central Asia Cooperation Forum, held in Nanjing on December 1-2.",
+            href: "https://qazinform.com/news/kazakhstan-calls-for-joint-central-asiachina-transit-corridor-strategy-8a241b"
+          },
+          {
+            text: "Kazakhstan's Vice President Erlan Karin met Ramil Hasan, Secretary-General of the Parliamentary Assembly of Turkic States (TURKPA), to discuss political reforms led by President Tokayev and prospects for cooperation with TURKPA.",
+            href: "https://qazinform.com/news/vice-president-karin-holds-talks-with-turkpa-secretary-general-2a18ec"
+          }
+        ]
+      },
+      {
+        category: "Economic / Commerce",
+        items: [
+          {
+            text: "Pakistan's Prime Minister Shehbaz Sharif offered Russian businesses access to Pakistani seaports, including the strategic Gwadar Port, to expand trade, transit links and bilateral connectivity.",
+            href: "https://www.politicstoday.org/pakistan-russia-trade-sharif"
+          },
+          {
+            text: "Prime Minister Shehbaz Sharif said Pakistan and Russia are holding technical and financial discussions on a modern steel plant at the existing Pakistan Steel Mills (PSM) site in Karachi as part of wider economic cooperation.",
+            href: "https://thediplomaticinsight.com/pakistan-russia-plans-new-steel-plant-karachis-psm-site/"
+          },
+          {
+            text: "Russia proposed expanding the use of national currencies in bilateral trade with Pakistan and called for diversified trade flows and better conditions for mutual investment.",
+            href: "https://www.arabnews.pk/pakistan/russia-proposes-wider-use-of-national-currencies-in-trade-with-pakistan-3008761"
+          },
+          {
+            text: "Russian Economic Development Minister Maxim Reshetnikov said Russia is preparing to launch a pilot project with Iran on cross-border electronic document management.",
+            href: "https://www.iranintl.com/en/202612038679"
+          },
+          {
+            text: "The UK will be the first NATO country to sanction \"Russia's answer\" to the Starlink high-speed satellite system, according to the UK Foreign, Commonwealth and Development Office (FCDO).",
+            href: "https://www.bbc.com/news/articles/cq2d9z7z4j81o"
+          },
+          {
+            text: "Russia launched the first phase of a major platinum group metals (PGM) project in the Arctic, which had been delayed for years by Western sanctions.",
+            href: "https://mining.com.au/russia-launches-arctic-pgm-project/"
+          },
+          {
+            text: "Ukraine faces a shortfall of 85.1 billion hryvnia ($1.9 billion) against its 2026 budget goal amid Russia's destruction of infrastructure, said Roksolana Pidlasa, Chair of the Verkhovna Rada Budget Committee.",
+            href: "https://kyivindependent.com/ukraine-faces-1-9-billion-shortfall-as-russian-destruction-hammers-infrastructure/"
+          },
+          {
+            text: "Belarusian Prime Minister Alexander Turchin and representatives of Demesne Trade LLC discussed prospects for Uzbek-Belarusian trade, economic and investment cooperation, including joint agricultural projects.",
+            href: "https://akipress.com/news:934195:Uzbekistan_and_Belarus_consider_joint_projects_in_agricultural_sector/"
+          },
+          {
+            text: "Kazakhstan's national oil and gas company KazMunayGas (KMG) and US-based technology company Emerson discussed expanding cooperation, including localising industrial equipment production in Kazakhstan.",
+            href: "https://qazinform.com/news/kazmunaygas-and-emerson-discuss-localizing-production-in-kazakhstan-4ec7d0"
+          },
+          {
+            text: "Kazakhstan and Japan proposed deeper cooperation on critical minerals, energy and industry at the ninth meeting of their Joint Government-Private Sector Commission on Economic Cooperation.",
+            href: "https://astanatimes.com/2026/12/kazakhstan-japan-seek-deeper-industrial-cooperation-amid-disrupted-supply-chains/"
+          },
+          {
+            text: "Kyrgyzstan's Ministry of Finance plans to issue 15.6 billion som in government treasury bonds in December 2026, 3.1 times the preliminary volume scheduled through the National Bank's auction platform in November.",
+            href: "https://economist.kg/en/minfin-plans-15-6-bln-som-state-bonds-december/"
+          }
+        ]
+      },
+      {
+        category: "Defence / Military",
+        items: [
+          {
+            text: "Russia has stopped providing the United Nations with basic registration details for its military satellites. Satellite tracker Jonathan McDowell said on December 2 that the move breaks roughly 60 years of Soviet and Russian practice and breaches international law.",
+            href: "https://www.sofx.com/russia-halts-un-military-satellite-reports-in-60-year-policy-break-tracker-finds/"
+          },
+          {
+            text: "Russian missile experts are helping Iran develop key intercontinental ballistic missile (ICBM) technologies that could eventually put Europe and parts of the United States within range, The Wall Street Journal reported.",
+            href: "https://www.wsj.com/world/russian-experts-are-helping-iran-with-icbm-technologies-f2e4df66"
+          },
+          {
+            text: "Latvia said it would tighten security at its crossings with Russia while keeping them open, stopping short of Estonia's suspension of travel across its Russian border amid concerns over alleged Russian sabotage.",
+            href: "https://www.reuters.com/world/latvia-boost-russia-border-security-wont-stop-travel-2026-12-02/"
+          },
+          {
+            text: "Ukraine has begun test-firing its domestically developed Sapsan ballistic missile at targets inside Russia and hopes to bring it into service by mid-2027.",
+            href: "https://defence-industry.eu/ukraine-is-already-testing-its-sapsan-ballistic-missile-against-targets-in-russia-top-commander-says/"
+          },
+          {
+            text: "Ukrainian President Volodymyr Zelenskiy appealed for more air defences after Russian strikes on Kyiv and other cities killed at least 17 people. A total of 60 Patriot interceptors are still awaiting US approval.",
+            href: "https://www.reuters.com/business/aerospace-defense/ukraine-appeals-more-air-defenses-60-patriot-interceptors-await-pentagon-2026-12-02/"
+          },
+          {
+            text: "NATO foreign ministers did not agree on Poland's request to shoot down missiles over Ukraine heading towards alliance territory, NATO Secretary General Mark Rutte said after the talks.",
+            href: "https://www.france24.com/en/europe/20261202-rubio-warns-ukraine-war-could-spread-beyond-borders-as-poland-seeks-missile-shootdowns-at-nato"
+          },
+          {
+            text: "Kyrgyz Defence Minister Ruslan Mukambetov said the country is working to establish a layered air defence system.",
+            href: "https://akipress.com/news:934279:Kyrgyzstan_working_to_establish_layered_air_defense_system,_Defense_Minister_says/"
+          }
+        ]
+      },
+      {
+        category: "Miscellaneous",
+        items: [
+          {
+            text: "A war simulation by the International Institute for Strategic Studies (IISS) found that Estonia and its NATO allies would struggle to repel a concerted Russian attack but would stop Russian forces from advancing beyond the border zone.",
+            href: "https://www.theguardian.com/world/2026/dec/02/russia-estonia-nato-war-simulation"
+          }
+        ]
+      }
+    ],
+  },
 ];
