@@ -384,4 +384,177 @@ export const eurasiaMonitorIssues: EurasiaMonitorIssue[] = [
       }
     ],
   },
+  {
+    id: "2026-12-09",
+    title: "CAPES-Eurasia News Monitor",
+    date: "2026-12-09",
+    docUrl: "/Assets/EurasiaMonitor/CAPES-Eurasia-Monitor-2026-12-09.docx",
+    sections: [
+      {
+        category: "Political",
+        items: [
+          {
+            text: "Kazakhstan has withdrawn its proposal to suspend Armenia's membership in the Russia-led Eurasian Economic Union (EAEU). The move follows months of pressure from Moscow over Armenia's pursuit of closer ties with the European Union.",
+            href: "https://www.thearmenianreport.com/post/kazakhstan-withdraws-proposal-to-suspend-armenia-from-russia-led-economic-union"
+          },
+          {
+            text: "Top officials from China, Russia and Mongolia held talks in Beijing on Tuesday. They pledged to resist \"external interference\" and strengthen strategic alignment and connectivity.",
+            href: "https://www.scmp.com/news/china/diplomacy/article/3377406/china-russia-and-mongolia-pledge-resist-external-interference-and-boost-connectivity"
+          },
+          {
+            text: "Nine of the 11 candidates in Kyrgyzstan's upcoming presidential election have collected the minimum 30,000 voter signatures required for registration. They include the incumbent, President Sadyr Japarov.",
+            href: "https://caspianpost.com/kyrgyzstan/kyrgyzstan-presidential-election-nine-candidates-collect-required-signatures"
+          },
+          {
+            text: "UNICEF has warned that children in Ukraine could face their \"deadliest winter\" since the start of the Russia war. Temperatures are falling and attacks on energy infrastructure are intensifying.",
+            href: "https://aa.com.tr/en/russia-ukraine-war/unicef-warns-ukrainian-children-could-face-deadliest-winter-since-start-of-russia-war/4152203"
+          }
+        ]
+      },
+      {
+        category: "Diplomatic",
+        items: [
+          {
+            text: "Wang Yi, Director of the Office of the Central Commission for Foreign Affairs, co-chaired the 21st round of China-Russia strategic security consultation in Beijing with Sergei Shoigu, Secretary of the Russian Security Council. The two sides held in-depth discussions on major issues concerning the strategic security interests of both countries.",
+            href: "https://www.fmprc.gov.cn/eng/wjbzhd/202612/t20261209_12075691.html"
+          },
+          {
+            text: "US envoy Jared Kushner said on Tuesday that military representatives from the United States, Ukraine, key European countries and NATO will meet in Brussels \"over the coming days\" for talks on the Ukraine war.",
+            href: "https://english.alarabiya.net/News/world/2026/12/08/us-envoy-kushner-announces-useurope-military-talks-on-ukraine-in-coming-days-"
+          },
+          {
+            text: "Kremlin spokesman Dmitry Peskov described Germany's intention to provide Ukraine with intelligence for strikes on Russian territory as a \"hostile step.\"",
+            href: "https://www.aa.com.tr/en/world/kremlin-calls-germanys-plans-for-providing-ukraine-with-intelligence-for-strikes-on-russia-hostile-step/4152341"
+          },
+          {
+            text: "Kyrgyzstan has proposed that the United Arab Emirates introduce visa-free entry for Kyrgyz citizens for stays of up to 14 days. It described this as a first step toward facilitating travel between the two countries.",
+            href: "https://www.trend.az/casia/kyrgyzstan/4255390.html"
+          },
+          {
+            text: "At the 27th meeting of the Intergovernmental Commission on Cooperation between Kazakhstan and Russia, Kazakh Deputy Prime Minister Serik Zhumangarin and Russian Deputy Prime Minister Alexey Overchuk discussed prospects for developing bilateral relations. The talks covered trade, economic, transport and logistics cooperation.",
+            href: "https://primeminister.kz/en/news/kazakhstan-and-russia-discuss-development-of-trade-economic-transport-and-logistics-cooperation-32199"
+          },
+          {
+            text: "US President Donald Trump's special envoys Steve Witkoff and Jared Kushner held talks with Russian presidential aide Yuri Ushakov on Tuesday. They discussed efforts to arrange a large-scale prisoner exchange between Russia and Ukraine before Christmas.",
+            href: "https://www.aa.com.tr/en/world/us-russia-discuss-potential-prisoner-exchange-between-moscow-kyiv/4152309"
+          },
+          {
+            text: "Belarusian President Alexander Lukashenko discussed bilateral cooperation and regional developments with UAE President Sheikh Mohamed bin Zayed Al Nahyan during a meeting in Abu Dhabi, the Belarusian presidency said.",
+            href: "https://aa.com.tr/en/eurasia/belarusian-uae-presidents-discuss-bilateral-ties-regional-developments/4152474"
+          },
+          {
+            text: "Ukrainian President Volodymyr Zelenskyy said on Tuesday (December 8) that keeping US troops in Europe is vital to deter Russia. His remarks came after Donald Trump said a looming US government shutdown would mean cutting aid to Ukraine and military commitments to the wider region.",
+            href: "https://www.reuters.com/video/watch/idRW411508122026RP1/"
+          },
+          {
+            text: "Belarusian President Alexander Lukashenko discussed cooperation between Belarus and Georgia with Georgian Prime Minister Irakli Kobakhidze in Abu Dhabi, UAE. The meeting took place on the sidelines of the UN Water Conference.",
+            href: "https://pozirk.online/en/news/215177/"
+          },
+          {
+            text: "Kazakhstan and the UAE signed five bilateral agreements on trade, investment, financial cooperation and technology. They were signed during a meeting between Kazakh President Kassym-Jomart Tokayev and UAE President Sheikh Mohamed bin Zayed Al Nahyan in Abu Dhabi.",
+            href: "https://astanatimes.com/2026/12/kazakhstan-uae-sign-five-agreements-on-trade-investment-and-ai-cooperation/"
+          },
+          {
+            text: "Aibek Dadebay, Chairman of Kazakhstan's National Assembly, and Tran Thanh Man, President of Vietnam's National Assembly, agreed to promote cooperation across various fields. They also agreed to enhance aviation connectivity and expand the space for economic cooperation.",
+            href: "https://en.vneconomy.vn/vietnam-kazakhstan-enhance-parliamentary-role-and-expand-economic-cooperation.htm"
+          }
+        ]
+      },
+      {
+        category: "Economic / Commerce",
+        items: [
+          {
+            text: "Delegates from 29 countries reaffirmed their commitment to negotiations on establishing the proposed Shanghai Cooperation Organisation (SCO) Development Bank. They did so at the conclusion of a two-day consultation meeting in Islamabad.",
+            href: "https://profit.pakistantoday.com.pk/2026/12/08/sco-development-bank-talks-conclude-with-29-countries-backing-further-consultations"
+          },
+          {
+            text: "Russia is buying sophisticated deep-sea robots from China, expanding its imports of dual-use goods. It is also forging a partnership with a Chinese manufacturer that has patented designs for underwater explosive devices.",
+            href: "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/russia-chinese-deep-sea-robots/"
+          },
+          {
+            text: "Rostec's order book has reached a record $65 billion, CEO Sergei Chemezov said on Tuesday. He cited foreign demand for weapons Russia has used in its war against Ukraine. Rostec is a Russian state-owned defence group.",
+            href: "https://www.aa.com.tr/en/economy/russia-s-rostec-says-arms-used-in-ukraine-draw-interest-as-orders-hit-record-65b/4151730"
+          },
+          {
+            text: "Afghan and Kyrgyz businesses signed seven cooperation agreements worth a total of $12.5 million. The agreements followed a business-to-business meeting in Kabul involving 84 companies from both countries, the Afghanistan Chamber of Commerce and Investment (ACCI) reported.",
+            href: "https://www.trend.az/casia/kyrgyzstan/4255389.html"
+          },
+          {
+            text: "Kyrgyzstan and the European Bank for Reconstruction and Development (EBRD) are preparing a framework agreement for €1 billion in financing.",
+            href: "https://akipress.com/news:935295:Kyrgyzstan_and_EBRD_prepare_framework_agreement_for_1_billion_euros_in_financing/"
+          },
+          {
+            text: "The European Commission has proposed a 22nd package of sanctions against Russia over its full-scale invasion of Ukraine. It includes expanded action against energy imports, further measures against banks and measures against sportspeople.",
+            href: "https://www.reuters.com/business/finance/key-measures-european-commissions-proposed-22nd-russia-sanctions-package-2026-12-08/"
+          },
+          {
+            text: "A panel session organised by the Russia–UAE Business Council (RUBC) was held in Moscow. It took place on the sidelines of the 13th Session of the Russian-Emirati Intergovernmental Commission on Trade, Economic and Technical Cooperation, and discussed new areas of economic cooperation amid growth in bilateral trade.",
+            href: "https://www.zawya.com/en/press-release/events-conferences/russia-and-the-uae-discuss-new-areas-of-economic-cooperation-amid-growth-in-bilateral-trade-2882091"
+          },
+          {
+            text: "Ukraine's economy could decline by 2-3% next year if Russia continues to block agricultural exports via the Black Sea, Agriculture Minister Taras Vysotskyi said.",
+            href: "https://finance.yahoo.com/economy/articles/ukraine-economy-could-shrink-3-160030088.html"
+          },
+          {
+            text: "Ukraine's Eastern Mining and Processing Plant and Germany's Hades Resources signed an agreement targeting the development of uranium deposits in Ukraine.",
+            href: "https://www.world-nuclear-news.org/articles/ukraine-signs-agreement-for-uranium-mining-with-germanys-hades"
+          },
+          {
+            text: "Ukrainian President Volodymyr Zelenskyy and Finnish President Alexander Stubb held talks on December 8 with executives of the Finnish technology firms ICEYE and Nokia. The discussions focused on expanding cooperation in 5G mobile networks, military technology and satellite communications.",
+            href: "https://united24media.com/war-in-ukraine/ukraine-teams-up-with-nokia-and-iceye-to-advance-5g-and-satellite-defense-tech-25067"
+          },
+          {
+            text: "Kazakhstan's Freedom Holding Corp said on Tuesday that it has placed its first order for over $400 million worth of chips with Nvidia for its Sovereign AI Hub project. It is awaiting a US license for the delivery to proceed.",
+            href: "https://www.reuters.com/world/asia-pacific/kazakhstans-freedom-holding-says-chip-deal-with-nvidia-track-2026-12-08/"
+          }
+        ]
+      },
+      {
+        category: "Defence / Military",
+        items: [
+          {
+            text: "Russia's Foreign Ministry said Russia will take compensatory countermeasures to safeguard its national defence capabilities and state sovereignty if Japan permanently deploys hypersonic glide missile systems in Hokkaido.",
+            href: "https://news.cgtn.com/news/2026-12-09/Russia-warns-Japan-against-deploying-hypersonic-missiles-in-Hokkaido-1SJ0PQWvlIs/p.html"
+          },
+          {
+            text: "Russian state arms manufacturers showcased missile and air defence systems and an upgraded military helicopter at China's biggest air show. The display highlighted the rapid expansion of Russia's defence industry.",
+            href: "https://www.reuters.com/business/aerospace-defense/russia-displays-weapons-upgraded-helicopter-china-air-show-ukraine-war-fuels-2026-12-08/"
+          },
+          {
+            text: "Russia's State Duma has passed a bill raising the military service age limit for women to 50, and the reserve age for female officers to 55, from January 2027.",
+            href: "https://voennoedelo.com/en/posts/id23242-russia-to-raise-military-service-age-limit-for-women-to-50"
+          },
+          {
+            text: "Ukrainian President Volodymyr Zelenskyy claimed on Tuesday that Russia plans to deploy an additional 50,000 North Korean troops. He accused Moscow of escalating and expanding the war in Ukraine.",
+            href: "https://www.aa.com.tr/en/asia-pacific/zelenskyy-claims-russia-plans-to-deploy-50-000-additional-north-korean-troops/4151705"
+          },
+          {
+            text: "Sweden has deployed a Patriot air defence system to Poland to protect a Ukrainian logistics hub in Rzeszow, Sweden's Armed Forces announced.",
+            href: "https://kyivindependent.com/sweden-deploys-patriot-system-to-poland-to-protect-ukrainian-logistics-hub/"
+          },
+          {
+            text: "Finland will send Ukraine its 36th military aid package, worth around €341 million, the Finnish Ministry of Defence said.",
+            href: "https://www.azernews.az/region/268895.html"
+          },
+          {
+            text: "More than 392,000 people have signed military service contracts in Russia in 2026, Security Council Deputy Chairman Dmitry Medvedev said.",
+            href: "https://www.chinadailyasia.com/hk/article/643975"
+          }
+        ]
+      },
+      {
+        category: "Miscellaneous",
+        items: [
+          {
+            text: "A US government plane made a second trip to Russia in three days on Tuesday. Neither Washington nor Moscow has offered a public explanation for the flights.",
+            href: "https://www.reuters.com/business/aerospace-defense/us-government-plane-lands-moscow-second-time-three-days-data-shows-2026-12-08/"
+          },
+          {
+            text: "Kazakhstan has joined the World Bank Group's Water Forward initiative. It plans to direct $8.4 billion of investment towards water infrastructure and resource management by 2030.",
+            href: "https://www.intellinews.com/kazakhstan-joins-world-banks-water-forward-initiative-targets-8-4bn-water-investment-by-2030/"
+          }
+        ]
+      }
+    ],
+  },
 ];
