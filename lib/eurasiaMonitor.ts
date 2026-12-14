@@ -387,6 +387,159 @@ export const eurasiaMonitorIssues: EurasiaMonitorIssue[] = [
     ],
   },
   {
+    id: "2026-12-10",
+    title: "CAPES-Eurasia News Monitor",
+    date: "2026-12-10",
+    docUrl: "/Assets/EurasiaMonitor/CAPES-Eurasia-Monitor-2026-12-10.docx",
+    sections: [
+      {
+        category: "Political",
+        items: [
+          {
+            text: "The 13th meeting of the Ministers of Justice of the Shanghai Cooperation Organisation (SCO) member states was held via videoconference. The ministers adopted a joint statement at the end of the meeting.",
+            href: "https://eng.sectsco.org/20261210/2635582.html"
+          },
+          {
+            text: "Armenia will hold a referendum in 2027 on whether to pursue European Union membership or remain in the Russian-led Eurasian Economic Union (EAEU). The vote puts a pivotal geopolitical choice before Armenian voters.",
+            href: "https://www.bloomberg.com/news/articles/2026-12-09/armenia-eyes-2027-vote-to-choose-between-eu-and-russia-led-bloc"
+          },
+          {
+            text: "Russian President Vladimir Putin is holding his annual year-end news conference today (Thursday). The televised question-and-answer marathon is taking place amid the ongoing conflict in Ukraine.",
+            href: "https://www.france24.com/en/europe/20261210-putin-holds-annual-year-end-news-conference-amid-ukraine-conflict"
+          }
+        ]
+      },
+      {
+        category: "Diplomatic",
+        items: [
+          {
+            text: "Federal Minister for Planning, Development and Special Initiatives Prof. Ahsan Iqbal said Pakistan and Kazakhstan have prepared a comprehensive five-year roadmap for 2026-2030. The roadmap aims to turn their longstanding diplomatic friendship into an economic partnership and raise bilateral trade to over $1 billion by 2030. He was addressing an international conference on new dimensions of Pakistan-Kazakhstan cooperation, organised by the Embassy of Kazakhstan.",
+            href: "https://www.app.com.pk/national/pakistan-kazakhstan-set-sights-on-1bn-trade-target-by-2030-five-year-economic-roadmap-prepared-ahsan-iqbal/"
+          },
+          {
+            text: "US FBI Director Kash Patel travelled to Moscow this week and met Russian officials, Attorney General Todd Blanche confirmed. Blanche said the visit concerned cybersecurity and anti-terrorism.",
+            href: "https://www.reuters.com/world/us-fbi-director-patel-traveled-moscow-met-russian-officials-axios-reports-2026-12-09/"
+          },
+          {
+            text: "Officials from Ukraine, the US and Europe discussed how to advance talks toward a settlement of the war with Russia. They also covered security guarantees and post-war reconstruction.",
+            href: "https://www.reuters.com/world/europe/ukraine-us-european-negotiators-discuss-further-peace-talks-security-guarantees-2026-12-09/"
+          },
+          {
+            text: "US Secretary of State Marco Rubio warned that Russia's war against Ukraine could continue well into the future. He urged Washington and its European allies to prepare for a prolonged conflict, even as the Trump administration pursues negotiations with Moscow.",
+            href: "https://www.rferl.org/a/rubio-ukraine-war-trump-russia-strategy/33916607.html"
+          },
+          {
+            text: "Ukrainian President Volodymyr Zelenskyy said he believes the current US administration does not want Ukraine to win its war against Russia. He made the remarks in an excerpt of an interview with Politico.",
+            href: "https://aa.com.tr/en/russia-ukraine-war/zelenskyy-says-current-us-administration-does-not-want-ukraine-to-win-war/4152679"
+          },
+          {
+            text: "Kazakh Prime Minister Olzhas Bektenov met Vietnam's National Assembly Chairman Tran Thanh Man, who is on an official visit to Kazakhstan. The two countries are looking to double bilateral trade to $2 billion as they expand economic ties.",
+            href: "https://astanatimes.com/2026/12/kazakhstan-vietnam-seek-to-double-trade-turnover-to-2-billion/"
+          },
+          {
+            text: "Officials from Afghanistan's state-owned Afsotar International Transport and Shipping Company held talks with Kyrgyz representatives. They discussed expanding transport cooperation and easing the movement of commercial goods between the two countries.",
+            href: "https://omidradio.com/en/2026/12/09/afghanistan-and-kyrgyzstan-discuss-easing-trade-transit/"
+          },
+          {
+            text: "Kyrgyz Foreign Minister Zheenbek Kulubaev discussed investment opportunities and sanctions-related issues with a British parliamentary delegation. The delegation was led by Emily Thornberry, Chair of the House of Commons Foreign Affairs Committee.",
+            href: "https://www.trend.az/casia/kyrgyzstan/4255581.html"
+          }
+        ]
+      },
+      {
+        category: "Economic / Commerce",
+        items: [
+          {
+            text: "India's government-backed Khanij Bidesh India Ltd has revived talks with Russia's state nuclear corporation Rosatom over a lithium exploration project in Mali, according to three people with direct knowledge of the matter.",
+            href: "https://www.reuters.com/world/india/india-revives-talks-with-russias-rosatom-lithium-project-mali-people-say-2026-12-09/"
+          },
+          {
+            text: "OTP, Hungary's biggest bank, held discussions with Russia on whether it could regularly repatriate profits. The talks are part of potential plans to maintain a business in the country.",
+            href: "https://www.bloomberg.com/news/articles/2026-12-09/hungarian-bank-otp-discussed-deal-with-russia-to-repatriate-profit"
+          },
+          {
+            text: "EU ambassadors failed to agree on the bloc's 22nd package of sanctions against Russia at a Coreper meeting on 9 December. Two main issues remain unresolved.",
+            href: "https://eualive.net/eu-ambassadors-deadlocked-on-22nd-russia-sanctions-package/"
+          },
+          {
+            text: "Kyrgyzstan is in talks with the European Union to prevent further sanctions on its financial sector. Foreign Minister Zheenbek Kulubaev told a parliamentary committee that the EU's proposed 22nd package against Russia could affect up to two more Kyrgyz banks.",
+            href: "https://timesca.com/kyrgyzstan-sanctions-eu-bank-restrictions/"
+          },
+          {
+            text: "The US House of Representatives passed legislation on Wednesday restricting the import, manufacture and sale of motor vehicles and related technology linked to China, Russia, Iran and North Korea.",
+            href: "https://aa.com.tr/en/americas/us-house-passes-bill-targeting-vehicle-imports-related-technology-linked-to-china-russia-iran-north-korea/4153786"
+          },
+          {
+            text: "The Russian-Kyrgyz Development Fund (RKDF) approved its 2027 budget, with plans to provide more than $210 million in financing to Kyrgyzstan's economy. The fund has also begun developing a new five-year strategy for 2028-2032.",
+            href: "https://economist.kg/en/rkdf-to-channel-over-210-million-into-kyrgyzstans-projects-i/"
+          },
+          {
+            text: "The head of Russia's state nuclear corporation Rosatom said construction of Kazakhstan's first nuclear power plant will start in the summer of 2027.",
+            href: "https://www.aa.com.tr/en/eurasia/construction-of-kazakhstan-s-1st-nuclear-plant-to-start-in-summer-2027-russian-state-corporation/4153098"
+          },
+          {
+            text: "Belarusian and Chinese companies signed new memorandums of cooperation at a business conference in Minsk. The areas covered include agriculture, mechanical engineering, industrial production, and scientific and technological development. The two sides have declared 2026-2027 as years of industrial cooperation.",
+            href: "https://dairynews.today/news/belarus_i_kitay_obyavili_2026_2027_gody_godami_promyshlennoy_kooperatsii_2021608.html"
+          },
+          {
+            text: "French companies plan to invest more than 1.5 billion euros in Kazakhstan over the next three years. Guy Sidos, Co-Chair of the Kazakhstan-France Business Council, announced this at a business roundtable in Paris.",
+            href: "https://www.trend.az/casia/kazakhstan/4255821.html"
+          }
+        ]
+      },
+      {
+        category: "Defence / Military",
+        items: [
+          {
+            text: "Russian Foreign Intelligence Service (SVR) Director Sergey Naryshkin confirmed that a meeting was held in Moscow on 8 December. It brought together representatives of foreign intelligence services accredited in the Russian capital, including those from countries Moscow considers unfriendly.",
+            href: "https://aa.com.tr/en/eurasia/russian-intelligence-chief-confirms-meeting-with-foreign-intelligence-representatives-in-moscow/4153443"
+          },
+          {
+            text: "Regional officials in southern Russia said at least eight people were killed in a Ukrainian attack on the city of Taganrog. Another 78 people need medical attention.",
+            href: "https://www.bloomberg.com/news/articles/2026-12-09/russia-says-eight-dead-in-attack-on-southern-city-of-taganrog"
+          },
+          {
+            text: "President Vladimir Putin said on Wednesday that he expects Russia to take the whole of Ukraine's southeastern Zaporizhzhia region. He added that capturing the rest of Donetsk region remains a priority, nearly five years after Russia launched the full-scale war.",
+            href: "https://www.reuters.com/world/putin-says-he-believes-russia-will-take-all-ukraines-zaporizhzhia-donetsk-2026-12-09/"
+          },
+          {
+            text: "Russia showed its Garpiya-A1(E) long-range loitering munition outside the country for the first time at Airshow China 2026 in Zhuhai. Rosoboronexport, the state arms exporter, said the drone can fly at least 1,000 km and that no other weapon on the world market offers that range.",
+            href: "https://defence-industry.eu/russia-shows-off-1000km-range-garpiya-attack-drone-in-china-offers-buyers-local-production/"
+          },
+          {
+            text: "Ukraine aims to produce several times as many long-range strike drones in 2027, Defence Minister Evhenii Khmara said. Kyiv is seeking to pressure Moscow to end its invasion by striking deep inside Russia.",
+            href: "https://www.reuters.com/business/aerospace-defense/ukraine-plans-produce-several-times-more-long-range-drones-2027-2026-12-09/"
+          },
+          {
+            text: "Russia hopes to finalise agreements on the future of its military bases in Syria by the end of 2026, Deputy Foreign Minister Georgy Borisenko said.",
+            href: "https://aa.com.tr/en/eurasia/russia-hopes-to-reach-deal-on-military-bases-in-syria-by-year-end-senior-diplomat/4153469"
+          },
+          {
+            text: "Greece has told NATO it will make no new contribution for now to a program that finances purchases of US weapons for Ukraine, despite pressure from Washington.",
+            href: "https://aa.com.tr/en/europe/greece-refuses-fresh-funding-for-us-arms-purchases-for-ukraine/4153505"
+          },
+          {
+            text: "UN human rights monitors said war-related violence killed at least 2,087 civilians and injured 12,390 in government-controlled areas of Ukraine between 1 June and 30 November. That is a 76% increase on the same period last year, and the highest civilian toll since the 2022 invasion.",
+            href: "https://www.bloomberg.com/news/articles/2026-12-09/ukraine-civilian-casualties-rise-to-highest-since-2022-invasion"
+          }
+        ]
+      },
+      {
+        category: "Miscellaneous",
+        items: [
+          {
+            text: "A Moscow court sentenced US citizen Henry Joseph Ramos to 10 years and 6 months in prison for drug smuggling. It is the latest prosecution of a US national in Russia.",
+            href: "https://www.reuters.com/world/russian-court-sentences-us-citizen-prison-drug-smuggling-tass-says-2026-12-09/"
+          },
+          {
+            text: "A Russian court extended the pre-trial detention of Japanese journalist Yuki Imai until 13 March. Moscow accuses him of spying.",
+            href: "https://www.reuters.com/world/europe/russian-court-extends-detention-japanese-journalist-accused-spying-until-march-2026-12-09/"
+          }
+        ]
+      }
+    ],
+  },
+  {
     id: "2026-12-09",
     title: "CAPES-Eurasia News Monitor",
     date: "2026-12-09",
