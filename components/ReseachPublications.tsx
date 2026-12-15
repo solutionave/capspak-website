@@ -9,19 +9,19 @@ export type ResearchProp = {
 };
 
 export const DEFAULT_ITEMS: ResearchProp[] = [
-  {
-  title: "Academic Diplomacy as Connectivity: Lessons learnt from the First Pakistan–Russia International Student Research Conference (2025–2026)",
-   blurb:
-      "08 October, 2026.",
-   image: "/Assets/PolicyBrief/a19.png",
-   href: "/Assets/PolicyBrief/Academic Diplomacy as Connectivity.docx",
-   },
    {
   title: "Pakistan as a Eurasian Gateway: The Game Plan by Dr. Faisal Javaid",
     blurb:
       "08 October, 2026.",
    image: "/Assets/PolicyBrief/Game Plan.png",
    href: "https://www.ips.org.pk/pakistan-as-a-eurasian-gateway-the-game-plan/",
+   },
+   {
+  title: "Academic Diplomacy as Connectivity: Lessons learnt from the First Pakistan–Russia International Student Research Conference (2025–2026)",
+    blurb:
+      "12-13 May, 2026.",
+   image: "/Assets/Events/academic-diplomacy.jpeg",
+   href: "/Assets/Events/Academic Diplomacy as Connectivity.pdf",
    },
    {
   title: "Evolving dynamics of China-Pakistan counter-terrorism cooperation",

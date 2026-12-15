@@ -30,6 +30,13 @@ export const carouselImages: CarouselImage[] = [
     link: "/Assets/Events/education-south-east.pdf"
   },
   {
+    src: "/Assets/Events/academic-diplomacy.jpeg",
+    alt: "Academic Diplomacy as Connectivity: Lessons learnt from the First Pakistan–Russia International Student Research Conference (2025–2026)",
+    caption:
+      "Academic Diplomacy as Connectivity: Lessons learnt from the First Pakistan–Russia International Student Research Conference (2025–2026)",
+    link: "/Assets/Events/Academic Diplomacy as Connectivity.pdf"
+  },
+  {
     src: "/Assets/Events/may6.jpeg",
     alt: "Rethinking Japan-Pakistan Relations: Past, Present and Future. ",
     caption:

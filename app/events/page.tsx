@@ -91,6 +91,14 @@ export default function EventsPage() {
       date: " 15 May, 2026.",
       meta: "Press Note • 3 pages",
     },
+    {
+      id: 38,
+      title: `Academic Diplomacy as Connectivity: Lessons learnt from the First Pakistan–Russia International Student Research Conference (2025–2026)`,
+      pdfUrl: "/Assets/Events/Academic Diplomacy as Connectivity.pdf",
+      image: "/Assets/Events/academic-diplomacy.jpeg",
+      date: "12-13 May, 2026.",
+      meta: "Abstract Booklet • 5 pages",
+    },
      {
       id: 33,
       title: `MoU signing with Institute of Policy Studies (IPS), Islamabad.`,
