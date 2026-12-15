@@ -12,6 +12,13 @@ export type ThinkPoint = {
 
 export const DEFAULT_ITEMS: ThinkPoint[] = [
    {
+    title: "From Joint Military Drills to Joint Prevention: A New Chapter in Indonesia–Pakistan Ties",
+    blurb:
+      "By Yusra Sarwar.   | Published December 11, 2026",
+    href: "https://moderndiplomacy.eu/2026/12/11/from-joint-military-drills-to-joint-prevention-a-new-chapter-in-indonesia-pakistan-ties/",
+    image: "/Assets/capsthinkpoint/capes-logo-card.png",
+  },
+   {
     title: "Pakistan's SCO Chairmanship and the Afghan Question: Bridging Security and Connectivity",
     blurb:
      " Dr. Faisal Javaid. | November 18, 2026",

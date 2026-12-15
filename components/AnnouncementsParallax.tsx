@@ -329,6 +329,14 @@ const publications: Publication[] = [
     href: "https://www.ips.org.pk/pakistans-sco-chairmanship-and-the-afghan-question-bridging-security-and-connectivity/",
     image: "/Assets/capsthinkpoint/ips-logo.png",
   },
+   {
+    id: 43,
+    title: "From Joint Military Drills to Joint Prevention: A New Chapter in Indonesia–Pakistan Ties",
+    authors: "Yusra Sarwar",
+    date: "December 11, 2026",
+    href: "https://moderndiplomacy.eu/2026/12/11/from-joint-military-drills-to-joint-prevention-a-new-chapter-in-indonesia-pakistan-ties/",
+    image: "/Assets/capsthinkpoint/capes-logo-card.png",
+  },
   {
     id: 37,
     title: "A road is not a corridor",
