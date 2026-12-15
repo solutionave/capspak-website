@@ -321,6 +321,14 @@ const publications: Publication[] = [
     href: "https://pakobserver.net/shehbaz-moscow-mission-beyond-goodwill/",
     image: "/Assets/capsthinkpoint/n.png",
   },
+   {
+    id: 42,
+    title: "Pakistan's SCO Chairmanship and the Afghan Question: Bridging Security and Connectivity",
+    authors: "Dr. Faisal Javaid",
+    date: "November 18, 2026",
+    href: "https://www.ips.org.pk/pakistans-sco-chairmanship-and-the-afghan-question-bridging-security-and-connectivity/",
+    image: "/Assets/capsthinkpoint/ips-logo.png",
+  },
   {
     id: 37,
     title: "A road is not a corridor",

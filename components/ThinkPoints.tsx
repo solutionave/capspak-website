@@ -12,6 +12,13 @@ export type ThinkPoint = {
 
 export const DEFAULT_ITEMS: ThinkPoint[] = [
    {
+    title: "Pakistan's SCO Chairmanship and the Afghan Question: Bridging Security and Connectivity",
+    blurb:
+     " Dr. Faisal Javaid. | November 18, 2026",
+    href: "https://www.ips.org.pk/pakistans-sco-chairmanship-and-the-afghan-question-bridging-security-and-connectivity/",
+    image: "/Assets/capsthinkpoint/ips-logo.png",
+  },
+   {
     title: "Beyond the Beautification: Is Islamabad Actually Summit-Ready?",
     blurb:
      "  Rida Anwar. | September 30, 2026",
