@@ -19,6 +19,13 @@ export const DEFAULT_ITEMS: ThinkPoint[] = [
     image: "/Assets/capsthinkpoint/capes-logo-card.png",
   },
    {
+    title: "Punished for a payslip",
+    blurb:
+      "By Muhammad Umar.   | Published December 10, 2026",
+    href: "https://www.thenews.pk/print/1453272-punished-for-a-payslip",
+    image: "/Assets/capsthinkpoint/punished-for-a-payslip.jpg",
+  },
+   {
     title: "Pakistan's SCO Chairmanship and the Afghan Question: Bridging Security and Connectivity",
     blurb:
      " Dr. Faisal Javaid. | November 18, 2026",

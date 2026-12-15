@@ -337,6 +337,14 @@ const publications: Publication[] = [
     href: "https://moderndiplomacy.eu/2026/12/11/from-joint-military-drills-to-joint-prevention-a-new-chapter-in-indonesia-pakistan-ties/",
     image: "/Assets/capsthinkpoint/capes-logo-card.png",
   },
+   {
+    id: 44,
+    title: "Punished for a payslip",
+    authors: "Muhammad Umar",
+    date: "December 10, 2026",
+    href: "https://www.thenews.pk/print/1453272-punished-for-a-payslip",
+    image: "/Assets/capsthinkpoint/punished-for-a-payslip.jpg",
+  },
   {
     id: 37,
     title: "A road is not a corridor",
