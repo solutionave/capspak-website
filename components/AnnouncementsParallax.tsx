@@ -345,6 +345,14 @@ const publications: Publication[] = [
     href: "https://www.thenews.pk/print/1453272-punished-for-a-payslip",
     image: "/Assets/capsthinkpoint/punished-for-a-payslip.jpg",
   },
+   {
+    id: 45,
+    title: "Shield, not sword: Pakistan’s high-wire act in Mecca pact",
+    authors: "Dr. Umair Pervez Khan",
+    date: "December 02, 2026",
+    href: "https://www.dailysabah.com/opinion/op-ed/shield-not-sword-pakistans-high-wire-act-in-mecca-pact",
+    image: "/Assets/capsthinkpoint/shield-not-sword.jpg",
+  },
   {
     id: 37,
     title: "A road is not a corridor",

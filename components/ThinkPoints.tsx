@@ -12,6 +12,13 @@ export type ThinkPoint = {
 
 export const DEFAULT_ITEMS: ThinkPoint[] = [
    {
+    title: "Shield, not sword: Pakistan’s high-wire act in Mecca pact",
+    blurb:
+      "By Dr. Umair Pervez Khan.   | Published December 02, 2026",
+    href: "https://www.dailysabah.com/opinion/op-ed/shield-not-sword-pakistans-high-wire-act-in-mecca-pact",
+    image: "/Assets/capsthinkpoint/shield-not-sword.jpg",
+  },
+   {
     title: "From Joint Military Drills to Joint Prevention: A New Chapter in Indonesia–Pakistan Ties",
     blurb:
       "By Yusra Sarwar.   | Published December 11, 2026",
