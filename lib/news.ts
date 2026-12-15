@@ -11,6 +11,42 @@ export interface NewsItem {
 
 const news: NewsItem[] = [
    {
+    id: "432",
+    title: "China’s Foreign Ministry responded to Pakistan’s closure of its airspace to Taiwanese airlines, which a Pakistani minister framed as adherence to the one-China policy, with spokesperson Guo Jiakun saying the one-China principle is an international consensus and there is no impediment to international travel by residents of the Taiwan region.",
+    href: "https://www.mfa.gov.cn/eng/xw/fyrbt/lxjzh/202610/t20261029_12049496.html",
+    date: "October 30, 2026",
+   },
+   {
+    id: "431",
+    title: "Pakistan’s Ambassador to Vietnam Kohdayar Marri took part in an international workshop on halal tourism development in Da Nang, sharing insights to support the city’s efforts to build a halal tourism ecosystem, diversify its international tourist market and promote sustainable tourism.",
+    href: "https://x.com/PakinVietnam/status/2115729211562598598?a=TIwspt3sA5pj2I64HrE&s=20",
+    date: "October 30, 2026",
+    image: "/Assets/NewsImages/c39.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "430",
+    title: "Pakistan and Singapore signed a memorandum of understanding on disaster management cooperation as the two countries marked 60 years of diplomatic relations, with Deputy Prime Minister and Foreign Minister Ishaq Dar and Singaporean Foreign Minister Vivian Balakrishnan exchanging the agreement in Islamabad, linking Pakistan’s National Disaster Management Authority with Singapore’s Civil Defence Force.",
+    href: "https://www.brecorder.com/news/40446677/pakistan-singapore-sign-mou-on-disaster-management-cooperation",
+    date: "October 30, 2026",
+   },
+   {
+    id: "429",
+    title: "Singapore and Pakistan’s foreign ministers discussed ways to strengthen bilateral trade and investment ties during talks in Islamabad, reaffirming their commitment to expanding economic cooperation.",
+    href: "https://www.arabnews.pk/pakistan/singapore-pakistan-fms-discuss-trade-investment-at-bilateral-talks-in-islamabad-3005641",
+    date: "October 30, 2026",
+    image: "/Assets/NewsImages/c40.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "428",
+    title: "The Chinese envoy to Pakistan reaffirmed Beijing’s commitment to transferring the benefits of the China-Pakistan Economic Corridor to the general public.",
+    href: "https://www.inp.net.pk/news-detail/pak-china/chinese-envoy-reaffirms-chinas-commitment-transferring-benefits-of-cpec-to-general-public",
+    date: "October 30, 2026",
+    image: "/Assets/NewsImages/c41.jpg",
+    imageAlt: "",
+   },
+   {
     id: "427",
     title: "Pakistan and Singapore discussed resuming direct flights, as Deputy Prime Minister and Foreign Minister Ishaq Dar and Singapore’s Foreign Minister Vivian Balakrishnan explored ways to expand bilateral cooperation.",
     href: "https://ua.news/en/dovkolo-svitu/pakistan-i-singapur-obgovorili-vidnovlennia-priamikh-aviareisiv-dawn",
