@@ -11,6 +11,50 @@ export interface NewsItem {
 
 const news: NewsItem[] = [
    {
+    id: "427",
+    title: "Pakistan and Singapore discussed resuming direct flights, as Deputy Prime Minister and Foreign Minister Ishaq Dar and Singapore’s Foreign Minister Vivian Balakrishnan explored ways to expand bilateral cooperation.",
+    href: "https://ua.news/en/dovkolo-svitu/pakistan-i-singapur-obgovorili-vidnovlennia-priamikh-aviareisiv-dawn",
+    date: "November 1, 2026",
+   },
+   {
+    id: "426",
+    title: "Japan’s Ambassador to Pakistan Akamatsu Shuichi visited Punjab University in Lahore and expressed keen interest in future collaboration, saying he looks forward to receiving proposals from the university in various fields.",
+    href: "https://e.thenews.pk/detail/?id=517181",
+    date: "November 1, 2026",
+   },
+   {
+    id: "425",
+    title: "The Community Welfare Attaché of the Pakistan High Commission in Malaysia visited correctional facilities in Johor Bahru to review the welfare and consular assistance of Pakistani inmates. The visit coincided with efforts to facilitate prisoner transfers under the recently signed Treaty on International Transfer of Prisoners.",
+    href: "https://x.com/PakinMalaysia_/status/2116728123425423421?a=LOUGn3pavpike01TD3w&s=20",
+    date: "November 1, 2026",
+    image:"/Assets/NewsImages/c35.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "424",
+    title: "Pakistan’s major oil refineries reported a nearly twentyfold, or 1,860 percent, jump in combined profit for the quarter through September, riding higher refining margins amid global energy disruptions. Islamabad has introduced a cap on refinery margins as retail prices hit consumers hard.",
+    href: "https://asia.nikkei.com/business/energy/pakistan-refineries-report-1-860-jump-in-profit-amid-war-windfall2",
+    date: "November 1, 2026",
+    image:"/Assets/NewsImages/c36.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "423",
+    title: "Pakistan assumed the chairmanship of the Group of 24 developing-nation bloc, with Finance Minister Muhammad Aurangzeb pledging to strengthen the collective voice of developing economies and advance a more responsive, fair and development-oriented international financial system.",
+    href: "https://www.dawn.com/news/2041369/pakistan-becomes-chair-of-g-24-bloc-of-developing-nations-reaffirms-pledge-to-fairer-global-financial-system",
+    date: "November 1, 2026",
+    image:"/Assets/NewsImages/c37.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "422",
+    title: "Pakistan International Airlines resumed direct flights between Islamabad and Beijing, with the first flight operating on October 30, restoring air connectivity between the two capitals.",
+    href: "https://www.nation.com.pk/01-Nov-2026/pia-resumes-direct-flights-islamabad-beijing",
+    date: "November 1, 2026",
+    image:"/Assets/NewsImages/c38.jpg",
+    imageAlt: "",
+   },
+   {
     id: "421",
     title: "Prime Minister Shehbaz Sharif told visiting Singaporean Foreign Minister Vivian Balakrishnan in Islamabad that Pakistan values its partnership with Singapore, both bilaterally and within ASEAN, as the two countries mark 60 years of diplomatic relations and vow to deepen ties in AI, education and trade.",
     href: "https://www.nation.com.pk/31-Oct-2026/pakistan-singapore-vow-deepen-ties-ai-education-trade",
