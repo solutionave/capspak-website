@@ -12,6 +12,13 @@ export type ThinkPoint = {
 
 export const DEFAULT_ITEMS: ThinkPoint[] = [
    {
+    title: "Rasht–Astara and Pakistan’s Place on the Shifting Map of Eurasian Transit",
+    blurb:
+      "By Dr. Faisal Javaid.   | Published November 16, 2026",
+    href: "https://crescenter.org/en/post/rasht-astara-and-pakistan-s-place-on-the-shifting-map-of-eurasian-transit",
+    image: "/Assets/capsthinkpoint/rasht-astara.jpg",
+  },
+   {
     title: "Shield, not sword: Pakistan’s high-wire act in Mecca pact",
     blurb:
       "By Dr. Umair Pervez Khan.   | Published December 02, 2026",

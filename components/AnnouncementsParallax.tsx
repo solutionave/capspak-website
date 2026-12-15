@@ -353,6 +353,14 @@ const publications: Publication[] = [
     href: "https://www.dailysabah.com/opinion/op-ed/shield-not-sword-pakistans-high-wire-act-in-mecca-pact",
     image: "/Assets/capsthinkpoint/shield-not-sword.jpg",
   },
+   {
+    id: 46,
+    title: "Rasht–Astara and Pakistan’s Place on the Shifting Map of Eurasian Transit",
+    authors: "Dr. Faisal Javaid",
+    date: "November 16, 2026",
+    href: "https://crescenter.org/en/post/rasht-astara-and-pakistan-s-place-on-the-shifting-map-of-eurasian-transit",
+    image: "/Assets/capsthinkpoint/rasht-astara.jpg",
+  },
   {
     id: 37,
     title: "A road is not a corridor",
