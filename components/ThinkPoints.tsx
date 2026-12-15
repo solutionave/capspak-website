@@ -547,6 +547,18 @@ export const DEFAULT_ITEMS: ThinkPoint[] = [
   },
 ];
 
+// Pulls the date (e.g. "Published November 18, 2026") out of the blurb so the page can always show the
+// newest Think Point first, no matter where a new item is added in the list.
+function publishedTime(blurb: string): number {
+  const m = blurb.match(/([A-Za-z]{3,9}\.?\s+\d{1,2},?\s+\d{4})/);
+  const t = m ? Date.parse(m[1].replace(/\./, "")) : NaN;
+  return Number.isFinite(t) ? t : -Infinity; // undated items go last
+}
+
+const SORTED_ITEMS: ThinkPoint[] = DEFAULT_ITEMS.map((item, i) => ({ item, i }))
+  .sort((a, b) => publishedTime(b.item.blurb) - publishedTime(a.item.blurb) || a.i - b.i)
+  .map(({ item }) => item);
+
 export default function CapsThinkPoints() {
   return (
     <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10">
@@ -560,7 +572,7 @@ export default function CapsThinkPoints() {
       </header>
 
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        {DEFAULT_ITEMS.map((item, idx) => (
+        {SORTED_ITEMS.map((item, idx) => (
           <article
             key={idx}
             className="group flex flex-col overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-sm transition hover:shadow-md"

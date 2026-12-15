@@ -4217,6 +4217,6 @@ export function getRecentNews(limit?: number): NewsItem[] {
     return Number.isFinite(t) ? t : 0;
   }
 
-  const arr = [...news].sort((a, b) => parseNewsDate(b.date) - parseNewsDate(a.date));
+  const arr = [...news].sort((a, b) => parseNewsDate(b.date) - parseNewsDate(a.date) || Number(b.id) - Number(a.id));
   return typeof limit === "number" ? arr.slice(0, limit) : arr;
 }
