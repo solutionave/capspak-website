@@ -11,6 +11,14 @@ export interface NewsItem {
 
 const news: NewsItem[] = [
    {
+    id: "398",
+    title: "Pakistan’s Ambassador to China Dr. Ali Asad Gillani took part in the departure ceremony of the Integrated Climate Change Monitoring and Application System Project, marking a milestone in Pakistan-China cooperation on climate monitoring and disaster preparedness.",
+    href: "https://x.com/PakinChina_/status/2113905813119242444?s=20",
+    date: "October 25, 2026",
+    image:"/Assets/NewsImages/c18.jpg",
+    imageAlt: "",
+   },
+   {
     id: "397",
     title: "Pakistan-China bilateral trade climbed to USD16.44 billion between January and July 2026, marking a 13.4 percent year-on-year rise, Chinese Ambassador Jiang Zaidong confirmed as the two countries mark 75 years of diplomatic ties and prepare to advance the next phase of CPEC.",
     href: "https://thedailycpec.com/pakistan-china-trade-hits-16-44bn-envoy-confirms/  ",
