@@ -644,11 +644,11 @@ export default function AnnouncementsParallax() {
               aria-label="Publications auto scroller"
             >
               <ul className="space-y-3 ann-news">
-                {sortedPublications.map((n) => {
+                {sortedPublications.map((n, idx) => {
                   const hasImg =
                     typeof n.image === "string" && n.image.length > 0;
                   return (
-                    <li key={n.id} className="group/news">
+                    <li key={`${n.id}-${idx}`} className="group/news">
                       <article className="relative rounded-md border border-neutral-200/70 bg-white px-4 py-3">
                         {/* IMAGE: clickable + fixed height wrapper */}
                         {typeof n.image === "string" && n.image.length > 0 && (
@@ -737,7 +737,7 @@ export default function AnnouncementsParallax() {
               aria-label="News auto scroller"
             >
               <ul className="space-y-3 ann-news">
-                {sortedNews.map((n) => {
+                {sortedNews.map((n, idx) => {
                   const img =
                     (n as any).image ||
                     (n as any).cover ||
@@ -746,7 +746,7 @@ export default function AnnouncementsParallax() {
                     "";
                   const hasImg = typeof img === "string" && img.length > 0;
                   return (
-                    <li key={n.id} className="group/news">
+                    <li key={`${n.id}-${idx}`} className="group/news">
                       <article className="relative rounded-md border border-neutral-200/70 bg-white px-4 py-3">
                         {hasImg && (
                           <div className="mb-3 overflow-hidden rounded-md relative h-40">
