@@ -11,6 +11,34 @@ export interface NewsItem {
 
 const news: NewsItem[] = [
    {
+    id: "436",
+    title: "Pakistan’s High Commission in New Zealand commemorated UN Day 2026 with a panel discussion hosted by UNANZ at the Beehive, highlighting Pakistan’s role as one of the largest contributors of UN peacekeeping troops.",
+    href: "https://x.com/PakinNewZealand/status/2115601575154774259?a=m1w0KWo7Kq-Gr_mx3cc&s=20",
+    date: "October 29, 2026",
+    image: "/Assets/NewsImages/c42.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "435",
+    title: "The China-South Asia Forum 2026 will be held in Islamabad, bringing together regional stakeholders to discuss poverty reduction, inclusive growth and development cooperation.",
+    href: "https://thedailycpec.com/china-south-asia-forum-2026-to-be-held-in-islamabad/",
+    date: "October 29, 2026",
+   },
+   {
+    id: "434",
+    title: "Taiwan said Pakistan briefly closed its airspace to Taiwanese cargo and passenger flights before reopening it, with Taiwan’s Deputy Foreign Minister Chen Ming-chi suspecting China was behind the unprecedented move.",
+    href: "https://www.japantimes.co.jp/news/2026/10/29/asia-pacific/taiwan-pakistan-airspace/",
+    date: "October 29, 2026",
+   },
+   {
+    id: "433",
+    title: "A brief spat over whether Taiwan’s airlines can fly over Pakistan, after Islamabad initially denied use of its airspace before an abrupt reversal, has highlighted the precarious operating environment for Taiwanese companies and concerns over the island’s narrowing international space.",
+    href: "https://asia.nikkei.com/politics/international-relations/taiwan-tensions/confusion-over-pakistan-policy-on-taiwan-airlines-fuels-china-squeeze-fears",
+    date: "October 29, 2026",
+    image: "/Assets/NewsImages/c43.jpg",
+    imageAlt: "",
+   },
+   {
     id: "432",
     title: "China’s Foreign Ministry responded to Pakistan’s closure of its airspace to Taiwanese airlines, which a Pakistani minister framed as adherence to the one-China policy, with spokesperson Guo Jiakun saying the one-China principle is an international consensus and there is no impediment to international travel by residents of the Taiwan region.",
     href: "https://www.mfa.gov.cn/eng/xw/fyrbt/lxjzh/202610/t20261029_12049496.html",
