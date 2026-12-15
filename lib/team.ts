@@ -306,6 +306,16 @@ export const residentfellow: TeamMember[] = [
       "Muhammad Waqar Anwar holds a Postgraduate Diploma in Defence and Security Studies and a Postgraduate Diploma in International Relations, both from Massey University, New Zealand. During his academic tenure in New Zealand, he actively engaged with student and community networks, serving as an Executive Committee Member of the New Zealand Institute of International Affairs. He has presented his research at academic conferences across Australia and New Zealand, and has contributed scholarly articles and opinion pieces to various journals and media platforms. His academic and policy interests lie at the intersection of security studies, international relations, and Asia-Pacific regional dynamics.",
     headshot: "/Assets/Team/MuhammadWaqarAnwar.jpg"
   },
+  {
+    id: "tm-nrf-rizwan",
+    slug: "Muhammad-Rizwan",
+    name: "Muhammad Rizwan",
+    role: "",
+    bio: "",
+    about:
+      "Muhammad Rizwan is a research scholar at the Deakin Institute for Citizenship and Globalisation and security policy researcher specialising in counterterrorism, preventing and countering violent extremism (P/CVE), community-based prevention, and South Asian security. His research combines policy-relevant security analysis with qualitative inquiry into community resilience, social exclusion, climate-related displacement and conflict risk. He is experienced in peer-reviewed publishing, policy commentary, conference presentation and broadcast media analysis, with work appearing through Taylor & Francis, the Lowy Institute's The Interpreter, the Australian Institute of International Affairs and other outlets.",
+    headshot: "/Assets/Team/MuhammadRizwan.jpg"
+  },
 ];
 
 // export const seniorResearchAnalyst: TeamMember[] = [
