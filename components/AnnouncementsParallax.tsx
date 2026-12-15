@@ -361,6 +361,14 @@ const publications: Publication[] = [
     href: "https://crescenter.org/en/post/rasht-astara-and-pakistan-s-place-on-the-shifting-map-of-eurasian-transit",
     image: "/Assets/capsthinkpoint/rasht-astara.jpg",
   },
+   {
+    id: 47,
+    title: "El Niño and Asia’s Food Security!",
+    authors: "Hadia Allaudin",
+    date: "November 19, 2026",
+    href: "https://stratheia.com/el-nino-and-asias-food-security/",
+    image: "/Assets/capsthinkpoint/el-nino-food-security.jpg",
+  },
   {
     id: 37,
     title: "A road is not a corridor",

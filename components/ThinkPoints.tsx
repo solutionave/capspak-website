@@ -12,6 +12,13 @@ export type ThinkPoint = {
 
 export const DEFAULT_ITEMS: ThinkPoint[] = [
    {
+    title: "El Niño and Asia’s Food Security!",
+    blurb:
+      "By Hadia Allaudin.   | Published November 19, 2026",
+    href: "https://stratheia.com/el-nino-and-asias-food-security/",
+    image: "/Assets/capsthinkpoint/el-nino-food-security.jpg",
+  },
+   {
     title: "Rasht–Astara and Pakistan’s Place on the Shifting Map of Eurasian Transit",
     blurb:
       "By Dr. Faisal Javaid.   | Published November 16, 2026",
