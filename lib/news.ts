@@ -11,6 +11,26 @@ export interface NewsItem {
 
 const news: NewsItem[] = [
    {
+    id: "444",
+    title: "Pakistan’s Ambassador to China Dr. Ali Asad Gillani attended the departure ceremony of the Integrated Climate Change Monitoring and Application System Project, a milestone in Pakistan-China cooperation on climate monitoring and disaster preparedness.",
+    href: "https://x.com/PakinChina_/status/2113905277594722558?s=20",
+    date: "October 26, 2026",
+    image: "/Assets/NewsImages/c48.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "443",
+    title: "Chinese Foreign Ministry spokesperson Mao Ning is scheduled to visit Pakistan with a high-level delegation for events marking 75 years of Pakistan-China diplomatic relations, with preparations for the visit finalised.",
+    href: "https://thedailycpec.com/mao-ning-to-visit-pakistan-for-75-years-of-friendship/",
+    date: "October 26, 2026",
+   },
+   {
+    id: "442",
+    title: "Pakistan’s Ministry of Industries and Production plans to roll out 3,000 EV charging stations by 2030, starting with 40 fast-charging points along motorways and the National Highway, with further stations planned at roughly 50-kilometre intervals.",
+    href: "https://thedailycpec.com/pakistan-plans-3000-ev-charging-stations-by-2030/",
+    date: "October 26, 2026",
+   },
+   {
     id: "441",
     title: "Pakistan’s High Commissioner to Australia Irfan Shaukat met Shayne Neumann MP, Chairman of the Joint Standing Committee on Foreign Affairs, Defence and Trade, to discuss regional and international developments and strengthening Pakistan-Australia relations.",
     href: "https://x.com/PakinAustralia/status/2114673676159504829?s=20",
