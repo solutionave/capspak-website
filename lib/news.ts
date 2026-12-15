@@ -11,6 +11,30 @@ export interface NewsItem {
 
 const news: NewsItem[] = [
    {
+    id: "405",
+    title: "Pakistan's Minister of State for Planning, Development and Special Initiatives Chaudhry Armaghan Subhani stressed the importance of investing in education, skills development, employment and social protection to achieve sustainable poverty reduction at the 2026 China-South Asia Forum held in Islamabad.",
+    href: "https://thedailycpec.com/china-south-asia-forum-calls-for-joint-poverty-action/",
+    date: "November 2, 2026",
+    image:"/Assets/NewsImages/c22.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "404",
+    title: "COMSATS University Islamabad's Lahore campus signed a letter of intent for cooperation with Everest International Expo (Pvt.) Ltd. to promote industrial collaboration between Pakistan and China, with plans to connect academic institutions with industrial stakeholders and Chinese businesses.",
+    href: "https://thedailycpec.com/comsats-lahore-signs-cooperation-deal-with-everest-expo/",
+    date: "November 2, 2026",
+    image:"/Assets/NewsImages/c23.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "403",
+    title: "Pakistan's automotive manufacturer Sazgar Engineering Works Limited has opened a three-wheeler assembly plant in the Philippines, expanding the company's presence in the Southeast Asian market.",
+    href: "https://thedailycpec.com/sazgar-opens-three-wheeler-assembly-plant-in-philippines/",
+    date: "November 2, 2026",
+    image:"/Assets/NewsImages/c24.jpg",
+    imageAlt: "",
+   },
+   {
     id: "398",
     title: "Pakistan’s Ambassador to China Dr. Ali Asad Gillani took part in the departure ceremony of the Integrated Climate Change Monitoring and Application System Project, marking a milestone in Pakistan-China cooperation on climate monitoring and disaster preparedness.",
     href: "https://x.com/PakinChina_/status/2113905813119242444?s=20",
