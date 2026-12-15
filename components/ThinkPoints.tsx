@@ -12,6 +12,13 @@ export type ThinkPoint = {
 
 export const DEFAULT_ITEMS: ThinkPoint[] = [
    {
+    title: "Pakistan’s SCO chairmanship: From participant to agenda-setter",
+    blurb:
+      "By Dr. Sundas Khizar.   | Published November 18, 2026",
+    href: "https://pakobserver.net/pakistans-sco-chairmanship-from-participant-to-agenda-setter/",
+    image: "/Assets/capsthinkpoint/sco-chairmanship-agenda-setter.jpg",
+  },
+   {
     title: "El Niño and Asia’s Food Security!",
     blurb:
       "By Hadia Allaudin.   | Published November 19, 2026",

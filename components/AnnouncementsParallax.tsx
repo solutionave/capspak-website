@@ -369,6 +369,14 @@ const publications: Publication[] = [
     href: "https://stratheia.com/el-nino-and-asias-food-security/",
     image: "/Assets/capsthinkpoint/el-nino-food-security.jpg",
   },
+   {
+    id: 48,
+    title: "Pakistan’s SCO chairmanship: From participant to agenda-setter",
+    authors: "Dr. Sundas Khizar",
+    date: "November 18, 2026",
+    href: "https://pakobserver.net/pakistans-sco-chairmanship-from-participant-to-agenda-setter/",
+    image: "/Assets/capsthinkpoint/sco-chairmanship-agenda-setter.jpg",
+  },
   {
     id: 37,
     title: "A road is not a corridor",
