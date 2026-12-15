@@ -273,8 +273,8 @@ export const residentfellow: TeamMember[] = [
     headshot: "/Assets/Team/Muneeb.jpeg",
   },
   {
-    id: "tm-adv1-1",
-    slug: "",
+    id: "tm-nrf-arslan",
+    slug: "Arslan-Rafi",
     name: "Dr. Arslan Rafi",
     role: "",
     about:
@@ -284,7 +284,7 @@ export const residentfellow: TeamMember[] = [
     publications: [
       ""
     ],
-    headshot: "/Assets/Team/Dr.Arslan Rafi.jpeg",
+    headshot: "/Assets/Team/ArslanRafi.jpg",
   },
   {
     id: "tm-ae-2",
