@@ -11,6 +11,44 @@ export interface NewsItem {
 
 const news: NewsItem[] = [
    {
+    id: "441",
+    title: "Pakistan’s High Commissioner to Australia Irfan Shaukat met Shayne Neumann MP, Chairman of the Joint Standing Committee on Foreign Affairs, Defence and Trade, to discuss regional and international developments and strengthening Pakistan-Australia relations.",
+    href: "https://x.com/PakinAustralia/status/2114673676159504829?s=20",
+    date: "October 27, 2026",
+    image: "/Assets/NewsImages/c44.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "440",
+    title: "Chinese Foreign Ministry spokesperson Mao Ning met Pakistan’s Deputy Prime Minister Ishaq Dar in Islamabad during her visit for the third Pakistan-China Spokespersons’ Dialogue.",
+    href: "https://thedailycpec.com/mao-ning-meets-ishaq-dar-in-islamabad/",
+    date: "October 27, 2026",
+    image: "/Assets/NewsImages/c45.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "439",
+    title: "Pakistan and China pledged to strengthen media cooperation, strategic communication and public diplomacy during the third round of their Spokespersons’ Dialogue in Islamabad.",
+    href: "https://thedailycpec.com/pakistan-and-china-hold-third-spokespersons-dialogue/",
+    date: "October 27, 2026",
+    image: "/Assets/NewsImages/c46.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "438",
+    title: "The China-Pakistan Information Corridor was launched in Islamabad to counter misinformation and promote authentic narratives about bilateral cooperation, with Mao Ning describing the initiative as timely and necessary at the launch ceremony.",
+    href: "https://thedailycpec.com/china-pakistan-information-corridor-to-fight-misinformation/",
+    date: "October 27, 2026",
+   },
+   {
+    id: "437",
+    title: "Pakistan is considering raising USD500 million through a second Panda bond issuance in the Chinese market between January and June 2027, without ADB or AIIB guarantees, as it faces difficulties refinancing USD1.3 billion in Chinese commercial loans.",
+    href: "https://www.thenews.pk/print/1445377-pakistan-eyes-500m-panda-bond-without-adb-aiib-guarantees",
+    date: "October 27, 2026",
+    image: "/Assets/NewsImages/c47.jpg",
+    imageAlt: "",
+   },
+   {
     id: "436",
     title: "Pakistan’s High Commission in New Zealand commemorated UN Day 2026 with a panel discussion hosted by UNANZ at the Beehive, highlighting Pakistan’s role as one of the largest contributors of UN peacekeeping troops.",
     href: "https://x.com/PakinNewZealand/status/2115601575154774259?a=m1w0KWo7Kq-Gr_mx3cc&s=20",
