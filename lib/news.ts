@@ -23,12 +23,16 @@ const news: NewsItem[] = [
     title: "Chinese Foreign Ministry spokesperson Mao Ning is scheduled to visit Pakistan with a high-level delegation for events marking 75 years of Pakistan-China diplomatic relations, with preparations for the visit finalised.",
     href: "https://thedailycpec.com/mao-ning-to-visit-pakistan-for-75-years-of-friendship/",
     date: "October 26, 2026",
+    image: "/Assets/NewsImages/c51.jpg",
+    imageAlt: "",
    },
    {
     id: "442",
     title: "Pakistan’s Ministry of Industries and Production plans to roll out 3,000 EV charging stations by 2030, starting with 40 fast-charging points along motorways and the National Highway, with further stations planned at roughly 50-kilometre intervals.",
     href: "https://thedailycpec.com/pakistan-plans-3000-ev-charging-stations-by-2030/",
     date: "October 26, 2026",
+    image: "/Assets/NewsImages/c52.jpg",
+    imageAlt: "",
    },
    {
     id: "441",
@@ -59,6 +63,8 @@ const news: NewsItem[] = [
     title: "The China-Pakistan Information Corridor was launched in Islamabad to counter misinformation and promote authentic narratives about bilateral cooperation, with Mao Ning describing the initiative as timely and necessary at the launch ceremony.",
     href: "https://thedailycpec.com/china-pakistan-information-corridor-to-fight-misinformation/",
     date: "October 27, 2026",
+    image: "/Assets/NewsImages/c53.jpg",
+    imageAlt: "",
    },
    {
     id: "437",
@@ -81,6 +87,8 @@ const news: NewsItem[] = [
     title: "The China-South Asia Forum 2026 will be held in Islamabad, bringing together regional stakeholders to discuss poverty reduction, inclusive growth and development cooperation.",
     href: "https://thedailycpec.com/china-south-asia-forum-2026-to-be-held-in-islamabad/",
     date: "October 29, 2026",
+    image: "/Assets/NewsImages/c54.jpg",
+    imageAlt: "",
    },
    {
     id: "434",
@@ -101,6 +109,8 @@ const news: NewsItem[] = [
     title: "China’s Foreign Ministry responded to Pakistan’s closure of its airspace to Taiwanese airlines, which a Pakistani minister framed as adherence to the one-China policy, with spokesperson Guo Jiakun saying the one-China principle is an international consensus and there is no impediment to international travel by residents of the Taiwan region.",
     href: "https://www.mfa.gov.cn/eng/xw/fyrbt/lxjzh/202610/t20261029_12049496.html",
     date: "October 30, 2026",
+    image: "/Assets/NewsImages/c49.jpg",
+    imageAlt: "",
    },
    {
     id: "431",
@@ -143,6 +153,8 @@ const news: NewsItem[] = [
     title: "Japan’s Ambassador to Pakistan Akamatsu Shuichi visited Punjab University in Lahore and expressed keen interest in future collaboration, saying he looks forward to receiving proposals from the university in various fields.",
     href: "https://e.thenews.pk/detail/?id=517181",
     date: "November 1, 2026",
+    image: "/Assets/NewsImages/c50.jpg",
+    imageAlt: "",
    },
    {
     id: "425",
@@ -205,12 +217,16 @@ const news: NewsItem[] = [
     title: "Sindh Chief Minister Syed Murad Ali Shah invited the Philippines and other ASEAN countries to explore investment in Sindh, particularly in agriculture, food processing, pharmaceuticals, IT, energy, minerals, manufacturing, logistics and tourism.",
     href: "https://e.thenews.pk/detail/?id=517025",
     date: "October 31, 2026",
+    image: "/Assets/NewsImages/c50.jpg",
+    imageAlt: "",
    },
    {
     id: "417",
     title: "A programme has been launched to build a skilled local workforce for Chinese-invested projects in Pakistan, with the Kasb-e-Kamal Vocational Centre giving 100 people two months of training in low-voltage electrical work and riveting, and successful candidates getting priority for jobs on projects including PowerChina’s.",
     href: "https://e.thenews.pk/detail/?id=517081",
     date: "October 31, 2026",
+    image: "/Assets/NewsImages/c50.jpg",
+    imageAlt: "",
    },
    {
     id: "416",
@@ -233,6 +249,8 @@ const news: NewsItem[] = [
     title: "Punjab University’s College of Art and Design held an Art Exhibition 2026 to commemorate 75 years of Pakistan-China diplomatic relations, with students’ artworks celebrating the friendship between the two countries.",
     href: "https://e.thenews.pk/detail?id=516986",
     date: "October 31, 2026",
+    image: "/Assets/NewsImages/c50.jpg",
+    imageAlt: "",
    },
    {
     id: "413",
