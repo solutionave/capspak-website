@@ -12,6 +12,55 @@ export type ThinkPoint = {
 
 export const DEFAULT_ITEMS: ThinkPoint[] = [
    {
+    title: "Pakistan’s SCO chairmanship: From participant to agenda-setter",
+    blurb:
+      "By Dr. Sundas Khizar.   | Published November 18, 2026",
+    href: "https://pakobserver.net/pakistans-sco-chairmanship-from-participant-to-agenda-setter/",
+    image: "/Assets/capsthinkpoint/sco-chairmanship-agenda-setter.jpg",
+  },
+   {
+    title: "El Niño and Asia’s Food Security!",
+    blurb:
+      "By Hadia Allaudin.   | Published November 19, 2026",
+    href: "https://stratheia.com/el-nino-and-asias-food-security/",
+    image: "/Assets/capsthinkpoint/el-nino-food-security.jpg",
+  },
+   {
+    title: "Rasht–Astara and Pakistan’s Place on the Shifting Map of Eurasian Transit",
+    blurb:
+      "By Dr. Faisal Javaid.   | Published November 16, 2026",
+    href: "https://crescenter.org/en/post/rasht-astara-and-pakistan-s-place-on-the-shifting-map-of-eurasian-transit",
+    image: "/Assets/capsthinkpoint/rasht-astara.jpg",
+  },
+   {
+    title: "Shield, not sword: Pakistan’s high-wire act in Mecca pact",
+    blurb:
+      "By Dr. Umair Pervez Khan.   | Published December 02, 2026",
+    href: "https://www.dailysabah.com/opinion/op-ed/shield-not-sword-pakistans-high-wire-act-in-mecca-pact",
+    image: "/Assets/capsthinkpoint/shield-not-sword.jpg",
+  },
+   {
+    title: "From Joint Military Drills to Joint Prevention: A New Chapter in Indonesia–Pakistan Ties",
+    blurb:
+      "By Yusra Sarwar.   | Published December 11, 2026",
+    href: "https://moderndiplomacy.eu/2026/12/11/from-joint-military-drills-to-joint-prevention-a-new-chapter-in-indonesia-pakistan-ties/",
+    image: "/Assets/capsthinkpoint/capes-logo-card.png",
+  },
+   {
+    title: "Punished for a payslip",
+    blurb:
+      "By Muhammad Umar.   | Published December 10, 2026",
+    href: "https://www.thenews.pk/print/1453272-punished-for-a-payslip",
+    image: "/Assets/capsthinkpoint/punished-for-a-payslip.jpg",
+  },
+   {
+    title: "Pakistan's SCO Chairmanship and the Afghan Question: Bridging Security and Connectivity",
+    blurb:
+     " Dr. Faisal Javaid. | November 18, 2026",
+    href: "https://www.ips.org.pk/pakistans-sco-chairmanship-and-the-afghan-question-bridging-security-and-connectivity/",
+    image: "/Assets/capsthinkpoint/ips-logo.png",
+  },
+   {
     title: "Beyond the Beautification: Is Islamabad Actually Summit-Ready?",
     blurb:
      "  Rida Anwar. | September 30, 2026",
@@ -498,6 +547,18 @@ export const DEFAULT_ITEMS: ThinkPoint[] = [
   },
 ];
 
+// Pulls the date (e.g. "Published November 18, 2026") out of the blurb so the page can always show the
+// newest Think Point first, no matter where a new item is added in the list.
+function publishedTime(blurb: string): number {
+  const m = blurb.match(/([A-Za-z]{3,9}\.?\s+\d{1,2},?\s+\d{4})/);
+  const t = m ? Date.parse(m[1].replace(/\./, "")) : NaN;
+  return Number.isFinite(t) ? t : -Infinity; // undated items go last
+}
+
+const SORTED_ITEMS: ThinkPoint[] = DEFAULT_ITEMS.map((item, i) => ({ item, i }))
+  .sort((a, b) => publishedTime(b.item.blurb) - publishedTime(a.item.blurb) || a.i - b.i)
+  .map(({ item }) => item);
+
 export default function CapsThinkPoints() {
   return (
     <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10">
@@ -511,7 +572,7 @@ export default function CapsThinkPoints() {
       </header>
 
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        {DEFAULT_ITEMS.map((item, idx) => (
+        {SORTED_ITEMS.map((item, idx) => (
           <article
             key={idx}
             className="group flex flex-col overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-sm transition hover:shadow-md"

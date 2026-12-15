@@ -1,5 +1,6 @@
 import React from 'react';
 import { Metadata } from "next";
+import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Eurasia Chapter",
@@ -77,12 +78,12 @@ const EurasiaDashboard = () => {
           </div>
         </button>
 
-        <button className={buttonBaseClass}>
+        <Link href="/eurasia/monitor" className={buttonBaseClass}>
           <div className="flex flex-col items-center leading-tight">
             <span className="text-lg font-bold tracking-tight uppercase">Eurasia Monitor</span>
             <span className="text-[9px] opacity-80 uppercase font-medium tracking-widest mt-1">Regional Tracking</span>
           </div>
-        </button>
+        </Link>
 
       </div>
     </div>

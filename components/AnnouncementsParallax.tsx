@@ -321,6 +321,62 @@ const publications: Publication[] = [
     href: "https://pakobserver.net/shehbaz-moscow-mission-beyond-goodwill/",
     image: "/Assets/capsthinkpoint/n.png",
   },
+   {
+    id: 42,
+    title: "Pakistan's SCO Chairmanship and the Afghan Question: Bridging Security and Connectivity",
+    authors: "Dr. Faisal Javaid",
+    date: "November 18, 2026",
+    href: "https://www.ips.org.pk/pakistans-sco-chairmanship-and-the-afghan-question-bridging-security-and-connectivity/",
+    image: "/Assets/capsthinkpoint/ips-logo.png",
+  },
+   {
+    id: 43,
+    title: "From Joint Military Drills to Joint Prevention: A New Chapter in Indonesia–Pakistan Ties",
+    authors: "Yusra Sarwar",
+    date: "December 11, 2026",
+    href: "https://moderndiplomacy.eu/2026/12/11/from-joint-military-drills-to-joint-prevention-a-new-chapter-in-indonesia-pakistan-ties/",
+    image: "/Assets/capsthinkpoint/capes-logo-card.png",
+  },
+   {
+    id: 44,
+    title: "Punished for a payslip",
+    authors: "Muhammad Umar",
+    date: "December 10, 2026",
+    href: "https://www.thenews.pk/print/1453272-punished-for-a-payslip",
+    image: "/Assets/capsthinkpoint/punished-for-a-payslip.jpg",
+  },
+   {
+    id: 45,
+    title: "Shield, not sword: Pakistan’s high-wire act in Mecca pact",
+    authors: "Dr. Umair Pervez Khan",
+    date: "December 02, 2026",
+    href: "https://www.dailysabah.com/opinion/op-ed/shield-not-sword-pakistans-high-wire-act-in-mecca-pact",
+    image: "/Assets/capsthinkpoint/shield-not-sword.jpg",
+  },
+   {
+    id: 46,
+    title: "Rasht–Astara and Pakistan’s Place on the Shifting Map of Eurasian Transit",
+    authors: "Dr. Faisal Javaid",
+    date: "November 16, 2026",
+    href: "https://crescenter.org/en/post/rasht-astara-and-pakistan-s-place-on-the-shifting-map-of-eurasian-transit",
+    image: "/Assets/capsthinkpoint/rasht-astara.jpg",
+  },
+   {
+    id: 47,
+    title: "El Niño and Asia’s Food Security!",
+    authors: "Hadia Allaudin",
+    date: "November 19, 2026",
+    href: "https://stratheia.com/el-nino-and-asias-food-security/",
+    image: "/Assets/capsthinkpoint/el-nino-food-security.jpg",
+  },
+   {
+    id: 48,
+    title: "Pakistan’s SCO chairmanship: From participant to agenda-setter",
+    authors: "Dr. Sundas Khizar",
+    date: "November 18, 2026",
+    href: "https://pakobserver.net/pakistans-sco-chairmanship-from-participant-to-agenda-setter/",
+    image: "/Assets/capsthinkpoint/sco-chairmanship-agenda-setter.jpg",
+  },
   {
     id: 37,
     title: "A road is not a corridor",
@@ -588,11 +644,11 @@ export default function AnnouncementsParallax() {
               aria-label="Publications auto scroller"
             >
               <ul className="space-y-3 ann-news">
-                {sortedPublications.map((n) => {
+                {sortedPublications.map((n, idx) => {
                   const hasImg =
                     typeof n.image === "string" && n.image.length > 0;
                   return (
-                    <li key={n.id} className="group/news">
+                    <li key={`${n.id}-${idx}`} className="group/news">
                       <article className="relative rounded-md border border-neutral-200/70 bg-white px-4 py-3">
                         {/* IMAGE: clickable + fixed height wrapper */}
                         {typeof n.image === "string" && n.image.length > 0 && (
@@ -681,7 +737,7 @@ export default function AnnouncementsParallax() {
               aria-label="News auto scroller"
             >
               <ul className="space-y-3 ann-news">
-                {sortedNews.map((n) => {
+                {sortedNews.map((n, idx) => {
                   const img =
                     (n as any).image ||
                     (n as any).cover ||
@@ -690,7 +746,7 @@ export default function AnnouncementsParallax() {
                     "";
                   const hasImg = typeof img === "string" && img.length > 0;
                   return (
-                    <li key={n.id} className="group/news">
+                    <li key={`${n.id}-${idx}`} className="group/news">
                       <article className="relative rounded-md border border-neutral-200/70 bg-white px-4 py-3">
                         {hasImg && (
                           <div className="mb-3 overflow-hidden rounded-md relative h-40">

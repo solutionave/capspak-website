@@ -12,6 +12,7 @@ const staticRoutes: { path: string; priority: number; changeFrequency: MetadataR
   { path: "/about/capes-chapters/oceania", priority: 0.5, changeFrequency: "monthly" },
   { path: "/about/capes-chapters/caps-caf", priority: 0.5, changeFrequency: "monthly" },
   { path: "/eurasia", priority: 0.6, changeFrequency: "monthly" },
+  { path: "/eurasia/monitor", priority: 0.6, changeFrequency: "weekly" },
   { path: "/research", priority: 0.8, changeFrequency: "monthly" },
   { path: "/research-publications", priority: 0.8, changeFrequency: "weekly" },
   { path: "/publication", priority: 0.7, changeFrequency: "weekly" },
