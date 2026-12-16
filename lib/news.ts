@@ -11,6 +11,38 @@ export interface NewsItem {
 
 const news: NewsItem[] = [
    {
+    id: "488",
+    title: "Pakistan's education minister has pitched Japan on a scholarship and vocational training partnership. Federal Minister Dr Khalid Maqbool Siddiqui and Ambassador Abdul Hameed met JICA Senior Vice President Mitsui Yuko on 30 November. He proposed a scholarship partnership between JICA and the Pakistan Education Endowment Fund and a pilot project combining accelerated learning with practical skills, building on AQAL-3. He also invited Japanese help to develop vocational curricula, equip a model training centre and train instructors, and proposed a joint technical working group.",
+    href: "https://x.com/PakinJapan/status/2128376378227859759?a=C9sJkmSql3471dqNEBA&s=20",
+    date: "December 3, 2026",
+    image: "/Assets/NewsImages/c90.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "487",
+    title: "Pakistani students have ridden driverless taxis in Beijing. A 17-member delegation of 14 students and three government officials toured the Yizhuang robotics platform and Xiaomi's auto factory, where more than 700 robots help produce a new EV every 76 seconds.",
+    href: "https://e.thenews.pk/detail/?id=523939",
+    date: "December 3, 2026",
+    image: "/Assets/NewsImages/c50.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "486",
+    title: "Tokyo students' Urdu play has won first place among 28 dramas. The Urdu Department at Tokyo University of Foreign Studies staged \"Umrao Jaan Ada\", and the Pakistani Embassy in Tokyo praised it as a sign of growing interest in Urdu and Pakistani culture in Japan.",
+    href: "https://x.com/PakinJapan/status/2128391413683691531?a=Z9f7AX81aE0fuZhMDjM&s=20",
+    date: "December 3, 2026",
+    image: "/Assets/NewsImages/c91.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "485",
+    title: "The University of Sargodha is screening two Chinese films on 2-3 December. The screenings mark the 75th anniversary of Pakistan-China diplomatic relations, organised by the Pakistan Institute of China Studies, the Confucius Institute and the China Cultural Center in Pakistan.",
+    href: "https://thedailycpec.com/chinese-film-screenings-at-university-of-sargodha/",
+    date: "December 3, 2026",
+    image: "/Assets/NewsImages/c53.jpg",
+    imageAlt: "",
+   },
+   {
     id: "484",
     title: "Australia has condemned the attack on the Reko Diq mining project in Pakistan's Balochistan province after an Australian citizen who had been taken hostage was killed, Australian Foreign Minister Penny Wong said.",
     href: "https://thekabultribune.com/en/0012151",
