@@ -11,6 +11,44 @@ export interface NewsItem {
 
 const news: NewsItem[] = [
    {
+    id: "462",
+    title: "Australia has backed Pakistan's fight against terrorism after the Reko Diq attack. Australian High Commissioner Timothy Kane told First Lady Aseefa Bhutto-Zardari: \"Australia stands united with Pakistan in confronting terrorism and hopes for an open and credible investigation into the incident.\" An Australian national was among those killed.",
+    href: "https://www.dawn.com/news/2050485",
+    date: "December 11, 2026",
+    image: "/Assets/NewsImages/c67.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "461",
+    title: "Pakistan's mission in New Zealand has hosted the Race Relations Commissioner. It discussed community relations with Dr Melissa Derby of the New Zealand Human Rights Commission. The mission commended New Zealand for embracing diversity and said the Pakistani community will keep building bridges and social cohesion.",
+    href: "https://x.com/pakinnewzealand/status/2131261484990927161?a=bjuo35Ms4juFOiUF0JU&s=48",
+    date: "December 11, 2026",
+    image: "/Assets/NewsImages/c68.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "460",
+    title: "A Lahore dialogue marked 75 years of Pakistan-China relations. \"From Corridors to Cosmos\" was hosted by the Center for Knowledge and Public Policy with the University of the Punjab's Faculty of Information and Media Studies and its Department of Journalism Studies. Diplomats, academics, policy experts and over 100 students, PhD scholars and media representatives took part.",
+    href: "https://islamabadpost.com.pk/strategic-dialogue-from-corridors-to-cosmos-marks-75th-anniversary-of-pak-china-diplomatic-relations/",
+    date: "December 11, 2026",
+    image: "/Assets/NewsImages/c69.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "459",
+    title: "Vietnam's CF Group is eyeing a role in upgrading Karachi Port. Talks covered a 140-acre Maritime Business District, a ship-repair facility at Manora and temperature-controlled cargo storage, as well as applying CF Group's port management, logistics and industrial infrastructure capabilities.",
+    href: "https://www.investify.pk/news/100000164719/pakistan-vietnam-discuss-karachi-port-development",
+    date: "December 11, 2026",
+    image: "/Assets/NewsImages/c70.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "458",
+    title: "Pakistan is reportedly close to buying up to 40 Chinese J-35AE stealth fighters. The deal would also include KJ-500 aircraft and HQ-19 missile defence systems.",
+    href: "https://timesofislamabad.com/10-12-2026/pakistan-nears-j-35ae-stealth-fighter-deal-as-china-expands-exports/",
+    date: "December 11, 2026",
+   },
+   {
     id: "457",
     title: "Pakistan's ambassador to Japan has engaged Saitama University students. Ambassador Abdul Hameed held an interactive meeting on Pakistan-Japan relations, educational cooperation, cultural understanding and people-to-people contacts. He highlighted the long-standing friendship, stressed academic exchanges and youth engagement, and shared Pakistan's cultural heritage and its economic and educational potential.",
     href: "https://x.com/PakinJapan/status/2130909932857987271?a=3Qt-BM_I0nEMJ5drdNQ&s=20",
