@@ -11,6 +11,28 @@ export interface NewsItem {
 
 const news: NewsItem[] = [
    {
+    id: "452",
+    title: "Syed Mustafa Kamal, Pakistan Federal Minister for National Health Services, Regulations and Coordination, took part in the high-level session of the Universal Health Coverage (UHC) Forum in Tokyo. Pakistan presented its National Health Compact at the session and reaffirmed its commitment to achieving universal health coverage for all its citizens.",
+    href: "https://www.facebook.com/story.php?story_fbid=1628106622683676&id=100064530622980&mibextid=wwXIfr&rdid=zBfKvrhICo96QjMI",
+    date: "December 14, 2026",
+    image: "/Assets/NewsImages/c60.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "451",
+    title: "Two Hangor-class submarines, Shushuk and Mangro, are reportedly undergoing sea trials in China as Pakistan's naval modernisation programme moves into a new phase.",
+    href: "https://timesofislamabad.com/13-12-2026/pakistan-navy-hangor-submarines-reportedly-enter-sea-trials-in-china/",
+    date: "December 14, 2026",
+   },
+   {
+    id: "450",
+    title: "Pakistan's Defence Minister Khawaja Asif has said the country will receive Chinese J-35 fifth generation fighters, while speaking to ARY News on December 11. Pakistan was the first foreign client for China's JF-17 and J-10 fourth generation fighters, with procurements from the East Asian state having provided its combat aviation units with a distinct advantage over those of neighbouring states, most notably India.",
+    href: "https://militarywatchmagazine.com/article/pakistan-defence-minister-procurements-j35",
+    date: "December 14, 2026",
+    image: "/Assets/NewsImages/c61.jpg",
+    imageAlt: "",
+   },
+   {
     id: "449",
     title: "Japanese Ambassador to Pakistan Akamatsu Shuichi contacted Balochistan Governor Jaffar Khan Mandokhail and expressed solidarity with Pakistan following the deadly terrorist attack on the Reko Diq mining project in Chagai district, Balochistan. The ambassador conveyed condolences over the loss of Pakistani and foreign lives.",
     href: "https://quettavoice.com/2026/12/12/japan-expresses-solidarity-with-pakistan-after-reko-diq-terrorist-attack/",
