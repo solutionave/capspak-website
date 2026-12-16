@@ -11,6 +11,22 @@ export interface NewsItem {
 
 const news: NewsItem[] = [
    {
+    id: "506",
+    title: "Pakistan's National Technology Fund (IGNITE) and Cyberview Malaysia exchanged the MoU at the CLLA Cohort 22 Pitching & Awards Ceremony. High Commissioner Syed Ahsan Raza Shah signed for IGNITE with Cyberview CEO Kamarul Ariffin Abdul Samad. IGNITE CEO Bilal Abbasi joined virtually. The MoU links start-ups with investors, corporate buyers and mentors, and gives Pakistani start-ups access to Cyberjaya's accelerator and incubation programmes.",
+    href: "https://x.com/PakinMalaysia_/status/2126326970497855609?a=hoB_lb6TtgE-7hO1pOA&s=20",
+    date: "November 28, 2026",
+    image: "/Assets/NewsImages/c105.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "505",
+    title: "President CEO, Forum Pakistan Asfand Memon on Friday emphasized the need to enhance bilateral trade between Pakistan and Vietnam to USD 1 billion, saying the two countries enjoy exceptional relations and have significant potential to expand economic cooperation during a meeting with Ambassador of Vietnam to Pakistan Phan Anh Tuan.",
+    href: "https://www.app.com.pk/national/pakistan-vietnam-need-to-boost-bilateral-trade-to-1-billion-ceo-forum-president/",
+    date: "November 28, 2026",
+    image: "/Assets/NewsImages/c106.jpg",
+    imageAlt: "",
+   },
+   {
     id: "504",
     title: "Pakistan has picked a new envoy for its India mission. It has decided to appoint Moazam Ali as Chargé d'Affaires in India, ARY News reported, citing sources.",
     href: "https://www.arynews.tv/",
