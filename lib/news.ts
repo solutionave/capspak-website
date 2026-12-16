@@ -11,6 +11,30 @@ export interface NewsItem {
 
 const news: NewsItem[] = [
    {
+    id: "480",
+    title: "Pakistani scholar Muhammad Asif Noor has endorsed China's bid to host the permanent High Seas Treaty Secretariat in the coastal city of Xiamen, citing its marine research capacity, funding and institutional support.",
+    href: "https://news.cgtn.com/news/2026-12-04/Pakistani-scholar-backs-China-s-bid-to-host-High-Seas-Treaty-HQ-1SBj1SYL7bO/share_amp.html",
+    date: "December 5, 2026",
+    image: "/Assets/NewsImages/c84.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "479",
+    title: "Federal Minister for Information Technology and Telecommunication Shaza Fatima Khawaja met a high-level delegation led by China Mobile Chairman Chen Zhongyue in Islamabad to discuss expanding digital cooperation between Pakistan and China.",
+    href: "https://thedailycpec.com/pakistan-china-mobile-discuss-5g-and-ai-cooperation/",
+    date: "December 5, 2026",
+    image: "/Assets/NewsImages/c85.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "478",
+    title: "Australia's government says that at least two of its citizens are believed to be among a group of hostages taken during an attack on a mining project in southwestern Pakistan.",
+    href: "https://tickernews.co/two-australians-believed-among-hostages-in-pakistan-mine-attack/",
+    date: "December 5, 2026",
+    image: "/Assets/NewsImages/c86.jpg",
+    imageAlt: "",
+   },
+   {
     id: "477",
     title: "Australia and Pakistan are mourning an Australian killed in an attack on the Reko Diq mining project. Foreign Minister Penny Wong condemned the deadly attack in Balochistan and confirmed an Australian national died, while declining to confirm the identity at the family's request. Mosharraf Zaidi, foreign media spokesperson for Pakistani Prime Minister Shehbaz Sharif, told the ABC the government is \"profoundly sad and sorry\". He said Australians mourning the death \"should know that there's 250 million fellow mourners today\".",
     href: "https://balochistanpulse.com/penny-wong-strongly-condemns-reko-diq-terror-attack-after-death-of-australian-citizen/",
