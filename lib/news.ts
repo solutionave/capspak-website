@@ -11,6 +11,46 @@ export interface NewsItem {
 
 const news: NewsItem[] = [
    {
+    id: "523",
+    title: "Pakistan's Chief of Defence Forces Field Marshal Asim Munir called on Prime Minister Anwar Ibrahim in Putrajaya during an official visit to Malaysia, and both reaffirmed their commitment to stronger defence ties. Anwar said the two sides also discussed three-way defence cooperation with Türkiye, building on a fourth joint counterterrorism exercise last month and defence ministry talks in Rawalpindi in October.",
+    href: "https://www.dawn.com/news/2046549",
+    date: "November 24, 2026",
+    image: "/Assets/NewsImages/c119.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "522",
+    title: "Pakistani National Assembly members Azhar Khan Laghari and Mir Muhammad Khan Jamali visited Manila on November 16-23 for the 47th ASEAN Inter-Parliamentary Assembly. Ambassador Asima Rabbani hosted a dinner for them to discuss strengthening parliamentary ties and bilateral cooperation.",
+    href: "https://x.com/PakinPhl/status/2125110905738519008?a=jS2KguextJoYB7cp5jk&s=20",
+    date: "November 24, 2026",
+    image: "/Assets/NewsImages/c120.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "521",
+    title: "Pakistan's Federal Minister for Human Rights and Law and Justice, Senator Azam Nazeer Tarar, addressed the Second Global Ministerial Conference on Ending Violence Against Children in Manila, highlighting positive parenting, non-violent discipline and Pakistan's \"Art of Parenting\" initiative. He also held sideline meetings with Türkiye's Family Minister Mahinur Özdemir Göktaş, the WHO's Étienne Krug and UN envoy Najat Maalla M'jid.",
+    href: "https://x.com/PakinPhl/status/2125106609022279852?a=b5PAeLlNfKF3_gqK278&s=20",
+    date: "November 24, 2026",
+    image: "/Assets/NewsImages/c121.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "520",
+    title: "Pakistan's first astronaut, Muhammad Zeeshan Ali, is set to join China's Shenzhou-24 mission, becoming the first foreigner to visit the Tiangong space station.",
+    href: "https://www.facebook.com/share/p/1KLEqrawjQ/",
+    date: "November 24, 2026",
+    image: "/Assets/NewsImages/c122.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "519",
+    title: "Marking the SCO's 25th anniversary, Pakistan's Embassy in China, with the SCO secretariat and Embassy College Beijing, organised the SCO Youth Football Cup, bringing young footballers together in a spirit of friendship and sportsmanship.",
+    href: "https://x.com/PakinChina_/status/2124814852422283512?a=96lc0Cz2VcvAoMKkLr4&s=20",
+    date: "November 24, 2026",
+    image: "/Assets/NewsImages/c123.jpg",
+    imageAlt: "",
+   },
+   {
     id: "518",
     title: "Pakistan's Law and Human Rights Minister Senator Azam Nazeer Tarar, with Ambassador Asima Rabbani, called on Philippine Agriculture Secretary Francisco Tiu Laurel Jr. They discussed expanding rice trade, advancing the proposed government-to-government rice agreement, and agricultural cooperation and trade diversification.",
     href: "https://x.com/PakinPhl/status/2125251282684576224?a=p1SDl_yvdd92psSACg8&s=20",
