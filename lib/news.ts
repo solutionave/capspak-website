@@ -11,6 +11,46 @@ export interface NewsItem {
 
 const news: NewsItem[] = [
    {
+    id: "457",
+    title: "Pakistan's ambassador to Japan has engaged Saitama University students. Ambassador Abdul Hameed held an interactive meeting on Pakistan-Japan relations, educational cooperation, cultural understanding and people-to-people contacts. He highlighted the long-standing friendship, stressed academic exchanges and youth engagement, and shared Pakistan's cultural heritage and its economic and educational potential.",
+    href: "https://x.com/PakinJapan/status/2130909932857987271?a=3Qt-BM_I0nEMJ5drdNQ&s=20",
+    date: "December 10, 2026",
+    image: "/Assets/NewsImages/c62.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "456",
+    title: "A senior Pakistani cleric has discussed Islamic banking cooperation with Malaysia. Council of Islamic Ideology Chairman Allama Dr Muhammad Raghib Hussain Naeemi visited the Pakistan High Commission in Kuala Lumpur, where High Commissioner Syed Ahsan Raza Shah exchanged views on institutional linkages and Pakistan-Malaysia cooperation in Islamic banking. Dr Naeemi was in Malaysia with Pakistan's delegation to the 27th Conference of the International Islamic Fiqh Academy.",
+    href: "https://x.com/PakinMalaysia_/status/2130663464800752072?a=94ZZQ3UUu53OgxcQ_I4&s=20",
+    date: "December 10, 2026",
+    image: "/Assets/NewsImages/c63.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "455",
+    title: "The Pakistan-China Institute (PCI), in collaboration with PowerChina, has launched a report examining the practical application of Chinese technical standards in Pakistan's energy, infrastructure, and telecommunications sectors.",
+    href: "https://thediplomaticinsight.com/pakistan-china-institute-powerchina-report-chinese-technical-standards/",
+    date: "December 10, 2026",
+    image: "/Assets/NewsImages/c64.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "454",
+    title: "The Daily CPEC organized a special seminar titled \"Governance to Growth: The Fifth Plenary Session of the 20th CPC Central Committee and Pakistan-China Relations\" in Lahore to discuss China's governance and development priorities and their significance for Pakistan-China relations.",
+    href: "https://www.chinadaily.com.cn/a/202612/10/WS6b1a01a1e4b03ebf851a1535.html",
+    date: "December 10, 2026",
+    image: "/Assets/NewsImages/c65.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "453",
+    title: "Pakistan Federal Minister for Communications Abdul Aleem Khan has highlighted the importance of motorway links between Karachi Port and China. He said the network would open new routes to Central Asia during a meeting with Asian Development Bank (ADB) Country Director Emma Fan in Islamabad.",
+    href: "https://thedailycpec.com/karachi-china-motorway-to-boost-central-asia-links/",
+    date: "December 10, 2026",
+    image: "/Assets/NewsImages/c66.jpg",
+    imageAlt: "",
+   },
+   {
     id: "452",
     title: "Syed Mustafa Kamal, Pakistan Federal Minister for National Health Services, Regulations and Coordination, took part in the high-level session of the Universal Health Coverage (UHC) Forum in Tokyo. Pakistan presented its National Health Compact at the session and reaffirmed its commitment to achieving universal health coverage for all its citizens.",
     href: "https://www.facebook.com/story.php?story_fbid=1628106622683676&id=100064530622980&mibextid=wwXIfr&rdid=zBfKvrhICo96QjMI",
