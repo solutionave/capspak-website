@@ -68,7 +68,7 @@ export default function EventsPage() {
       meta: "Press Note • 2 pages",
     },
     {
-      id: 37,
+      id: 39,
       title: `Indonesia's Approach to Counter Violent Extremism`,
       pdfUrl: "/Assets/Events/Indonesia's Approach to Counter Violent Extremism.pdf",
       image: "/Assets/Events/Indonesia's Approach to Counter Violent Extremism12.jpg",
@@ -387,7 +387,7 @@ export default function EventsPage() {
       {/* ⭐ Upcoming Events Grid */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-10">
         {upcomingEvents.length > 0 ? (
-          upcomingEvents.map((ev) => <SmallEventCard key={ev.id} {...ev} cropTop />)
+          upcomingEvents.map((ev, i) => <SmallEventCard key={`${ev.id}-${i}`} {...ev} cropTop />)
         ) : (
           <p className="text-neutral-600">No upcoming events yet.</p>
         )}
@@ -400,8 +400,8 @@ export default function EventsPage() {
 
       {/* Existing Events Grid */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-        {events.map((ev) => (
-          <SmallEventCard key={ev.id} {...ev} />
+        {events.map((ev, i) => (
+          <SmallEventCard key={`${ev.id}-${i}`} {...ev} />
         ))}
       </div>
     </div>
