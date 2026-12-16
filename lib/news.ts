@@ -11,6 +11,46 @@ export interface NewsItem {
 
 const news: NewsItem[] = [
    {
+    id: "467",
+    title: "Pakistan and China have reaffirmed their shared understanding of regional developments and agreed to maintain close diplomatic coordination during the fourth round of Director General-level consultations on South Asia in Beijing, held between Ambassador Sajjad Haider Khan, Director General (South Asia and SAARC) and Spokesperson of Pakistan's Ministry of Foreign Affairs, and Ambassador Shen Mingjuan, Director General of the Department of Asian Affairs at China's Ministry of Foreign Affairs.",
+    href: "https://wenewsenglish.com/islamabad-beijing-reaffirm-common-ground-on-regional-developments/",
+    date: "December 12, 2026",
+    image: "/Assets/NewsImages/c71.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "466",
+    title: "Pakistan's Special Investment Facilitation Council (SIFC) hosted a high-level Vietnamese business delegation led by the chairman of Create the Future (CF) Group to explore investment opportunities and strengthen economic cooperation between Pakistan and Vietnam. Discussions focused on potential joint ventures in fisheries, port development, bilateral trade expansion, direct air connectivity and skilled workforce collaboration.",
+    href: "https://propakistani.pk/2026/12/11/pakistan-vietnam-explore-investment-deals/",
+    date: "December 12, 2026",
+    image: "/Assets/NewsImages/c72.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "465",
+    title: "More than 20 Pakistani companies will visit Singapore next week to explore business opportunities, strengthen bilateral trade relations and establish long-term commercial partnerships, Prime Minister Shehbaz Sharif said. The companies, representing key sectors including food and agriculture, engineering, textiles, information technology, logistics, energy, chemicals and services, will participate in the Pakistan-Singapore Business Forum scheduled for December 17.",
+    href: "https://www.energyupdate.com.pk/over-20-pakistani-companies-to-visit-singapore-to-explore-trade-and-investment-opportunities/",
+    date: "December 12, 2026",
+    image: "/Assets/NewsImages/c73.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "464",
+    title: "Alkhidmat Foundation Pakistan, Alibaba Cloud and Cognix Solutions have signed a Memorandum of Understanding (MoU) at GITEX Global 2026 in Dubai, held from December 7 to 11, to establish artificial intelligence (AI) incubation centres in Pakistan.",
+    href: "https://thedailycpec.com/alkhidmat-alibaba-cloud-to-establish-ai-centres-in-pakistan/",
+    date: "December 12, 2026",
+    image: "/Assets/NewsImages/c74.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "463",
+    title: "A Pakistan-China collaboration has introduced specialized technical training programmes at Government College of Technology (GCT) Jhang to strengthen technical and vocational education in Pakistan.",
+    href: "https://thedailycpec.com/pakistan-china-technical-training-jhang/",
+    date: "December 12, 2026",
+    image: "/Assets/NewsImages/c75.jpg",
+    imageAlt: "",
+   },
+   {
     id: "462",
     title: "Australia has backed Pakistan's fight against terrorism after the Reko Diq attack. Australian High Commissioner Timothy Kane told First Lady Aseefa Bhutto-Zardari: \"Australia stands united with Pakistan in confronting terrorism and hopes for an open and credible investigation into the incident.\" An Australian national was among those killed.",
     href: "https://www.dawn.com/news/2050485",
