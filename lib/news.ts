@@ -11,6 +11,46 @@ export interface NewsItem {
 
 const news: NewsItem[] = [
    {
+    id: "518",
+    title: "Pakistan's Law and Human Rights Minister Senator Azam Nazeer Tarar, with Ambassador Asima Rabbani, called on Philippine Agriculture Secretary Francisco Tiu Laurel Jr. They discussed expanding rice trade, advancing the proposed government-to-government rice agreement, and agricultural cooperation and trade diversification.",
+    href: "https://x.com/PakinPhl/status/2125251282684576224?a=p1SDl_yvdd92psSACg8&s=20",
+    date: "November 25, 2026",
+    image: "/Assets/NewsImages/c114.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "517",
+    title: "Senator Tarar and Ambassador Rabbani called on Gloria Macapagal Arroyo, House member and former Philippine President, to discuss strengthening Pakistan-Philippines relations, parliamentary engagement and closer cooperation.",
+    href: "https://x.com/PakinPhl/status/2125248360584187958?a=RytFbYq0VeUDUrvxe_0&s=20",
+    date: "November 25, 2026",
+    image: "/Assets/NewsImages/c115.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "516",
+    title: "Ambassador Rabbani hosted a dinner at Pakistan House in honour of Senator Tarar, Punjab Child Protection and Welfare Bureau Chairperson Sarah Ahmad and the accompanying delegation, who were in Manila for the Second Global Ministerial Conference on Ending Violence Against Children.",
+    href: "https://x.com/PakinPhl/status/2125197818507964857?a=gPryNb0B01CGvC4Wt6E&s=20",
+    date: "November 25, 2026",
+    image: "/Assets/NewsImages/c116.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "515",
+    title: "Pakistan and China agreed to accelerate talks on a gasoline import arrangement and a proposed liquefied petroleum gas plant, Pakistan's petroleum ministry said, as disruptions from the US-Iran war expose Islamabad's reliance on Gulf fuel supplies.",
+    href: "https://www.arabnews.pk/pakistan/pakistan-china-advance-fuel-talks-as-usiran-war-disrupts-gulf-supplies-3008002",
+    date: "November 25, 2026",
+    image: "/Assets/NewsImages/c117.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "514",
+    title: "China's Shenzhou-24 lifted off at 8:18 am from Jiuquan aboard a Long March-2F rocket, carrying Pakistani payload specialist Mohammad Zeeshan Ali with Chinese astronauts Tang Hongbo and Wu Yi. It is China's first crewed spaceflight involving a foreign astronaut.",
+    href: "https://www.globaltimes.cn/page/202611/1375010.shtml",
+    date: "November 25, 2026",
+    image: "/Assets/NewsImages/c118.jpg",
+    imageAlt: "",
+   },
+   {
     id: "513",
     title: "South Korean ambassador to Pakistan, Ambassador HAN Sungho met with Muhammad Irfan Soomro, Head of the Ministry of Foreign Affairs Liaison Office in Karachi, and discussed Korea-Pakistan relations. He requested his continued attention and support in ensuring a safe and stable environment for the operations and activities of the Karachi Office of the Embassy, the KOTRA Karachi Office, and Korean nationals and companies.",
     href: "https://www.facebook.com/story.php?story_fbid=1721805899983595&id=100064626042591&mibextid=wwXIfr&rdid=lNnW5M3SMTLnQsLO",
