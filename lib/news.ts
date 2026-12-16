@@ -11,6 +11,30 @@ export interface NewsItem {
 
 const news: NewsItem[] = [
    {
+    id: "477",
+    title: "Australia and Pakistan are mourning an Australian killed in an attack on the Reko Diq mining project. Foreign Minister Penny Wong condemned the deadly attack in Balochistan and confirmed an Australian national died, while declining to confirm the identity at the family's request. Mosharraf Zaidi, foreign media spokesperson for Pakistani Prime Minister Shehbaz Sharif, told the ABC the government is \"profoundly sad and sorry\". He said Australians mourning the death \"should know that there's 250 million fellow mourners today\".",
+    href: "https://balochistanpulse.com/penny-wong-strongly-condemns-reko-diq-terror-attack-after-death-of-australian-citizen/",
+    date: "December 7, 2026",
+    image: "/Assets/NewsImages/c82.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "476",
+    title: "Pakistan is preparing to host the 2027 SCO Summit in Islamabad. The capital expects over 3,200 delegates. Plans include 1,000 more hotel rooms, a new Convention and Expo Centre worth PKR 14.6 billion (USD 52 million), and road upgrades. The heads of state summit is set for August 2027, and Pakistan holds the rotating chairmanship for 2026-27.",
+    href: "https://thedailycpec.com/islamabad-prepares-for-2027-sco-summit/",
+    date: "December 7, 2026",
+    image: "/Assets/NewsImages/c83.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "475",
+    title: "Chinese rapeseed is lifting Pakistani farm incomes. Ambassador Jiang Zaidong said improved Chinese varieties have raised yields and incomes, while expanded cultivation and faster agricultural trade strengthen CPEC cooperation.",
+    href: "https://thedailycpec.com/china-pakistan-rapeseed-cooperation-boosts-farm-productivity/",
+    date: "December 7, 2026",
+    image: "/Assets/NewsImages/c53.jpg",
+    imageAlt: "",
+   },
+   {
     id: "474",
     title: "Federal Minister for National Heritage and Culture Aurangzeb Khan Khichi on Monday said cultural diplomacy serves as a vital pillar in deepening Pakistan-China relations by fostering mutual understanding and lasting people-to-people goodwill, speaking at the opening ceremony of the international art exhibition.",
     href: "https://www.dawn.com/news/2049717/cultural-diplomacy-a-vital-pillar-in-pakistan-china-ties",
