@@ -11,6 +11,22 @@ export interface NewsItem {
 
 const news: NewsItem[] = [
    {
+    id: "501",
+    title: "The Consul-General of Japan in Karachi, HATTORI Masaru, attended the 25th Anniversary Gala Evening of the Pakistan Japan Business Forum (PJBF) as the Guest of Honour. PJBF has served as a vital bridge between the business communities of Japan and Pakistan, supporting trade, investment and industrial cooperation. The Consul-General appreciated PJBF's continued efforts in bringing the business communities of both countries closer and fostering opportunities for collaboration.",
+    href: "https://www.facebook.com/story.php?story_fbid=1538266771682234&id=100064967763406&mibextid=wwXIfr&rdid=Kcoc6nPd0Sk2ZK5v",
+    date: "December 1, 2026",
+    image: "/Assets/NewsImages/c101.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "500",
+    title: "China's \"Nihao! China\" pavilion is drawing crowds at Lok Mela 2026 in Islamabad. It brings Yellow River culture, panda-themed displays, red lanterns and videos of Chinese landscapes and wildlife.",
+    href: "https://e.thenews.pk/detail/?id=523632",
+    date: "December 1, 2026",
+    image: "/Assets/NewsImages/c50.jpg",
+    imageAlt: "",
+   },
+   {
     id: "499",
     title: "Spokesperson for the Government of Sindh Nadir Nabil Gabol visited the Consulate General of the People's Republic of China in Karachi on Tuesday, where he held a comprehensive meeting with Acting Consul General of China in Karachi, Feng Deheng. The two sides held in-depth discussions on expanding bilateral economic activity and trade, promoting cultural and people-to-people exchanges, and advancing other matters of mutual interest.",
     href: "https://www.brecorder.com/news/40451594",
