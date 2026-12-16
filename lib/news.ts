@@ -11,6 +11,38 @@ export interface NewsItem {
 
 const news: NewsItem[] = [
    {
+    id: "484",
+    title: "Australia has condemned the attack on the Reko Diq mining project in Pakistan's Balochistan province after an Australian citizen who had been taken hostage was killed, Australian Foreign Minister Penny Wong said.",
+    href: "https://thekabultribune.com/en/0012151",
+    date: "December 6, 2026",
+    image: "/Assets/NewsImages/c87.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "483",
+    title: "Malaysian Prime Minister Datuk Seri Anwar Ibrahim thanked renowned Pakistani scholar Maulana Muhammad Taqi Usmani for agreeing to serve as one of the expert advisers to the government's Pondok and Turath Advisory Council.",
+    href: "https://thediplomaticinsight.com/pm-anwar-welcomes-taqi-usmani-pondok-council/",
+    date: "December 6, 2026",
+    image: "/Assets/NewsImages/c88.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "482",
+    title: "Pakistan and China will hold the 15th meeting of the Joint Cooperation Committee (JCC) on the China-Pakistan Economic Corridor (CPEC) this month. Planning Minister Ahsan Iqbal announced the development. The two countries have also agreed to review CPEC Phase-II projects every month.",
+    href: "https://thedailycpec.com/pakistan-and-china-to-hold-15th-cpec-jcc-meeting/",
+    date: "December 6, 2026",
+    image: "/Assets/NewsImages/c53.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "481",
+    title: "Pakistan is seeking to finalise a USD 1.1 billion financing agreement with China's Export-Import Bank (Exim Bank) for the realignment of the Karakoram Highway (KKH).",
+    href: "https://thedailycpec.com/pakistan-seeks-1-1-billion-for-karakoram-highway-upgrade/",
+    date: "December 6, 2026",
+    image: "/Assets/NewsImages/c89.jpg",
+    imageAlt: "",
+   },
+   {
     id: "480",
     title: "Pakistani scholar Muhammad Asif Noor has endorsed China's bid to host the permanent High Seas Treaty Secretariat in the coastal city of Xiamen, citing its marine research capacity, funding and institutional support.",
     href: "https://news.cgtn.com/news/2026-12-04/Pakistani-scholar-backs-China-s-bid-to-host-High-Seas-Treaty-HQ-1SBj1SYL7bO/share_amp.html",
