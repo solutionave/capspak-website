@@ -145,6 +145,106 @@ export const eurasiaMonitorIssues: EurasiaMonitorIssue[] = [
     ],
   },
   {
+    id: "2026-12-14",
+    title: "CAPES-Eurasia News Monitor",
+    date: "2026-12-14",
+    docUrl: "/Assets/EurasiaMonitor/CAPES-Eurasia-Monitor-2026-12-14.docx",
+    sections: [
+      {
+        category: "Political",
+        items: [
+          {
+            text: "Kyrgyzstan and Uzbekistan are continuing demarcation work along their shared state border.",
+            href: "https://qazinform.com/news/kyrgyzstan-uzbekistan-continue-border-demarcation-process-69f5ed/amp"
+          },
+          {
+            text: "Kyrgyzstan's UN mission held consultations in New York on the situation in Afghanistan with newly elected Security Council members for the 2027-2028 term.",
+            href: "https://akipress.com/news:936260:Kyrgyzstan_hosts_UN_consultations_on_Afghanistan_ahead_of_Security_Council_term/"
+          }
+        ]
+      },
+      {
+        category: "Diplomatic",
+        items: [
+          {
+            text: "US Secretary of State Marco Rubio hosted a luncheon for Kazakh President Kassym-Jomart Tokayev, where they discussed further strengthening the Enhanced Strategic Partnership between the two countries.",
+            href: "https://qazinform.com/news/tokayev-rubio-discuss-strengthening-kazakhstan-us-strategic-partnership-af085c"
+          },
+          {
+            text: "US President Donald Trump said he expects world leaders to be \"respectful\" when Russian President Vladimir Putin joins the G20 summit by video link. His remarks followed British Prime Minister Andy Burnham's vow to confront Moscow directly over Ukraine.",
+            href: "https://www.arabnews.com/world/trump-urges-respect-for-putin-as-uk-vows-to-confront-russia-over-ukraine-at-g20-3016376"
+          },
+          {
+            text: "Al-Salheen Abdelnabi, Speaker of the Libyan House of Representatives, is preparing to visit Moscow at the invitation of the Russian State Duma Speaker to discuss stronger bilateral relations and cooperation.",
+            href: "https://libyaobserver.ly/news/hor-speaker-visit-russia-state-dumas-invitation"
+          },
+          {
+            text: "Kazakhstan became the 79th signatory to the US-led Artemis Accords on safe, transparent and coordinated space exploration. The accession was announced during President Tokayev's meeting with NASA Administrator Jared Isaacman.",
+            href: "https://astanatimes.com/2026/12/kazakhstan-signs-artemis-accords-joining-global-space-exploration-partnership/"
+          },
+          {
+            text: "President Trump said he would accept Ukrainian President Volodymyr Zelenskyy's invitation to visit Kyiv once peace is achieved.",
+            href: "https://tvpworld.com/97021488/trump-says-hell-visit-ukraine-after-peace-agreed"
+          }
+        ]
+      },
+      {
+        category: "Economic / Commerce",
+        items: [
+          {
+            text: "Kirill Dmitriev, President Putin's envoy and head of Russia's sovereign wealth fund, said he is working with American partners on a joint fund for regional reconstruction after the Ukraine conflict.",
+            href: "https://www.politico.com/news/2026/12/13/russia-joint-fund-ukraine-rebuild-us-01209118"
+          },
+          {
+            text: "EU foreign ministers gave political approval to a 22nd sanctions package against Russia, including a ban on visas for military personnel and athletes.",
+            href: "https://tass.com/world/2234469"
+          },
+          {
+            text: "Syria and Kazakhstan opened a business forum in Damascus on joint manufacturing and trade routes linking Central Asia with Syria's Mediterranean ports. Kazakh Trade and Integration Minister Arman Shakkaliyev led a delegation representing 20 companies and business associations.",
+            href: "https://sana.sy/en/investment/2368242/"
+          },
+          {
+            text: "Kazakhstan's Ministry of Artificial Intelligence and Digital Development signed an MoU with US cybersecurity firm Fortinet covering cybersecurity, AI security and protection of critical digital infrastructure.",
+            href: "https://qazinform.com/news/kazakhstan-us-company-fortinet-sign-deal-to-strengthen-cybersecurity-cooperation-7da730"
+          },
+          {
+            text: "Kyrgyzstan's State Tax Service expects collections of 410 billion soms in 2026, nearly half from trade and manufacturing, according to Deputy Chairman Kubanychbek Isabekov.",
+            href: "https://akipress.com/news:936329:Kyrgyzstan_projects_410_billion_soms_in_2026_tax_revenue/"
+          }
+        ]
+      },
+      {
+        category: "Defence / Military",
+        items: [
+          {
+            text: "The UK's defence chief is due to warn that Russia is highly likely to escalate the war in Ukraine and step up hybrid attacks on NATO members in the coming year.",
+            href: "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html"
+          },
+          {
+            text: "Turkey has reportedly agreed to sell its Russian-made S-400 long-range air defence systems to Indonesia, a move aimed at securing US F-35 fighter jets.",
+            href: "https://militarnyi.com/en/news/turkey-sells-s400-to-indonesia-f-35/"
+          },
+          {
+            text: "President Putin said Russia has placed the new Sarmat strategic missile system on combat duty, highlighting military modernisation and readiness to respond to potential threats.",
+            href: "https://www.aa.com.tr/en/world/putin-says-russia-has-placed-new-sarmat-missile-system-on-combat-duty/4157289"
+          },
+          {
+            text: "Russia's state arms exporter Rosoboronexport, part of Rostec, said Russia is ready to offer Southeast Asian partners licensed production of UAVs.",
+            href: "https://en.vietnamplus.vn/vietnam-intl-defence-expo-2026-russia-ready-to-license-uav-production-in-southeast-asia-post357138.vnp"
+          },
+          {
+            text: "Kyiv's European allies assess that Ukraine would need about 460,000 troops, costing some €470 billion ($509 billion) over 10 years, even with NATO's Article 5 protection, according to people briefed on the assessment.",
+            href: "https://www.bloomberg.com/news/articles/2026-12-13/ukraine-s-european-allies-see-nato-entry-as-best-security-option"
+          },
+          {
+            text: "Uzbekistan's Senate approved ratification of the agreement establishing the SCO Universal Center for Countering Security Challenges and Threats in Tashkent. It will coordinate regional efforts against terrorism, extremism and transnational organised crime.",
+            href: "https://daryo.uz/en/2026/12/13/uzbekistans-senate-approves-establishment-of-sco-universal-center-in-tashkent/"
+          }
+        ]
+      }
+    ],
+  },
+  {
     id: "2026-12-13",
     title: "CAPES-Eurasia News Monitor",
     date: "2026-12-13",
