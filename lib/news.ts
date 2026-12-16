@@ -11,6 +11,28 @@ export interface NewsItem {
 
 const news: NewsItem[] = [
    {
+    id: "526",
+    title: "The Pakistan High Commission in Malaysia extended felicitations to Sultan Ibrahim, the Yang di-Pertuan Agong, on his 68th birthday, wishing him good health and praying for Malaysia's continued peace, prosperity and progress.",
+    href: "https://x.com/PakinMalaysia_/status/2124334292436471948?a=oDxQ5C2nj8eAl2Ss8Pw&s=20",
+    date: "November 23, 2026",
+    image: "/Assets/NewsImages/c124.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "525",
+    title: "Pakistan's Planning Minister Ahsan Iqbal will attend the departure ceremony of a Chinese mission that will carry the first Pakistani astronaut to space.",
+    href: "https://www.arabnews.pk/pakistan/pakistan-minister-in-china-to-attend-departure-ceremony-of-mission-carrying-first-pakistani-astronaut-3007807",
+    date: "November 23, 2026",
+    image: "/Assets/NewsImages/c125.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "524",
+    title: "Pakistan has signed an initial agreement with China to acquire the J-35 stealth fighter jet, marking a significant step in its defense modernization efforts. The move is poised to enhance Pakistan's aerial capabilities at a time when regional security dynamics are rapidly evolving.",
+    href: "https://timesofislamabad.com/22-11-2026/pakistan-signs-initial-agreement-for-j-35-stealth-fighter-jets-from-china/",
+    date: "November 23, 2026",
+   },
+   {
     id: "523",
     title: "Pakistan's Chief of Defence Forces Field Marshal Asim Munir called on Prime Minister Anwar Ibrahim in Putrajaya during an official visit to Malaysia, and both reaffirmed their commitment to stronger defence ties. Anwar said the two sides also discussed three-way defence cooperation with Türkiye, building on a fourth joint counterterrorism exercise last month and defence ministry talks in Rawalpindi in October.",
     href: "https://www.dawn.com/news/2046549",
