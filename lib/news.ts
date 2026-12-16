@@ -11,6 +11,38 @@ export interface NewsItem {
 
 const news: NewsItem[] = [
    {
+    id: "448",
+    title: "China has condemned the Reko Diq attack in talks with Pakistan's foreign minister. Chinese Ambassador Jiang Zaidong reaffirmed firm support for Pakistan's counterterrorism efforts in a meeting with Deputy Prime Minister and Foreign Minister Ishaq Dar. They also discussed bilateral relations, regional developments and multilateral cooperation.",
+    href: "https://thedailycpec.com/china-condemns-reko-diq-attack/",
+    date: "December 15, 2026",
+    image: "/Assets/NewsImages/c55.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "447",
+    title: "Pakistan's Senate chairman has called for stronger cooperation with China. Syed Yousaf Raza Gilani told a seminar at Parliament House on 14 December that 75 years of relations are a strong foundation. He urged expanding cooperation in trade, education, science, technology, industry and regional connectivity.",
+    href: "https://thedailycpec.com/pakistan-china-cooperation-gilani/",
+    date: "December 15, 2026",
+    image: "/Assets/NewsImages/c56.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "446",
+    title: "Pakistan's Embassy in Tokyo has taken consular services to Toyama. It held a consular visit and community engagement session on 12 December, providing on-the-spot services and hearing concerns on welfare, consular access and living and working in Japan.",
+    href: "https://x.com/PakinJapan/status/2132388621382799804?s=20",
+    date: "December 15, 2026",
+    image: "/Assets/NewsImages/c57.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "445",
+    title: "Huawei has signed three MoUs with Pakistani institutions. They cover software exports, technological innovation and cybersecurity and were signed in Dubai on 11 December during a meeting between IT Minister Shaza Fatima Khawaja and a delegation led by Jeff Wang.",
+    href: "https://thedailycpec.com/huawei-pakistan-technology-agreements/",
+    date: "December 15, 2026",
+    image: "/Assets/NewsImages/c58.jpg",
+    imageAlt: "",
+   },
+   {
     id: "444",
     title: "Pakistan’s Ambassador to China Dr. Ali Asad Gillani attended the departure ceremony of the Integrated Climate Change Monitoring and Application System Project, a milestone in Pakistan-China cooperation on climate monitoring and disaster preparedness.",
     href: "https://x.com/PakinChina_/status/2113905277594722558?s=20",
