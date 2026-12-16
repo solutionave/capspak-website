@@ -11,6 +11,30 @@ export interface NewsItem {
 
 const news: NewsItem[] = [
    {
+    id: "504",
+    title: "Pakistan has picked a new envoy for its India mission. It has decided to appoint Moazam Ali as Chargé d'Affaires in India, ARY News reported, citing sources.",
+    href: "https://www.arynews.tv/",
+    date: "November 29, 2026",
+    image: "/Assets/NewsImages/c102.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "503",
+    title: "Pakistan wants a bigger slice of China's import market. Planning Minister Ahsan Iqbal met Chinese Vice Minister of Commerce Yan Dong to discuss accelerating CPEC Special Economic Zones, raising exports and promoting industrial investment. He said China imports about USD 3 trillion annually while Pakistan's exports to China are around USD 3 billion, or just 0.1 per cent of China's imports.",
+    href: "https://www.dailyindependent.com.pk/2026/11/29/pakistan-china-discuss-boosting-exports-and-accelerating-cpec-special-economic-zones/",
+    date: "November 29, 2026",
+    image: "/Assets/NewsImages/c103.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "502",
+    title: "Pakistan's astronaut has completed his first experiment on China's space station. Muhammad Zeeshan Ali finished his assigned photosynthetic cyanobacteria experiment aboard Tiangong on Saturday, his fourth day on board. He arrived on Shenzhou-24 on Wednesday with Chinese astronauts Tang Hongbo and Wu Yi, the first foreign astronaut to do so.",
+    href: "https://www.globaltimes.cn/page/202611/1375261.shtml",
+    date: "November 29, 2026",
+    image: "/Assets/NewsImages/c104.jpg",
+    imageAlt: "",
+   },
+   {
     id: "501",
     title: "The Consul-General of Japan in Karachi, HATTORI Masaru, attended the 25th Anniversary Gala Evening of the Pakistan Japan Business Forum (PJBF) as the Guest of Honour. PJBF has served as a vital bridge between the business communities of Japan and Pakistan, supporting trade, investment and industrial cooperation. The Consul-General appreciated PJBF's continued efforts in bringing the business communities of both countries closer and fostering opportunities for collaboration.",
     href: "https://www.facebook.com/story.php?story_fbid=1538266771682234&id=100064967763406&mibextid=wwXIfr&rdid=Kcoc6nPd0Sk2ZK5v",
