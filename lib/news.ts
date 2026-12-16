@@ -11,6 +11,22 @@ export interface NewsItem {
 
 const news: NewsItem[] = [
    {
+    id: "474",
+    title: "Federal Minister for National Heritage and Culture Aurangzeb Khan Khichi on Monday said cultural diplomacy serves as a vital pillar in deepening Pakistan-China relations by fostering mutual understanding and lasting people-to-people goodwill, speaking at the opening ceremony of the international art exhibition.",
+    href: "https://www.dawn.com/news/2049717/cultural-diplomacy-a-vital-pillar-in-pakistan-china-ties",
+    date: "December 8, 2026",
+    image: "/Assets/NewsImages/c80.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "473",
+    title: "Pakistan's envoy to New Zealand sees \"massive\" trade potential. Pakistan's mission praised the second business summit of the Pakistan New Zealand Business Council, delivered within its first year. It said volumes are small but complementarities are real, and the potential can be unlocked quickly with a pragmatic, ambitious but achievable roadmap.",
+    href: "https://x.com/PakinNewZealand/status/2130078574623519144?a=4ELt1BlwsDRRDnjQJRk&s=20",
+    date: "December 8, 2026",
+    image: "/Assets/NewsImages/c81.jpg",
+    imageAlt: "",
+   },
+   {
     id: "472",
     title: "Buddhist monks from Viet Nam and Laos have visited Pakistan's Gandhara heritage sites. The delegation joined the Gandhara Strategic Dialogue 2026 in November and toured the Islamabad Museum and the Shah Allah Ditta Caves, highlighting cultural exchange, heritage preservation and Buddhist tourism.",
     href: "https://x.com/PakinVietnam/status/2130163393214714337?a=DJDgvMRV0ITUgg2OF3k&s=20",
