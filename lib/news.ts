@@ -11,6 +11,20 @@ export interface NewsItem {
 
 const news: NewsItem[] = [
    {
+    id: "499",
+    title: "Spokesperson for the Government of Sindh Nadir Nabil Gabol visited the Consulate General of the People's Republic of China in Karachi on Tuesday, where he held a comprehensive meeting with Acting Consul General of China in Karachi, Feng Deheng. The two sides held in-depth discussions on expanding bilateral economic activity and trade, promoting cultural and people-to-people exchanges, and advancing other matters of mutual interest.",
+    href: "https://www.brecorder.com/news/40451594",
+    date: "December 2, 2026",
+   },
+   {
+    id: "498",
+    title: "Pakistan showcased its culture at the International Diplomatic Charity Bazaar 2026. The Pakistani Embassy in the Philippines displayed the country's cultural heritage and traditional crafts.",
+    href: "https://x.com/PakinPhl/status/2127728867037323266?a=DSYsE_raegNZs5ynccM&s=20",
+    date: "December 2, 2026",
+    image: "/Assets/NewsImages/c100.jpg",
+    imageAlt: "",
+   },
+   {
     id: "497",
     title: "Pakistan's education minister has proposed a joint scholarship programme with Japan. During his visit to Japan, Federal Minister Dr Khalid Maqbool Siddiqui and Ambassador Abdul Hameed met JICA Senior Vice President Mitsui Yuko on 30 November. He proposed a scholarship partnership between JICA and the Pakistan Education Endowment Fund for deserving students from underserved areas. They discussed expanding cooperation in formal and non-formal education, focusing on out-of-school children in urban communities and vocational training for alternative-learning graduates.",
     href: "https://www.facebook.com/story.php?story_fbid=1616504293843909&id=100064530622980&mibextid=wwXIfr&rdid=195l1UPjXYCh1ouZ",
