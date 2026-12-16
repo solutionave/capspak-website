@@ -11,6 +11,46 @@ export interface NewsItem {
 
 const news: NewsItem[] = [
    {
+    id: "472",
+    title: "Buddhist monks from Viet Nam and Laos have visited Pakistan's Gandhara heritage sites. The delegation joined the Gandhara Strategic Dialogue 2026 in November and toured the Islamabad Museum and the Shah Allah Ditta Caves, highlighting cultural exchange, heritage preservation and Buddhist tourism.",
+    href: "https://x.com/PakinVietnam/status/2130163393214714337?a=DJDgvMRV0ITUgg2OF3k&s=20",
+    date: "December 9, 2026",
+    image: "/Assets/NewsImages/c76.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "471",
+    title: "Pakistan is seeking Chinese investment in its energy sector. The two sides explored refinery upgrades, the proposed Oil City project and investment in oil and gas infrastructure.",
+    href: "https://e.thenews.pk/detail/?id=525247",
+    date: "December 9, 2026",
+    image: "/Assets/NewsImages/c50.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "470",
+    title: "Pakistan and China are expanding 5G and AI cooperation. IT Minister Shaza Fatima Khawaja met a China Mobile delegation led by Chairman Chen Zhongyue in Islamabad on 3 December to discuss data centres and raising Pakistan-China optical fibre capacity to 10 Tbps.",
+    href: "https://thedailycpec.com/pakistan-china-cooperation-in-5g-and-ai-technology/",
+    date: "December 9, 2026",
+    image: "/Assets/NewsImages/c77.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "469",
+    title: "A 28-member Pakistani delegation has arrived in China for CPEC business training. The two-week programme in Urumqi, Xinjiang, includes federal and provincial officials and public-sector representatives.",
+    href: "https://thedailycpec.com/28-member-pakistan-delegation-arrives-in-china-for-cpec-training/",
+    date: "December 9, 2026",
+    image: "/Assets/NewsImages/c78.jpg",
+    imageAlt: "",
+   },
+   {
+    id: "468",
+    title: "Pakistani school students have played football in Jakarta. The Pakistani Embassy received students of Roots Millenium School visiting for a football camp and friendly matches with Indonesian schools. Chargé d'Affaires Roshan Lal appreciated their enthusiasm.",
+    href: "https://x.com/PakinIndonesia/status/2130520601622425961?a=ctS-Rs3-CL85sJboS1c&s=20",
+    date: "December 9, 2026",
+    image: "/Assets/NewsImages/c79.jpg",
+    imageAlt: "",
+   },
+   {
     id: "467",
     title: "Pakistan and China have reaffirmed their shared understanding of regional developments and agreed to maintain close diplomatic coordination during the fourth round of Director General-level consultations on South Asia in Beijing, held between Ambassador Sajjad Haider Khan, Director General (South Asia and SAARC) and Spokesperson of Pakistan's Ministry of Foreign Affairs, and Ambassador Shen Mingjuan, Director General of the Department of Asian Affairs at China's Ministry of Foreign Affairs.",
     href: "https://wenewsenglish.com/islamabad-beijing-reaffirm-common-ground-on-regional-developments/",
