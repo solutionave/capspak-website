@@ -11,6 +11,14 @@ export interface NewsItem {
 
 const news: NewsItem[] = [
    {
+    id: "449",
+    title: "Japanese Ambassador to Pakistan Akamatsu Shuichi contacted Balochistan Governor Jaffar Khan Mandokhail and expressed solidarity with Pakistan following the deadly terrorist attack on the Reko Diq mining project in Chagai district, Balochistan. The ambassador conveyed condolences over the loss of Pakistani and foreign lives.",
+    href: "https://quettavoice.com/2026/12/12/japan-expresses-solidarity-with-pakistan-after-reko-diq-terrorist-attack/",
+    date: "December 13, 2026",
+    image: "/Assets/NewsImages/c59.jpg",
+    imageAlt: "",
+   },
+   {
     id: "448",
     title: "China has condemned the Reko Diq attack in talks with Pakistan's foreign minister. Chinese Ambassador Jiang Zaidong reaffirmed firm support for Pakistan's counterterrorism efforts in a meeting with Deputy Prime Minister and Foreign Minister Ishaq Dar. They also discussed bilateral relations, regional developments and multilateral cooperation.",
     href: "https://thedailycpec.com/china-condemns-reko-diq-attack/",
