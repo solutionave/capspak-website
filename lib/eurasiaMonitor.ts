@@ -21,6 +21,130 @@ export type EurasiaMonitorIssue = {
 // Newest issue first. Add new issues at the top of the array.
 export const eurasiaMonitorIssues: EurasiaMonitorIssue[] = [
   {
+    id: "2026-12-15",
+    title: "CAPES-Eurasia News Monitor",
+    date: "2026-12-15",
+    docUrl: "/Assets/EurasiaMonitor/CAPES-Eurasia-Monitor-2026-12-15.docx",
+    sections: [
+      {
+        category: "Political",
+        items: [
+          {
+            text: "Pakistan, Iran, China and Russia agreed on Monday to hold more frequent consultations on Afghanistan and to strengthen regional coordination. Pakistan's special representative for Afghanistan made the announcement after talks in Tehran.",
+            href: "https://www.arabnews.pk/pakistan/pakistan-iran-china-russia-hold-talks-agree-to-more-frequent-dialogue-on-afghanistan-3009970"
+          },
+          {
+            text: "Russia is ready to formally document security guarantees for Ukraine and Europe, Russia's UN envoy Vasily Nebenzia said Monday. He claimed Moscow has no intention of attacking European countries.",
+            href: "https://www.anews.com.tr/world/2026/12/15/russia-says-it-is-ready-to-document-security-guarantees-for-ukraine-europe"
+          },
+          {
+            text: "Kyrgyzstan held consultations with the newly elected non-permanent members of the UN Security Council (UNSC) on the situation in Afghanistan. The talks focused on regional security, international engagement and efforts to promote peace and stability.",
+            href: "https://www.ariananews.af/kyrgyzstan-holds-talks-with-incoming-un-security-council-members-on-afghanistan/"
+          }
+        ]
+      },
+      {
+        category: "Diplomatic",
+        items: [
+          {
+            text: "Pakistan's Ambassador to Kyrgyzstan, Altamash Wazir Khan, urged a trade push, port access and faster visas between Pakistan and Kyrgyzstan.",
+            href: "https://akipress.com/news:936489:Pakistani_Ambassador_urges_trade_push,_port_access_and_faster_visas_with_Kyrgyzstan/"
+          },
+          {
+            text: "Britain accused Russia on Monday of being behind an unprecedented cyberattack on its energy sector in June. Prime Minister Andy Burnham pledged to respond \"robustly\".",
+            href: "https://www.dawn.com/news/2051329/uk-vows-to-react-robustly-after-accusing-russia-of-energy-sector-cyberattack"
+          },
+          {
+            text: "Russia declared it will observe three ceasefires in Ukraine over the holiday season. They cover this week's Christmas for Catholics and Protestants, New Year, and Orthodox Christmas in early January.",
+            href: "https://www.aa.com.tr/en/russia-ukraine-war/russia-declares-3-ceasefires-with-ukraine-covering-western-and-orthodox-christmas-plus-new-year/4158462"
+          },
+          {
+            text: "Russia's Foreign Ministry said Monday that it had summoned the head of the EU Delegation to Russia, Malena Mard. The summons was over the European Commission's plan to keep using proceeds from frozen Russian Central Bank assets to provide financial assistance to Ukraine.",
+            href: "https://aa.com.tr/en/europe/moscow-protests-eu-use-of-frozen-russian-central-bank-proceeds-for-ukraine/4158658"
+          },
+          {
+            text: "Russian Foreign Minister Sergey Lavrov met President Donald Trump, Vice President JD Vance, Secretary of State Marco Rubio, US special envoy Steve Witkoff and SpaceX founder Elon Musk on Monday. The meeting took place at a reception in Florida on the sidelines of the G20.",
+            href: "https://aa.com.tr/en/americas/top-russian-diplomat-meets-us-officials-musk-at-g20-reception-in-florida/4159257"
+          },
+          {
+            text: "Russia and Ukraine are planning their largest prisoner exchange on December 15–16 in Belarus.",
+            href: "https://www.azernews.az/region/269251.html"
+          },
+          {
+            text: "Kazakhstan and the United States advanced cooperation in nuclear energy technologies, aviation and digital infrastructure through a series of agreements. They were signed during President Kassym-Jomart Tokayev's visit to the United States.",
+            href: "https://astanatimes.com/2026/12/kazakhstan-us-expand-cooperation-in-nuclear-energy-aviation-and-ai/"
+          },
+          {
+            text: "President Kassym-Jomart Tokayev held a series of bilateral meetings with leaders from Armenia, the Netherlands, Finland and Poland. The meetings took place on the sidelines of the G20 Leaders' Summit in Miami.",
+            href: "https://astanatimes.com/2026/12/tokayev-holds-talks-with-european-and-regional-leaders-on-g20-summit-sidelines/"
+          }
+        ]
+      },
+      {
+        category: "Economic / Commerce",
+        items: [
+          {
+            text: "Mian Zahid Hussain, President of the Pakistan Businessmen and Intellectuals Forum and the All Karachi Industrial Alliance, urged the authorities to complete security clearance and restore the affected track in time. The aim is to meet the January departure of the freight train from Pakistan to Russia.",
+            href: "https://www.brecorder.com/news/40453650"
+          },
+          {
+            text: "Russia will begin imposing fines for advertising on Telegram and YouTube from January 1, the Federal Antimonopoly Service (FAS) announced.",
+            href: "https://www.aa.com.tr/en/eurasia/russia-to-fine-advertisers-on-telegram-youtube-from-january/4158366"
+          },
+          {
+            text: "European Union countries agreed on new sanctions against Russia targeting cryptocurrency and payment companies, banks and the military sector. They also cover a project similar to Starlink for satellite communications.",
+            href: "https://moderndiplomacy.eu/2026/12/14/eu-agrees-new-russia-sanctions-targeting-moscows-starlink-rival/"
+          },
+          {
+            text: "The Republic of Korea bought its highest volume of LNG from Russia in five years in November, according to a TASS analysis.",
+            href: "https://tass.com/economy/2235167"
+          },
+          {
+            text: "Russia's Finance Ministry proposed making cryptocurrency exchange operators responsible for calculating and withholding personal income tax on the earnings of individual crypto investors.",
+            href: "https://crypto.news/russia-wants-crypto-exchanges-to-collect-income-tax-from-investors/"
+          },
+          {
+            text: "Australia sent an additional €6 million to the Ukraine Energy Support Fund. With this tranche, its total assistance to Ukraine's energy sector reaches €30.54 million.",
+            href: "https://united24media.com/war-in-ukraine/australia-adds-eur6m-to-ukraine-energy-fund-as-russia-keeps-striking-the-grid-25214"
+          },
+          {
+            text: "Norway is giving 200 million crowns ($20 million) to boost the safety of nuclear power plants in Ukraine. This follows a warning last month by atomic safety regulators representing 38 countries that the risk of an accident is increasing this winter.",
+            href: "https://www.usnews.com/news/world/articles/2026-12-15/norway-to-give-20-million-for-nuclear-safety-in-ukraine-as-risk-of-accident-rises"
+          },
+          {
+            text: "Kazakh President Kassym-Jomart Tokayev said at the G20 summit in Miami on Monday that Kazakhstan is ready to take part in building the TRIPP corridor. He highlighted Kazakhstan's ambition to become a major Eurasian trade and logistics hub.",
+            href: "https://www.anews.com.tr/world/2026/12/15/kazakhstan-ready-to-join-construction-of-trumps-tripp-project-president"
+          },
+          {
+            text: "Kazakhstan and the United States signed a memorandum of understanding on cooperation in small modular reactor (SMR) technologies. It provides for assessing US reactor designs for possible use in Kazakhstan's energy sector.",
+            href: "https://www.trend.az/casia/kazakhstan/4257794.html"
+          }
+        ]
+      },
+      {
+        category: "Defence / Military",
+        items: [
+          {
+            text: "Sergey Chemezov, CEO of Russian state defence conglomerate Rostec, announced that the state arms exporter Rosoboronexport began fulfilling its obligations to a new foreign client for the Su-57 fifth-generation fighter in 2026. Kazakhstan, Iran, North Korea and India are seen as the most likely near-term clients, while Vietnam is expected to begin procurement at a later stage.",
+            href: "https://militarywatchmagazine.com/article/russia-su57-fifth-gen-export-second-client"
+          },
+          {
+            text: "South Sudan signed an agreement to send soldiers, officers and senior military personnel to Russia for advanced military training. It followed talks between the two countries' defence officials on strengthening bilateral military cooperation.",
+            href: "https://www.sudanspost.com/south-sudan-signs-deal-to-train-military-officers-in-russia/"
+          },
+          {
+            text: "Mongolia launched a global initiative to attract $150 billion to the water sector by 2030.",
+            href: "https://akipress.com/news:936529:Mongolia_launches_global_drive_to_mobilize_$150_billion_for_water_sector_by_2030/"
+          },
+          {
+            text: "The 14th consultative meeting between the Defence Ministries of Mongolia and South Korea took place on December 14 in Seoul.",
+            href: "https://akipress.com/news:936522:Mongolia,_South_Korea_hold_14th_defense_consultative_meeting_in_Seoul/"
+          }
+        ]
+      }
+    ],
+  },
+  {
     id: "2026-12-13",
     title: "CAPES-Eurasia News Monitor",
     date: "2026-12-13",
