@@ -21,6 +21,151 @@ export type EurasiaMonitorIssue = {
 // Newest issue first. Add new issues at the top of the array.
 export const eurasiaMonitorIssues: EurasiaMonitorIssue[] = [
   {
+    id: "2026-12-16",
+    title: "CAPES-Eurasia News Monitor",
+    date: "2026-12-16",
+    docUrl: "/Assets/EurasiaMonitor/CAPES-Eurasia-Monitor-2026-12-16.docx",
+    sections: [
+      {
+        category: "Political",
+        items: [
+          {
+            text: "Ukrainian President Volodymyr Zelensky said he is willing to step aside and forgo future elections if Russia agrees to end its war.",
+            href: "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war"
+          },
+          {
+            text: "Hungary and Slovakia again blocked progress on Ukraine's and Moldova's EU accession, despite an apparent common understanding on sensitive transport and agriculture issues.",
+            href: "https://kyivindependent.com/ukraine-moldova-eu-bids-held-up-as-slovakia-seeks-to-link-accession-to-serbia-montenegro-disputes/"
+          },
+          {
+            text: "A UN report said Russia has imposed its education system on children in occupied regions of Ukraine and is attempting to erase Ukrainian identity, in violation of international law.",
+            href: "https://www.euronews.com/2026/12/15/russia-using-schools-in-occupied-territory-to-erase-ukrainian-identity-un-report-says"
+          }
+        ]
+      },
+      {
+        category: "Diplomatic",
+        items: [
+          {
+            text: "Russian Foreign Minister Sergei Lavrov said Moscow and Washington had found some common ground in discussions on the Ukraine conflict, but it was unclear whether European states could play a useful role in future peace efforts.",
+            href: "https://www.reuters.com/world/lavrov-says-russia-found-common-ground-with-us-european-views-uncertain-2026-12-16/"
+          },
+          {
+            text: "Kremlin Spokesman Dmitry Peskov said dialogue on further Russia-Ukraine prisoner exchanges is continuing through security services and ombudspersons.",
+            href: "https://tass.com/politics/2235845"
+          },
+          {
+            text: "Ukrainian President Volodymyr Zelensky is due in Paris on Wednesday for talks with French President Emmanuel Macron on a European-backed project to develop cheaper air defence missiles.",
+            href: "https://www.rfi.fr/en/international/20261216-zelensky-heads-to-paris-for-talks-on-cheaper-missiles-to-defend-ukraine"
+          },
+          {
+            text: "Russia and Ukraine carried out the first stage of a major prisoner-of-war swap in Belarus, exchanging 500 people each on Tuesday. Hundreds more were due to be swapped on Wednesday, for an expected total of over 3,000.",
+            href: "https://www.bbc.com/news/articles/cm4gn138dl9wo"
+          },
+          {
+            text: "Kazakh President Kassym-Jomart Tokayev met European Commission President Ursula von der Leyen on the second day of the G20 Leaders' Summit in Miami to discuss expanding the Kazakhstan-EU partnership.",
+            href: "https://qazinform.com/news/tokayev-von-der-leyen-discuss-expanding-kazakhstan-eu-partnership"
+          },
+          {
+            text: "European Commission President Ursula von der Leyen plans to visit Kazakhstan in April 2027 as the EU seeks to strengthen its partnership with Astana.",
+            href: "https://caspianpost.com/kazakhstan/eu-commission-president-to-visit-kazakhstan-in-april-2027"
+          },
+          {
+            text: "The US, Türkiye, Azerbaijan, Armenia, Kazakhstan and Uzbekistan signed a declaration supporting the Trump Route for International Peace and Prosperity (TRIPP), a planned transit link between Asia and Europe.",
+            href: "https://aa.com.tr/en/turkiye/us-turkiye-azerbaijan-armenia-kazakhstan-uzbekistan-sign-declaration-advancing-tripp-transit-corridor/4160249"
+          },
+          {
+            text: "Namibia and the Kyrgyz Republic signed two bilateral agreements to strengthen diplomatic relations and ease official travel.",
+            href: "https://neweralive.na/namibia-kyrgyzstan-to-ease-official-travels"
+          },
+          {
+            text: "Kyrgyzstan and France signed a readmission agreement expected to help improve cooperation against crime, during meetings in Paris between Interior Ministers Ulan Niyazbekov and Laurent Nuñez.",
+            href: "https://open.kg/en/news/political-news/147260-kyrgyzstan-i-francija-dogovorilis-o-prjamom-obmene-informaciej-v-sfere-mvd.html"
+          }
+        ]
+      },
+      {
+        category: "Economic / Commerce",
+        items: [
+          {
+            text: "Russian Deputy Prime Minister Alexander Novak said Russia earned over 40 trillion rubles ($482 billion) in additional revenue over the past decade through the OPEC+ oil production agreement.",
+            href: "https://www.aa.com.tr/en/economy/russia-earned-over-482b-in-additional-revenue-from-opec-deal-in-10-years/4160020"
+          },
+          {
+            text: "The Russian government approved plans to raise the annual capacity of the Power of Siberia gas pipeline to China from 38 billion to 44 billion cubic meters.",
+            href: "https://www.azernews.az/region/269142.html"
+          },
+          {
+            text: "Russian Foreign Minister Sergei Lavrov said other buyers had been found for Russian diesel initially shipped to the US under a deal promoted by President Donald Trump.",
+            href: "https://www.reuters.com/business/energy/lavrov-says-other-buyers-found-shipped-russian-diesel-2026-12-16/"
+          },
+          {
+            text: "Russia is banning LPG exports by non-producers for more than four months, until April 30, 2027, as its fuel crisis deepens.",
+            href: "https://oilprice.com/Latest-Energy-News/World-News/Russia-Bans-LPG-Exports-as-Fuel-Crisis-Deepens.html"
+          },
+          {
+            text: "US President Donald Trump announced that Kazakhstan and Uzbekistan are pledging $350 million in new funding for a Central Asian trade route, broadening an initiative on minerals development and energy cooperation.",
+            href: "https://www.bloomberg.com/news/articles/2026-12-15/kazakhstan-uzbekistan-pledge-funds-to-trade-route-trump-says"
+          },
+          {
+            text: "Armenian Deputy PM Mher Grigoryan and Russian Deputy PM Alexey Overchuk co-chaired the 25th meeting of the Armenia-Russia Intergovernmental Commission on Economic Cooperation in Moscow, after which a protocol was signed.",
+            href: "https://report.az/en/region/armenia-russia-hold-economic-cooperation-talks-in-moscow"
+          },
+          {
+            text: "Lithuanian President Gitanas Nausėda confirmed that Belarusian potash transit was discussed in diplomatic talks last month, but ruled out resuming it unless Minsk takes \"constructive\" steps, such as allowing Ukrainian grain to transit Belarus.",
+            href: "https://pozirk.online/en/news/216119/"
+          },
+          {
+            text: "Syria has invited Kazakhstan to take part in rebuilding its economy, with priorities including food security, industrial revival and infrastructure modernisation.",
+            href: "https://qazinform.com/news/kazakhstan-eyes-new-transport-route-to-syrian-ports-f19369"
+          },
+          {
+            text: "The National Bank of the Kyrgyz Republic acquired a 97.14% stake in Optima Bank, one of the country's five largest commercial banks by assets, from Kazakhstan's Alatau City Bank.",
+            href: "https://economist.kg/en/nbkr-acquires-optima-bank-stake/"
+          }
+        ]
+      },
+      {
+        category: "Defence / Military",
+        items: [
+          {
+            text: "Satellite images obtained by RFE/RL show extensive construction on a Russian island in the Gulf of Finland, including buildings, helipads and harbour facilities at a World War II-era Soviet naval base site.",
+            href: "https://www.rferl.org/a/russia-moshchny-island-military-base-soviet-rebuild/33920219.html"
+          },
+          {
+            text: "AI companies Anthropic, OpenAI and Meta said a Russian software firm misused their AI models and other products in a scheme to lure men from Africa, Asia and South America into fighting for Russia in Ukraine.",
+            href: "https://www.reuters.com/technology/russian-firm-used-ai-lure-foreign-men-fight-ukraine-ai-companies-say-2026-12-15/"
+          },
+          {
+            text: "A leading Dutch newspaper's investigation reported a secret European intelligence network conducting sabotage operations against Russia at Ukraine's request.",
+            href: "https://balticsentinel.eu/8602259/who-s-behind-legoland-the-secret-european-spy-network-helping-ukraine-sabotage-russia"
+          },
+          {
+            text: "The Sri Lankan army held its first-ever army-to-army staff talks with Russia last week, as Foreign Minister Vijitha Herath prepares to visit Moscow for talks with Sergey Lavrov.",
+            href: "https://www.tamilguardian.com/content/sri-lanka-holds-inaugural-military-talks-russia-foreign-minister-heads-moscow"
+          },
+          {
+            text: "Britain has drawn up two military plans to defend the UK and NATO in a possible conflict with Russia, as its defence chief warns of declining military readiness.",
+            href: "https://voennoedelo.com/en/posts/id23540-uk-draws-up-two-war-plans-in-case-of-conflict-with-russia"
+          },
+          {
+            text: "Belarusian President Alexander Lukashenko said Belarus wants to draw on North Korea's military expertise and acquire its defence technologies, as the two deepen ties after supporting Russia's war in Ukraine.",
+            href: "https://www.reuters.com/business/aerospace-defense/belarus-interested-north-korean-military-technology-lukashenko-says-2026-12-15/"
+          }
+        ]
+      },
+      {
+        category: "Miscellaneous",
+        items: [
+          {
+            text: "A Moscow court sentenced US citizen Jonathan Ditmer to seven and a half years in prison for attempted drug smuggling, the second such case involving an American this month.",
+            href: "https://www.reuters.com/world/russian-court-jails-us-citizen-75-years-drug-smuggling-case-interfax-reports-2026-12-15/"
+          }
+        ]
+      }
+    ],
+  },
+  {
     id: "2026-12-15",
     title: "CAPES-Eurasia News Monitor",
     date: "2026-12-15",
