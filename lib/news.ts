@@ -11,6 +11,30 @@ export interface NewsItem {
 
 const news: NewsItem[] = [
    {
+    id: "530",
+    title: "Maryam Nasim, a 19-year-old Pakistan-born university student, has become the youngest person elected to an Australian parliament, extending the Greens’ electoral reach into Melbourne’s working-class suburbs.",
+    href: "https://www.facebook.com/reel/1192781746422320",
+    date: "December 16, 2026",
+   },
+   {
+    id: "529",
+    title: "The Embassy of Japan in Pakistan has invited applications from Pakistani teachers for the MEXT Teacher Training Scholarship 2027, offering an opportunity to enhance professional skills and gain international teaching experience in Japan.",
+    href: "https://www.app.com.pk/national/japan-announces-mext-teacher-training-scholarship-2027-for-pakistani-educators/",
+    date: "December 16, 2026",
+   },
+   {
+    id: "528",
+    title: "South Korean Ambassador to Pakistan Han Sungho attended the signing ceremony for new KOPIA-PARC cooperation projects between South Korea and Pakistan.",
+    href: "https://www.facebook.com/story.php?story_fbid=1744182884412563&id=100064626042591&mibextid=wwXIfr&rdid=5IUNmhd4ZR7RgT0u#",
+    date: "December 16, 2026",
+   },
+   {
+    id: "527",
+    title: "Pakistan’s Ambassador to Japan, Abdul Hameed, met representatives of the Japan Institute for Overseas Investment (JOI) to discuss institutional cooperation, joint investment promotion and greater engagement with Japanese investors.",
+    href: "https://www.facebook.com/story.php?story_fbid=1631076125720059&id=100064530622980&mibextid=wwXIfr&rdid=r37RQjnVG8Xb3a6H#",
+    date: "December 16, 2026",
+   },
+   {
     id: "526",
     title: "The Pakistan High Commission in Malaysia extended felicitations to Sultan Ibrahim, the Yang di-Pertuan Agong, on his 68th birthday, wishing him good health and praying for Malaysia's continued peace, prosperity and progress.",
     href: "https://x.com/PakinMalaysia_/status/2124334292436471948?a=oDxQ5C2nj8eAl2Ss8Pw&s=20",
