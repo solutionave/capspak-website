@@ -430,7 +430,9 @@ function SmallEventCard(props: {
     <article className="group bg-white rounded-2xl ring-1 ring-black/5 shadow-sm hover:shadow-md transition-shadow overflow-hidden">
       {/* Image (upcoming posters show their top part) */}
       {image && (
-        <img src={image} alt={title} className={`w-full h-40 object-cover ${cropTop ? "object-top" : ""}`} />
+        <a href={pdfUrl} target="_blank" rel="noopener noreferrer" aria-label={`Open: ${title}`} className="block">
+          <img src={image} alt={title} className={`w-full h-40 object-cover ${cropTop ? "object-top" : ""}`} />
+        </a>
       )}
 
       <div className="p-4 sm:p-5">
