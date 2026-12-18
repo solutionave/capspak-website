@@ -36,6 +36,15 @@ export default function EventsPage() {
       meta: "Fellowship",
     },
 
+    {
+      id: 5,
+      title: "Second Pakistan–Russia International Joint Student Research Teams Initiative (2026–2027)",
+      pdfUrl: "/Assets/Events/pak-russia-student-research-teams-2026-27.pdf",
+      image: "/Assets/Events/pak-russia-student-research-teams-2026-27.jpg",
+      date: "Submit proposals by January 14, 2027",
+      meta: "Call for Teams",
+    },
+
     // Yahan as many upcoming events add karte jao ✔
   ];
 
